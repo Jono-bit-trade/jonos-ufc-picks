@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:44Z",
+ "updated": "2026-11-29T00:49Z",
  "event": "UFC Fight Night: Adesanya vs Magomedov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -14,7 +14,7 @@
   {
    "segment": "Prelims",
    "start": "2026-12-05T15:00Z",
-   "bouts": 7,
+   "bouts": 8,
    "tv": [
     "Paramount+"
    ]
@@ -22,7 +22,7 @@
   {
    "segment": "Main card",
    "start": "2026-12-05T18:00Z",
-   "bouts": 7,
+   "bouts": 6,
    "tv": [
     "Paramount+"
    ]
@@ -81,7 +81,7 @@
     "handle_b": 0.7,
     "bets_a": 0.79,
     "bets_b": 0.21,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Middleweight",
    "rounds": 5,
@@ -251,6 +251,11 @@
      "t": "2026-11-28T22:44Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "locked": false,
@@ -313,7 +318,7 @@
     "handle_b": 0.85,
     "bets_a": 0.63,
     "bets_b": 0.37,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "why": [
     "Our chance 64% vs the line's 60% (4 points of value)"
@@ -492,6 +497,11 @@
      "t": "2026-11-28T22:44Z",
      "a": -170.0,
      "b": 142.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -170.0,
+     "b": 142.0
     }
    ],
    "edge_a": 0.033,
@@ -577,7 +587,7 @@
     "handle_b": 0.98,
     "bets_a": 0.2,
     "bets_b": 0.8,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Heavyweight",
    "rounds": 3,
@@ -590,11 +600,11 @@
    "rating_b": 1722,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.275,
-   "odds_a": 250.0,
-   "odds_b": -305.0,
-   "best_a": 250.0,
-   "best_b": -305.0,
+   "market_p_a": 0.282,
+   "odds_a": 240.0,
+   "odds_b": -298.0,
+   "best_a": 240.0,
+   "best_b": -298.0,
    "open_a": 275.0,
    "open_b": -345.0,
    "books": 1.0,
@@ -603,8 +613,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 250.0,
-     "b": -305.0
+     "a": 240.0,
+     "b": -298.0
     }
    ],
    "line_history": [
@@ -707,6 +717,11 @@
      "t": "2026-11-28T22:44Z",
      "a": 250.0,
      "b": -305.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": 240.0,
+     "b": -298.0
     }
    ],
    "locked": false,
@@ -769,7 +784,7 @@
     "handle_b": 0.9,
     "bets_a": 0.09,
     "bets_b": 0.91,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Welterweight",
    "rounds": 3,
@@ -899,6 +914,11 @@
      "t": "2026-11-28T22:44Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
    "locked": true,
@@ -961,7 +981,7 @@
     "handle_b": 0.81,
     "bets_a": 0.09,
     "bets_b": 0.91,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -1091,6 +1111,11 @@
      "t": "2026-11-28T22:44Z",
      "a": 260.0,
      "b": -325.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": 260.0,
+     "b": -325.0
     }
    ],
    "locked": true,
@@ -1153,7 +1178,7 @@
     "handle_b": 0.6,
     "bets_a": 0.57,
     "bets_b": 0.43,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -1283,6 +1308,208 @@
      "t": "2026-11-28T22:44Z",
      "a": -185.0,
      "b": 154.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -185.0,
+     "b": 154.0
+    }
+   ],
+   "locked": true,
+   "hidden": true,
+   "our_pick": null,
+   "pick": null,
+   "stake": null,
+   "why": null,
+   "expert_lean": null
+  },
+  {
+   "a": "Luke Riley",
+   "b": "Gabriel Santos",
+   "a_slug": "luke-riley",
+   "b_slug": "gabriel-santos",
+   "a_id": "5146696",
+   "b_id": "5109762",
+   "record_a": "14-0-0",
+   "record_b": "12-2-0",
+   "experts": {
+    "picks_a": 3,
+    "picks_b": 0,
+    "high_a": 2,
+    "high_b": 0,
+    "url": null,
+    "win_a": 0,
+    "win_b": 0,
+    "analysts": [
+     {
+      "name": "DFS By The Numbers",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "213-126",
+      "units": -22.32,
+      "winning": false
+     },
+     {
+      "name": "MMA Experts",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-141",
+      "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "221-122",
+      "units": -9.31,
+      "winning": false
+     }
+    ]
+   },
+   "splits": {
+    "handle_a": 1.0,
+    "handle_b": 0.0,
+    "bets_a": 1.0,
+    "bets_b": 0.0,
+    "at": "2026-11-29T00:49Z"
+   },
+   "weight_class": "Featherweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2026-12-05T15:00Z",
+   "state": "pre",
+   "status": "Sat, December 5th at 10:00 AM EST",
+   "result": null,
+   "rating_a": 1665,
+   "rating_b": 1563,
+   "debut_a": false,
+   "debut_b": false,
+   "market_p_a": 0.543,
+   "odds_a": -130.0,
+   "odds_b": 110.0,
+   "best_a": -130.0,
+   "best_b": 110.0,
+   "open_a": -148.0,
+   "open_b": 124.0,
+   "books": 1.0,
+   "best_book_a": "DraftKings",
+   "best_book_b": "DraftKings",
+   "book_prices": [
+    {
+     "book": "DraftKings",
+     "a": -130.0,
+     "b": 110.0
+    }
+   ],
+   "line_history": [
+    {
+     "t": "2026-11-24T14:48Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-24T16:27Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-24T19:01Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-24T23:27Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-25T03:18Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-25T18:48Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-25T23:10Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-26T02:34Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-26T05:08Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-26T18:33Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-11-26T23:04Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-27T02:32Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-27T05:10Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-27T18:18Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-27T22:46Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-28T02:09Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-28T04:44Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-11-28T21:40Z",
+     "a": -130.0,
+     "b": 110.0
+    },
+    {
+     "t": "2026-11-28T22:15Z",
+     "a": -130.0,
+     "b": 110.0
+    },
+    {
+     "t": "2026-11-28T22:44Z",
+     "a": -130.0,
+     "b": 110.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "locked": true,
@@ -1345,7 +1572,7 @@
     "handle_b": 0.29,
     "bets_a": 0.67,
     "bets_b": 0.33,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -1430,7 +1657,7 @@
     "handle_b": 0.0,
     "bets_a": 1.0,
     "bets_b": 0.0,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -1560,6 +1787,11 @@
      "t": "2026-11-28T22:44Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": false,
@@ -1657,7 +1889,7 @@
    "a_id": "5445620",
    "b_id": "5345640",
    "record_a": "9-0-0",
-   "record_b": "12-2-0",
+   "record_b": "13-2-0",
    "experts": {
     "picks_a": 2,
     "picks_b": 1,
@@ -1701,7 +1933,7 @@
     "handle_b": 0.53,
     "bets_a": 0.56,
     "bets_b": 0.44,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -1831,6 +2063,11 @@
      "t": "2026-11-28T22:44Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": true,
@@ -1893,7 +2130,7 @@
     "handle_b": 0.1,
     "bets_a": 0.36,
     "bets_b": 0.64,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Middleweight",
    "rounds": 3,
@@ -2023,6 +2260,11 @@
      "t": "2026-11-28T22:44Z",
      "a": 110.0,
      "b": -130.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": 110.0,
+     "b": -130.0
     }
    ],
    "locked": false,
@@ -2085,7 +2327,7 @@
     "handle_b": 0.95,
     "bets_a": 0.53,
     "bets_b": 0.47,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -2215,201 +2457,14 @@
      "t": "2026-11-28T22:44Z",
      "a": -175.0,
      "b": 145.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
+     "a": -175.0,
+     "b": 145.0
     }
    ],
    "locked": false,
-   "hidden": true,
-   "our_pick": null,
-   "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
-  },
-  {
-   "a": "Luke Riley",
-   "b": "Gabriel Santos",
-   "a_slug": "luke-riley",
-   "b_slug": "gabriel-santos",
-   "a_id": "5146696",
-   "b_id": "5109762",
-   "record_a": "14-0-0",
-   "record_b": "12-2-0",
-   "experts": {
-    "picks_a": 3,
-    "picks_b": 0,
-    "high_a": 2,
-    "high_b": 0,
-    "url": null,
-    "win_a": 0,
-    "win_b": 0,
-    "analysts": [
-     {
-      "name": "DFS By The Numbers",
-      "side": "a",
-      "conf": "High",
-      "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
-      "winning": false
-     },
-     {
-      "name": "MMA Experts",
-      "side": "a",
-      "conf": "High",
-      "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "Artem MMA",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
-      "winning": false
-     }
-    ]
-   },
-   "splits": {
-    "handle_a": 1.0,
-    "handle_b": 0.0,
-    "bets_a": 1.0,
-    "bets_b": 0.0,
-    "at": "2026-11-28T22:44Z"
-   },
-   "weight_class": "Featherweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2026-12-05T18:00Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 1:00 PM EST",
-   "result": null,
-   "rating_a": 1665,
-   "rating_b": 1563,
-   "debut_a": false,
-   "debut_b": false,
-   "market_p_a": 0.543,
-   "odds_a": -130.0,
-   "odds_b": 110.0,
-   "best_a": -130.0,
-   "best_b": 110.0,
-   "open_a": -148.0,
-   "open_b": 124.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -130.0,
-     "b": 110.0
-    }
-   ],
-   "line_history": [
-    {
-     "t": "2026-11-24T14:48Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-24T19:01Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-24T23:27Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-25T03:18Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-25T18:48Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-25T23:10Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-26T02:34Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-26T05:08Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-26T18:33Z",
-     "a": -148.0,
-     "b": 124.0
-    },
-    {
-     "t": "2026-11-26T23:04Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-27T02:32Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-27T05:10Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-27T18:18Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-27T22:46Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-28T02:09Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-28T04:44Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
-     "t": "2026-11-28T21:40Z",
-     "a": -130.0,
-     "b": 110.0
-    },
-    {
-     "t": "2026-11-28T22:15Z",
-     "a": -130.0,
-     "b": 110.0
-    },
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": -130.0,
-     "b": 110.0
-    }
-   ],
-   "locked": true,
    "hidden": true,
    "our_pick": null,
    "pick": null,
@@ -2469,7 +2524,7 @@
     "handle_b": 0.45,
     "bets_a": 0.68,
     "bets_b": 0.32,
-    "at": "2026-11-28T22:44Z"
+    "at": "2026-11-29T00:49Z"
    },
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -2597,6 +2652,11 @@
     },
     {
      "t": "2026-11-28T22:44Z",
+     "a": -130.0,
+     "b": 110.0
+    },
+    {
+     "t": "2026-11-29T00:49Z",
      "a": -130.0,
      "b": 110.0
     }

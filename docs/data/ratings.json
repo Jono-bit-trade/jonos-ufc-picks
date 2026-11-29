@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:44Z",
+ "updated": "2026-11-29T00:49Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -124,7 +124,7 @@
   {
    "fighter": "Charles Oliveira",
    "rating": 1839,
-   "rd": 85,
+   "rd": 86,
    "last_fight": "2026-03-07",
    "division": "Lightweight",
    "record": "25-11"
@@ -933,7 +933,7 @@
     {
      "fighter": "Charles Oliveira",
      "rating": 1839,
-     "rd": 85,
+     "rd": 86,
      "last_fight": "2026-03-07",
      "division": "Lightweight",
      "record": "25-11"
