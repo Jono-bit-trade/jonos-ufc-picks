@@ -497,386 +497,8 @@
    },
    "competitions": [
     {
-     "id": "401936473",
-     "uid": "s:3301~l:3321~e:600062700~c:401936473",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
-     "type": {
-      "id": "986",
-      "abbreviation": "Lightweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
-     "venue": {
-      "id": "11170",
-      "fullName": "ANB Arena",
-      "address": {
-       "city": "Riyadh",
-       "country": "Saudi Arabia"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4689965",
-       "uid": "s:3301~a:4689965",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Mateusz R\u0119becki",
-        "displayName": "Mateusz R\u0119becki",
-        "shortName": "M. R\u0119becki",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
-         "alt": "Poland",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "21-5-0"
-        }
-       ]
-      },
-      {
-       "id": "5110006",
-       "uid": "s:3301~a:5110006",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Elves Brener",
-        "displayName": "Elves Brener",
-        "shortName": "E. Brener",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "17-6-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
-      "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-05T15:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401936244",
-     "uid": "s:3301~l:3321~e:600062700~c:401936244",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
-     "type": {
-      "id": "999",
-      "abbreviation": "Featherweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
-     "venue": {
-      "id": "11170",
-      "fullName": "ANB Arena",
-      "address": {
-       "city": "Riyadh",
-       "country": "Saudi Arabia"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "5109762",
-       "uid": "s:3301~a:5109762",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Gabriel Santos",
-        "displayName": "Gabriel Santos",
-        "shortName": "G. Santos",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "12-2-0"
-        }
-       ]
-      },
-      {
-       "id": "5146696",
-       "uid": "s:3301~a:5146696",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Luke Riley",
-        "displayName": "Luke Riley",
-        "shortName": "L. Riley",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-         "alt": "England",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "14-0-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
-      "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-05T15:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401933606",
-     "uid": "s:3301~l:3321~e:600062700~c:401933606",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
-     "type": {
-      "id": "970",
-      "abbreviation": "Bantamweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
-     "venue": {
-      "id": "11170",
-      "fullName": "ANB Arena",
-      "address": {
-       "city": "Riyadh",
-       "country": "Saudi Arabia"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4905308",
-       "uid": "s:3301~a:4905308",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Abdul Hussein",
-        "displayName": "Abdul Hussein",
-        "shortName": "A. Hussein",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
-         "alt": "Finland",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "16-2-0"
-        }
-       ]
-      },
-      {
-       "id": "5236383",
-       "uid": "s:3301~a:5236383",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Hecher Sosa",
-        "displayName": "Hecher Sosa",
-        "shortName": "H. Sosa",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-         "alt": "Spain",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "15-1-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
-      "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-05T15:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401933605",
-     "uid": "s:3301~l:3321~e:600062700~c:401933605",
+     "id": "401933603",
+     "uid": "s:3301~l:3321~e:600062700~c:401933603",
      "date": "2026-12-05T15:00Z",
      "endDate": "2026-12-05T15:00Z",
      "type": {
@@ -898,18 +520,18 @@
      },
      "competitors": [
       {
-       "id": "5013686",
-       "uid": "s:3301~a:5013686",
+       "id": "4275043",
+       "uid": "s:3301~a:4275043",
        "type": "athlete",
        "order": 2,
        "winner": false,
        "athlete": {
-        "fullName": "Matthieu Letho Duclos",
-        "displayName": "Matthieu Letho Duclos",
-        "shortName": "M. Letho Duclos",
+        "fullName": "JunYong Park",
+        "displayName": "JunYong Park",
+        "shortName": "J. Park",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-         "alt": "France",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
+         "alt": "South Korea",
          "rel": [
           "country-flag"
          ]
@@ -920,20 +542,20 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "11-3-0"
+         "summary": "19-7-0"
         }
        ]
       },
       {
-       "id": "5364355",
-       "uid": "s:3301~a:5364355",
+       "id": "5138111",
+       "uid": "s:3301~a:5138111",
        "type": "athlete",
        "order": 1,
        "winner": false,
        "athlete": {
-        "fullName": "Modestino Rodrigues",
-        "displayName": "Modestino Rodrigues",
-        "shortName": "M. Rodrigues",
+        "fullName": "Marco Tulio",
+        "displayName": "Marco Tulio",
+        "shortName": "M. Tulio",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
          "alt": "Brazil",
@@ -947,7 +569,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "8-1-0"
+         "summary": "14-3-0"
         }
        ]
       }
@@ -1127,8 +749,134 @@
      "highlights": []
     },
     {
-     "id": "401933603",
-     "uid": "s:3301~l:3321~e:600062700~c:401933603",
+     "id": "401933601",
+     "uid": "s:3301~l:3321~e:600062700~c:401933601",
+     "date": "2026-12-05T15:00Z",
+     "endDate": "2026-12-05T15:00Z",
+     "type": {
+      "id": "956",
+      "abbreviation": "Flyweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "3895544",
+       "uid": "s:3301~a:3895544",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Bruno Silva",
+        "displayName": "Bruno Silva",
+        "shortName": "B. Silva",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+         "alt": "Brazil",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "15-9-2"
+        }
+       ]
+      },
+      {
+       "id": "3896934",
+       "uid": "s:3301~a:3896934",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Jafel Filho",
+        "displayName": "Jafel Filho",
+        "shortName": "J. Filho",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+         "alt": "Brazil",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "17-5-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 10:00 AM EST",
+       "shortDetail": "12/5 - 10:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2026-12-05T15:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401933605",
+     "uid": "s:3301~l:3321~e:600062700~c:401933605",
      "date": "2026-12-05T15:00Z",
      "endDate": "2026-12-05T15:00Z",
      "type": {
@@ -1150,18 +898,18 @@
      },
      "competitors": [
       {
-       "id": "4275043",
-       "uid": "s:3301~a:4275043",
+       "id": "5013686",
+       "uid": "s:3301~a:5013686",
        "type": "athlete",
        "order": 2,
        "winner": false,
        "athlete": {
-        "fullName": "JunYong Park",
-        "displayName": "JunYong Park",
-        "shortName": "J. Park",
+        "fullName": "Matthieu Letho Duclos",
+        "displayName": "Matthieu Letho Duclos",
+        "shortName": "M. Letho Duclos",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
-         "alt": "South Korea",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+         "alt": "France",
          "rel": [
           "country-flag"
          ]
@@ -1172,20 +920,20 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "19-7-0"
+         "summary": "11-3-0"
         }
        ]
       },
       {
-       "id": "5138111",
-       "uid": "s:3301~a:5138111",
+       "id": "5364355",
+       "uid": "s:3301~a:5364355",
        "type": "athlete",
        "order": 1,
        "winner": false,
        "athlete": {
-        "fullName": "Marco Tulio",
-        "displayName": "Marco Tulio",
-        "shortName": "M. Tulio",
+        "fullName": "Modestino Rodrigues",
+        "displayName": "Modestino Rodrigues",
+        "shortName": "M. Rodrigues",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
          "alt": "Brazil",
@@ -1199,7 +947,259 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "14-3-0"
+         "summary": "8-1-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 10:00 AM EST",
+       "shortDetail": "12/5 - 10:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2026-12-05T15:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401936473",
+     "uid": "s:3301~l:3321~e:600062700~c:401936473",
+     "date": "2026-12-05T15:00Z",
+     "endDate": "2026-12-05T15:00Z",
+     "type": {
+      "id": "986",
+      "abbreviation": "Lightweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4689965",
+       "uid": "s:3301~a:4689965",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Mateusz R\u0119becki",
+        "displayName": "Mateusz R\u0119becki",
+        "shortName": "M. R\u0119becki",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
+         "alt": "Poland",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "21-5-0"
+        }
+       ]
+      },
+      {
+       "id": "5110006",
+       "uid": "s:3301~a:5110006",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Elves Brener",
+        "displayName": "Elves Brener",
+        "shortName": "E. Brener",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+         "alt": "Brazil",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "17-6-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 5th at 10:00 AM EST",
+       "shortDetail": "12/5 - 10:00 AM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2026-12-05T15:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401933606",
+     "uid": "s:3301~l:3321~e:600062700~c:401933606",
+     "date": "2026-12-05T15:00Z",
+     "endDate": "2026-12-05T15:00Z",
+     "type": {
+      "id": "970",
+      "abbreviation": "Bantamweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "11170",
+      "fullName": "ANB Arena",
+      "address": {
+       "city": "Riyadh",
+       "country": "Saudi Arabia"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4905308",
+       "uid": "s:3301~a:4905308",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Abdul Hussein",
+        "displayName": "Abdul Hussein",
+        "shortName": "A. Hussein",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+         "alt": "Finland",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "16-2-0"
+        }
+       ]
+      },
+      {
+       "id": "5236383",
+       "uid": "s:3301~a:5236383",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Hecher Sosa",
+        "displayName": "Hecher Sosa",
+        "shortName": "H. Sosa",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
+         "alt": "Spain",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "15-1-0"
         }
        ]
       }
@@ -1326,132 +1326,6 @@
          "abbreviation": "TOT",
          "type": "total",
          "summary": "7-0-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
-      "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-05T15:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401933601",
-     "uid": "s:3301~l:3321~e:600062700~c:401933601",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
-     "type": {
-      "id": "956",
-      "abbreviation": "Flyweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
-     "venue": {
-      "id": "11170",
-      "fullName": "ANB Arena",
-      "address": {
-       "city": "Riyadh",
-       "country": "Saudi Arabia"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "3895544",
-       "uid": "s:3301~a:3895544",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Bruno Silva",
-        "displayName": "Bruno Silva",
-        "shortName": "B. Silva",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "15-9-2"
-        }
-       ]
-      },
-      {
-       "id": "3896934",
-       "uid": "s:3301~a:3896934",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Jafel Filho",
-        "displayName": "Jafel Filho",
-        "shortName": "J. Filho",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "17-5-0"
         }
        ]
       }
@@ -1883,13 +1757,13 @@
      "highlights": []
     },
     {
-     "id": "401933597",
-     "uid": "s:3301~l:3321~e:600062700~c:401933597",
+     "id": "401936244",
+     "uid": "s:3301~l:3321~e:600062700~c:401936244",
      "date": "2026-12-05T18:00Z",
      "endDate": "2026-12-05T18:00Z",
      "type": {
-      "id": "982",
-      "abbreviation": "Heavyweight"
+      "id": "999",
+      "abbreviation": "Featherweight"
      },
      "timeValid": true,
      "neutralSite": false,
@@ -1906,45 +1780,18 @@
      },
      "competitors": [
       {
-       "id": "4421246",
-       "uid": "s:3301~a:4421246",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Serghei Spivac",
-        "displayName": "Serghei Spivac",
-        "shortName": "S. Spivac",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
-         "alt": "Moldova",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "18-7-0"
-        }
-       ]
-      },
-      {
-       "id": "5218817",
-       "uid": "s:3301~a:5218817",
+       "id": "5109762",
+       "uid": "s:3301~a:5109762",
        "type": "athlete",
        "order": 2,
        "winner": false,
        "athlete": {
-        "fullName": "Mario Pinto",
-        "displayName": "Mario Pinto",
-        "shortName": "M. Pinto",
+        "fullName": "Gabriel Santos",
+        "displayName": "Gabriel Santos",
+        "shortName": "G. Santos",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-         "alt": "Portugal",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+         "alt": "Brazil",
          "rel": [
           "country-flag"
          ]
@@ -1955,7 +1802,34 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "13-0-0"
+         "summary": "12-2-0"
+        }
+       ]
+      },
+      {
+       "id": "5146696",
+       "uid": "s:3301~a:5146696",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Luke Riley",
+        "displayName": "Luke Riley",
+        "shortName": "L. Riley",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+         "alt": "England",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "14-0-0"
         }
        ]
       }
