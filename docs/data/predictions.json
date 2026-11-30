@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:40Z",
+ "updated": "2026-11-30T01:38Z",
  "event": "UFC Fight Night: Adesanya vs Magomedov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -81,7 +81,7 @@
     "handle_b": 0.71,
     "bets_a": 0.79,
     "bets_b": 0.21,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Middleweight",
@@ -278,6 +278,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.025,
@@ -357,9 +362,9 @@
    "splits": {
     "handle_a": 0.15,
     "handle_b": 0.85,
-    "bets_a": 0.63,
-    "bets_b": 0.37,
-    "at": "2026-11-29T21:40Z"
+    "bets_a": 0.61,
+    "bets_b": 0.39,
+    "at": "2026-11-30T01:38Z"
    },
    "why": [
     "Our chance 63% vs the line's 59% (4 points of value)"
@@ -558,6 +563,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": 0.034,
@@ -642,10 +652,10 @@
     "handle_b": 0.0,
     "bets_a": 1.0,
     "bets_b": 0.0,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [
-    "Our chance 63% vs the line's 55% (8 points of value)",
+    "Our chance 63% vs the line's 54% (9 points of value)",
     "Opponent is back from a 15+ month layoff (those fighters win less than priced)",
     "Rated 101 points higher"
    ],
@@ -661,16 +671,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.625,
-   "p_a": 0.633,
+   "p_a": 0.625,
    "model_pick": "Luke Riley",
    "tier": "Medium",
-   "fair_odds_a": -172,
-   "fair_odds_b": 172,
-   "market_p_a": 0.551,
-   "odds_a": -135.0,
-   "odds_b": 114.0,
-   "best_a": -135.0,
-   "best_b": 114.0,
+   "fair_odds_a": -166,
+   "fair_odds_b": 166,
+   "market_p_a": 0.543,
+   "odds_a": -130.0,
+   "odds_b": 110.0,
+   "best_a": -130.0,
+   "best_b": 110.0,
    "open_a": -148.0,
    "open_b": 124.0,
    "books": 1.0,
@@ -679,8 +689,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -135.0,
-     "b": 114.0
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "line_history": [
@@ -803,12 +813,17 @@
      "t": "2026-11-29T21:40Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "edge_a": 0.082,
    "pick": "Luke Riley",
    "our_pick": "Luke Riley",
-   "bet_to": -165,
+   "bet_to": -160,
    "stake": 1.5,
    "expert_lean": null,
    "check_news": false,
@@ -818,20 +833,20 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.454,
-    "KO": 0.373,
-    "SUB": 0.172
+    "DEC": 0.455,
+    "KO": 0.371,
+    "SUB": 0.174
    },
    "how": {
     "a": {
-     "DEC": 0.263,
-     "KO": 0.304,
-     "SUB": 0.066
+     "DEC": 0.26,
+     "KO": 0.3,
+     "SUB": 0.065
     },
     "b": {
-     "DEC": 0.191,
-     "KO": 0.069,
-     "SUB": 0.106
+     "DEC": 0.196,
+     "KO": 0.071,
+     "SUB": 0.109
     }
    }
   },
@@ -887,7 +902,7 @@
     "handle_b": 0.91,
     "bets_a": 0.08,
     "bets_b": 0.92,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Welterweight",
@@ -1044,6 +1059,11 @@
      "t": "2026-11-29T21:40Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
    "edge_a": 0.056,
@@ -1125,7 +1145,7 @@
     "handle_b": 0.84,
     "bets_a": 0.07,
     "bets_b": 0.93,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -1282,6 +1302,11 @@
      "t": "2026-11-29T21:40Z",
      "a": 260.0,
      "b": -325.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": 260.0,
+     "b": -325.0
     }
    ],
    "edge_a": 0.044,
@@ -1359,11 +1384,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.43,
-    "handle_b": 0.57,
-    "bets_a": 0.61,
-    "bets_b": 0.39,
-    "at": "2026-11-29T21:40Z"
+    "handle_a": 0.45,
+    "handle_b": 0.55,
+    "bets_a": 0.62,
+    "bets_b": 0.38,
+    "at": "2026-11-30T01:38Z"
    },
    "why": [
     "Our chance 66% vs the line's 62% (4 points of value)"
@@ -1522,6 +1547,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -185.0,
      "b": 154.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -185.0,
+     "b": 154.0
     }
    ],
    "edge_a": 0.034,
@@ -1606,7 +1636,7 @@
     "handle_b": 0.0,
     "bets_a": 1.0,
     "bets_b": 0.0,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -1763,6 +1793,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "edge_a": -0.026,
@@ -1840,11 +1875,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.05,
-    "handle_b": 0.95,
-    "bets_a": 0.56,
-    "bets_b": 0.44,
-    "at": "2026-11-29T21:40Z"
+    "handle_a": 0.06,
+    "handle_b": 0.94,
+    "bets_a": 0.59,
+    "bets_b": 0.41,
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -1859,16 +1894,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.53,
-   "p_a": 0.632,
+   "p_a": 0.637,
    "model_pick": "Abdul Hussein",
    "tier": "Medium",
-   "fair_odds_a": -172,
-   "fair_odds_b": 172,
-   "market_p_a": 0.609,
+   "fair_odds_a": -175,
+   "fair_odds_b": 175,
+   "market_p_a": 0.614,
    "odds_a": -175.0,
-   "odds_b": 145.0,
+   "odds_b": 150.0,
    "best_a": -175.0,
-   "best_b": 145.0,
+   "best_b": 150.0,
    "open_a": -148.0,
    "open_b": 124.0,
    "books": 1.0,
@@ -1878,7 +1913,7 @@
     {
      "book": "DraftKings",
      "a": -175.0,
-     "b": 145.0
+     "b": 150.0
     }
    ],
    "line_history": [
@@ -2001,6 +2036,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -175.0,
      "b": 145.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -175.0,
+     "b": 150.0
     }
    ],
    "edge_a": 0.023,
@@ -2015,17 +2055,17 @@
    "method": {
     "DEC": 0.435,
     "KO": 0.318,
-    "SUB": 0.247
+    "SUB": 0.248
    },
    "how": {
     "a": {
-     "DEC": 0.24,
-     "KO": 0.18,
-     "SUB": 0.212
+     "DEC": 0.242,
+     "KO": 0.182,
+     "SUB": 0.213
     },
     "b": {
-     "DEC": 0.195,
-     "KO": 0.138,
+     "DEC": 0.193,
+     "KO": 0.136,
      "SUB": 0.035
     }
    }
@@ -2082,7 +2122,7 @@
     "handle_b": 0.45,
     "bets_a": 0.67,
     "bets_b": 0.33,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -2239,6 +2279,11 @@
      "t": "2026-11-29T21:40Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "edge_a": 0.006,
@@ -2320,7 +2365,7 @@
     "handle_b": 0.1,
     "bets_a": 0.33,
     "bets_b": 0.67,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Middleweight",
@@ -2477,6 +2522,11 @@
      "t": "2026-11-29T21:40Z",
      "a": 110.0,
      "b": -130.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
+     "a": 110.0,
+     "b": -130.0
     }
    ],
    "edge_a": -0.001,
@@ -2558,7 +2608,7 @@
     "handle_b": 0.3,
     "bets_a": 0.6,
     "bets_b": 0.4,
-    "at": "2026-11-29T21:40Z"
+    "at": "2026-11-30T01:38Z"
    },
    "why": [],
    "weight_class": "Flyweight",
@@ -2665,11 +2715,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.43,
-    "handle_b": 0.57,
-    "bets_a": 0.56,
-    "bets_b": 0.44,
-    "at": "2026-11-29T21:40Z"
+    "handle_a": 0.45,
+    "handle_b": 0.55,
+    "bets_a": 0.57,
+    "bets_b": 0.43,
+    "at": "2026-11-30T01:38Z"
    },
    "why": [
     "Our chance 61% vs the line's 56% (5 points of value)",
@@ -2827,6 +2877,11 @@
     },
     {
      "t": "2026-11-29T21:40Z",
+     "a": -142.0,
+     "b": 120.0
+    },
+    {
+     "t": "2026-11-30T01:38Z",
      "a": -142.0,
      "b": 120.0
     }

@@ -8,8 +8,8 @@
  },
  "details": "I. Adesanya -166",
  "overUnder": 3.5,
- "overOdds": -188.0,
- "underOdds": 145.0,
+ "overOdds": -195.0,
+ "underOdds": 150.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
@@ -163,20 +163,20 @@
  },
  "current": {
   "over": {
-   "value": 1.53,
-   "displayValue": "25/47",
-   "alternateDisplayValue": "-188",
-   "decimal": 1.53,
-   "fraction": "25/47",
-   "american": "-188"
+   "value": 1.51,
+   "displayValue": "20/39",
+   "alternateDisplayValue": "-195",
+   "decimal": 1.51,
+   "fraction": "20/39",
+   "american": "-195"
   },
   "under": {
-   "value": 2.45,
-   "displayValue": "29/20",
-   "alternateDisplayValue": "+145",
-   "decimal": 2.45,
-   "fraction": "29/20",
-   "american": "+145"
+   "value": 2.5,
+   "displayValue": "6/4",
+   "alternateDisplayValue": "+150",
+   "decimal": 2.5,
+   "fraction": "6/4",
+   "american": "+150"
   },
   "total": {
    "alternateDisplayValue": "3.5",
