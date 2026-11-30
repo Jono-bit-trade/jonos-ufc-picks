@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-27",
+ "run_at": "2026-11-30",
  "best": {
   "features": "core+form",
   "learner": "logistic"
@@ -50,16 +50,16 @@
   {
    "features": "all",
    "learner": "boost",
-   "log_loss": 0.6589,
-   "brier": 0.2333,
-   "accuracy": 0.6095
+   "log_loss": 0.6588,
+   "brier": 0.2332,
+   "accuracy": 0.6106
   },
   {
    "features": "all",
    "learner": "blend",
-   "log_loss": 0.6518,
-   "brier": 0.23,
-   "accuracy": 0.6186
+   "log_loss": 0.6516,
+   "brier": 0.2299,
+   "accuracy": 0.6189
   }
  ],
  "stage2": [
