@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:23Z",
+ "updated": "2026-12-01T04:38Z",
  "event": "UFC Fight Night: Adesanya vs Magomedov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -14,7 +14,7 @@
   {
    "segment": "Prelims",
    "start": "2026-12-05T15:00Z",
-   "bouts": 7,
+   "bouts": 8,
    "tv": [
     "Paramount+"
    ]
@@ -39,14 +39,23 @@
    "record_a": "24-6-0",
    "record_b": "17-1-0",
    "experts": {
-    "picks_a": 2,
-    "picks_b": 1,
-    "high_a": 1,
+    "picks_a": 5,
+    "picks_b": 2,
+    "high_a": 2,
     "high_b": 1,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": true
+     },
      {
       "name": "Artem MMA",
       "side": "a",
@@ -57,12 +66,39 @@
       "winning": false
      },
      {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
+     {
       "name": "MMA Experts",
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Low",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
       "winning": false
      },
      {
@@ -77,12 +113,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.29,
-    "handle_b": 0.71,
-    "bets_a": 0.79,
-    "bets_b": 0.21,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.4,
+    "handle_b": 0.6,
+    "bets_a": 0.77,
+    "bets_b": 0.23,
+    "at": "2026-12-01T04:37Z"
    },
+   "why": [
+    "Close fight and 5 of 7 analysts pick Adesanya"
+   ],
    "weight_class": "Middleweight",
    "rounds": 5,
    "segment": "",
@@ -94,6 +133,12 @@
    "rating_b": 1709,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.438,
+   "p_a": 0.574,
+   "model_pick": "Israel Adesanya",
+   "tier": "Low",
+   "fair_odds_a": -135,
+   "fair_odds_b": 135,
    "market_p_a": 0.6,
    "odds_a": -166.0,
    "odds_b": 140.0,
@@ -281,15 +326,43 @@
      "t": "2026-11-30T20:23Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": -0.025,
    "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "our_pick": "Israel Adesanya",
+   "bet_to": -165,
+   "stake": 1.5,
+   "expert_lean": "Israel Adesanya",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-12-01T04:38Z",
+    "odds": -166.0
+   },
+   "method": {
+    "DEC": 0.52,
+    "KO": 0.35,
+    "SUB": 0.13
+   },
+   "how": {
+    "a": {
+     "DEC": 0.325,
+     "KO": 0.163,
+     "SUB": 0.086
+    },
+    "b": {
+     "DEC": 0.195,
+     "KO": 0.187,
+     "SUB": 0.044
+    }
+   },
+   "sample": true
   },
   {
    "a": "Ian Machado Garry",
@@ -301,14 +374,32 @@
    "record_a": "17-2-0",
    "record_b": "30-1-0",
    "experts": {
-    "picks_a": 2,
+    "picks_a": 6,
     "picks_b": 1,
-    "high_a": 0,
+    "high_a": 1,
     "high_b": 1,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
      {
       "name": "MMA Experts",
       "side": "b",
@@ -316,6 +407,24 @@
       "method": "Decision",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "206-136",
+      "units": -9.08,
       "winning": false
      },
      {
@@ -339,15 +448,12 @@
     ]
    },
    "splits": {
-    "handle_a": 0.15,
-    "handle_b": 0.85,
-    "bets_a": 0.61,
-    "bets_b": 0.39,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.29,
+    "handle_b": 0.71,
+    "bets_a": 0.59,
+    "bets_b": 0.41,
+    "at": "2026-12-01T04:37Z"
    },
-   "why": [
-    "Our chance 63% vs the line's 59% (4 points of value)"
-   ],
    "weight_class": "Welterweight",
    "rounds": 3,
    "segment": "",
@@ -359,12 +465,6 @@
    "rating_b": 1741,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.626,
-   "p_a": 0.627,
-   "model_pick": "Ian Machado Garry",
-   "tier": "Medium",
-   "fair_odds_a": -168,
-   "fair_odds_b": 168,
    "market_p_a": 0.593,
    "odds_a": -162.0,
    "odds_b": 136.0,
@@ -552,38 +652,20 @@
      "t": "2026-11-30T20:23Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
-   "edge_a": 0.034,
-   "pick": "Ian Machado Garry",
-   "our_pick": "Ian Machado Garry",
-   "bet_to": -160,
-   "stake": 0.75,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": {
-    "at": "2026-11-22T06:29Z",
-    "odds": -170.0
-   },
-   "method": {
-    "DEC": 0.474,
-    "KO": 0.332,
-    "SUB": 0.194
-   },
-   "how": {
-    "a": {
-     "DEC": 0.338,
-     "KO": 0.26,
-     "SUB": 0.029
-    },
-    "b": {
-     "DEC": 0.137,
-     "KO": 0.072,
-     "SUB": 0.165
-    }
-   },
-   "sample": true
+   "locked": true,
+   "hidden": true,
+   "our_pick": null,
+   "pick": null,
+   "stake": null,
+   "why": null,
+   "expert_lean": null
   },
   {
    "a": "Luke Riley",
@@ -595,14 +677,32 @@
    "record_a": "14-0-0",
    "record_b": "12-2-0",
    "experts": {
-    "picks_a": 3,
-    "picks_b": 0,
-    "high_a": 2,
+    "picks_a": 6,
+    "picks_b": 1,
+    "high_a": 3,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
      {
       "name": "DFS By The Numbers",
       "side": "a",
@@ -622,6 +722,15 @@
       "winning": false
      },
      {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
       "name": "Artem MMA",
       "side": "a",
       "conf": "Med",
@@ -629,15 +738,24 @@
       "record": "221-122",
       "units": -9.31,
       "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
      }
     ]
    },
    "splits": {
     "handle_a": 1.0,
     "handle_b": 0.0,
-    "bets_a": 1.0,
-    "bets_b": 0.0,
-    "at": "2026-11-30T01:38Z"
+    "bets_a": 0.91,
+    "bets_b": 0.09,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Featherweight",
    "rounds": 3,
@@ -797,6 +915,11 @@
      "t": "2026-11-30T20:23Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "locked": true,
@@ -817,8 +940,8 @@
    "record_a": "15-3-0",
    "record_b": "12-1-0",
    "experts": {
-    "picks_a": 1,
-    "picks_b": 2,
+    "picks_a": 3,
+    "picks_b": 4,
     "high_a": 1,
     "high_b": 0,
     "url": null,
@@ -826,12 +949,48 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
       "name": "MMA Experts",
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "217-125",
+      "units": -17.09,
       "winning": false
      },
      {
@@ -857,9 +1016,9 @@
    "splits": {
     "handle_a": 0.09,
     "handle_b": 0.91,
-    "bets_a": 0.08,
-    "bets_b": 0.92,
-    "at": "2026-11-30T01:38Z"
+    "bets_a": 0.1,
+    "bets_b": 0.9,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Welterweight",
    "rounds": 3,
@@ -872,11 +1031,11 @@
    "rating_b": 1580,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.378,
-   "odds_a": 154.0,
-   "odds_b": -185.0,
-   "best_a": 154.0,
-   "best_b": -185.0,
+   "market_p_a": 0.4,
+   "odds_a": 140.0,
+   "odds_b": -166.0,
+   "best_a": 140.0,
+   "best_b": -166.0,
    "open_a": 180.0,
    "open_b": -218.0,
    "books": 1.0,
@@ -885,8 +1044,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 154.0,
-     "b": -185.0
+     "a": 140.0,
+     "b": -166.0
     }
    ],
    "line_history": [
@@ -1019,6 +1178,11 @@
      "t": "2026-11-30T20:23Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": 140.0,
+     "b": -166.0
     }
    ],
    "locked": true,
@@ -1040,13 +1204,22 @@
    "record_b": "14-0-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 3,
+    "picks_b": 7,
     "high_a": 0,
-    "high_b": 3,
+    "high_b": 4,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "High",
+      "method": "Submission",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
      {
       "name": "Artem MMA",
       "side": "b",
@@ -1073,15 +1246,42 @@
       "record": "201-141",
       "units": -33.07,
       "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.16,
-    "handle_b": 0.84,
-    "bets_a": 0.07,
-    "bets_b": 0.93,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.2,
+    "handle_b": 0.8,
+    "bets_a": 0.12,
+    "bets_b": 0.88,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -1241,6 +1441,11 @@
      "t": "2026-11-30T20:23Z",
      "a": 260.0,
      "b": -325.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": 260.0,
+     "b": -325.0
     }
    ],
    "locked": true,
@@ -1261,14 +1466,32 @@
    "record_a": "7-0-0",
    "record_b": "20-12-1",
    "experts": {
-    "picks_a": 3,
-    "picks_b": 0,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
      {
       "name": "DFS By The Numbers",
       "side": "a",
@@ -1288,6 +1511,15 @@
       "winning": false
      },
      {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
       "name": "Artem MMA",
       "side": "a",
       "conf": "Low",
@@ -1295,15 +1527,24 @@
       "record": "221-122",
       "units": -9.31,
       "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Low",
+      "method": "Submission",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.45,
-    "handle_b": 0.55,
-    "bets_a": 0.62,
-    "bets_b": 0.38,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.49,
+    "handle_b": 0.51,
+    "bets_a": 0.68,
+    "bets_b": 0.32,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -1463,6 +1704,11 @@
      "t": "2026-11-30T20:23Z",
      "a": -185.0,
      "b": 154.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -185.0,
+     "b": 154.0
     }
    ],
    "locked": true,
@@ -1483,14 +1729,23 @@
    "record_a": "9-1-0",
    "record_b": "7-0-0",
    "experts": {
-    "picks_a": 0,
-    "picks_b": 3,
+    "picks_a": 2,
+    "picks_b": 5,
     "high_a": 0,
     "high_b": 3,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
      {
       "name": "Artem MMA",
       "side": "b",
@@ -1517,15 +1772,42 @@
       "record": "201-141",
       "units": -33.07,
       "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 1.0,
-    "handle_b": 0.0,
-    "bets_a": 1.0,
-    "bets_b": 0.0,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.06,
+    "handle_b": 0.94,
+    "bets_a": 0.64,
+    "bets_b": 0.36,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -1538,11 +1820,11 @@
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
-   "market_p_a": 0.563,
-   "odds_a": -142.0,
-   "odds_b": 120.0,
-   "best_a": -142.0,
-   "best_b": 120.0,
+   "market_p_a": 0.551,
+   "odds_a": -135.0,
+   "odds_b": 114.0,
+   "best_a": -135.0,
+   "best_b": 114.0,
    "open_a": -110.0,
    "open_b": -110.0,
    "books": 1.0,
@@ -1551,8 +1833,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -142.0,
-     "b": 120.0
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "line_history": [
@@ -1685,9 +1967,14 @@
      "t": "2026-11-30T20:23Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
-   "locked": false,
+   "locked": true,
    "hidden": true,
    "our_pick": null,
    "pick": null,
@@ -1705,8 +1992,8 @@
    "record_a": "16-2-0",
    "record_b": "15-1-0",
    "experts": {
-    "picks_a": 2,
-    "picks_b": 1,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 1,
     "high_b": 0,
     "url": null,
@@ -1714,12 +2001,30 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
       "name": "MMA Experts",
       "side": "a",
       "conf": "High",
       "method": "Submission",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
       "winning": false
      },
      {
@@ -1732,6 +2037,15 @@
       "winning": false
      },
      {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
+     {
       "name": "DFS By The Numbers",
       "side": "a",
       "conf": "Med",
@@ -1739,15 +2053,24 @@
       "record": "213-126",
       "units": -22.32,
       "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
      }
     ]
    },
    "splits": {
     "handle_a": 0.06,
     "handle_b": 0.94,
-    "bets_a": 0.59,
-    "bets_b": 0.41,
-    "at": "2026-11-30T01:38Z"
+    "bets_a": 0.55,
+    "bets_b": 0.45,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -1760,11 +2083,11 @@
    "rating_b": 1553,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.614,
-   "odds_a": -175.0,
-   "odds_b": 150.0,
-   "best_a": -175.0,
-   "best_b": 150.0,
+   "market_p_a": 0.622,
+   "odds_a": -185.0,
+   "odds_b": 154.0,
+   "best_a": -185.0,
+   "best_b": 154.0,
    "open_a": -148.0,
    "open_b": 124.0,
    "books": 1.0,
@@ -1773,8 +2096,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -175.0,
-     "b": 150.0
+     "a": -185.0,
+     "b": 154.0
     }
    ],
    "line_history": [
@@ -1907,6 +2230,11 @@
      "t": "2026-11-30T20:23Z",
      "a": -175.0,
      "b": 150.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -185.0,
+     "b": 154.0
     }
    ],
    "locked": false,
@@ -1927,8 +2255,8 @@
    "record_a": "21-5-0",
    "record_b": "17-6-0",
    "experts": {
-    "picks_a": 3,
-    "picks_b": 0,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
     "url": null,
@@ -1936,12 +2264,39 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
       "name": "Artem MMA",
       "side": "a",
       "conf": "Med",
       "method": "Decision",
       "record": "221-122",
       "units": -9.31,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "217-125",
+      "units": -17.09,
       "winning": false
      },
      {
@@ -1961,15 +2316,24 @@
       "record": "201-141",
       "units": -33.07,
       "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.55,
-    "handle_b": 0.45,
-    "bets_a": 0.67,
-    "bets_b": 0.33,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.54,
+    "handle_b": 0.46,
+    "bets_a": 0.63,
+    "bets_b": 0.37,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -2129,9 +2493,14 @@
      "t": "2026-11-30T20:23Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
-   "locked": false,
+   "locked": true,
    "hidden": true,
    "our_pick": null,
    "pick": null,
@@ -2149,8 +2518,8 @@
    "record_a": "8-1-0",
    "record_b": "11-3-0",
    "experts": {
-    "picks_a": 0,
-    "picks_b": 3,
+    "picks_a": 2,
+    "picks_b": 5,
     "high_a": 0,
     "high_b": 1,
     "url": null,
@@ -2158,12 +2527,48 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
       "name": "MMA Experts",
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "217-125",
+      "units": -17.09,
       "winning": false
      },
      {
@@ -2187,11 +2592,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.9,
-    "handle_b": 0.1,
-    "bets_a": 0.33,
-    "bets_b": 0.67,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.89,
+    "handle_b": 0.11,
+    "bets_a": 0.36,
+    "bets_b": 0.64,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Middleweight",
    "rounds": 3,
@@ -2351,9 +2756,14 @@
      "t": "2026-11-30T20:23Z",
      "a": 110.0,
      "b": -130.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": 110.0,
+     "b": -130.0
     }
    ],
-   "locked": false,
+   "locked": true,
    "hidden": true,
    "our_pick": null,
    "pick": null,
@@ -2371,8 +2781,8 @@
    "record_a": "15-9-2",
    "record_b": "17-5-0",
    "experts": {
-    "picks_a": 2,
-    "picks_b": 1,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
     "url": null,
@@ -2380,12 +2790,39 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
       "name": "Artem MMA",
       "side": "b",
       "conf": "Med",
       "method": "Submission",
       "record": "221-122",
       "units": -9.31,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "217-125",
+      "units": -17.09,
       "winning": false
      },
      {
@@ -2405,15 +2842,24 @@
       "record": "201-141",
       "units": -33.07,
       "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.7,
-    "handle_b": 0.3,
-    "bets_a": 0.6,
-    "bets_b": 0.4,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.6,
+    "handle_b": 0.4,
+    "bets_a": 0.64,
+    "bets_b": 0.36,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -2456,14 +2902,23 @@
    "record_a": "9-0-0",
    "record_b": "13-2-0",
    "experts": {
-    "picks_a": 2,
-    "picks_b": 1,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 2,
     "high_b": 1,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
      {
       "name": "Artem MMA",
       "side": "a",
@@ -2490,15 +2945,42 @@
       "record": "201-141",
       "units": -33.07,
       "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "217-125",
+      "units": -17.09,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Low",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.45,
-    "handle_b": 0.55,
-    "bets_a": 0.57,
-    "bets_b": 0.43,
-    "at": "2026-11-30T01:38Z"
+    "handle_a": 0.93,
+    "handle_b": 0.07,
+    "bets_a": 0.61,
+    "bets_b": 0.39,
+    "at": "2026-12-01T04:37Z"
    },
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -2511,11 +2993,11 @@
    "rating_b": 1421,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.563,
-   "odds_a": -142.0,
-   "odds_b": 120.0,
-   "best_a": -142.0,
-   "best_b": 120.0,
+   "market_p_a": 0.551,
+   "odds_a": -135.0,
+   "odds_b": 114.0,
+   "best_a": -135.0,
+   "best_b": 114.0,
    "open_a": -130.0,
    "open_b": 110.0,
    "books": 1.0,
@@ -2524,8 +3006,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -142.0,
-     "b": 120.0
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "line_history": [
@@ -2658,6 +3140,11 @@
      "t": "2026-11-30T20:23Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-01T04:38Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "locked": true,
@@ -2678,14 +3165,23 @@
    "record_a": "14-3-0",
    "record_b": "19-7-0",
    "experts": {
-    "picks_a": 3,
-    "picks_b": 0,
+    "picks_a": 5,
+    "picks_b": 2,
     "high_a": 2,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "216-117",
+      "units": 0.14,
+      "winning": false
+     },
      {
       "name": "Artem MMA",
       "side": "a",
@@ -2702,6 +3198,33 @@
       "method": "Decision",
       "record": "201-141",
       "units": -33.07,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "217-126",
+      "units": -8.21,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "206-136",
+      "units": -9.08,
+      "winning": false
+     },
+     {
+      "name": "JakeGerberMMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "217-125",
+      "units": -17.09,
       "winning": false
      },
      {
@@ -2746,10 +3269,52 @@
    "stake": null,
    "why": null,
    "expert_lean": null
+  },
+  {
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "a_slug": "anvarbek-daniyalbekov",
+   "b_slug": "robert-bryczek",
+   "a_id": "5212599",
+   "b_id": "4341572",
+   "record_a": "8-0-0",
+   "record_b": "18-8-0",
+   "experts": null,
+   "splits": null,
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2026-12-05T15:00Z",
+   "state": "pre",
+   "status": "Sat, December 5th at 10:00 AM EST",
+   "result": null,
+   "rating_a": 1500,
+   "rating_b": 1456,
+   "debut_a": true,
+   "debut_b": false,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "locked": false,
+   "hidden": true,
+   "our_pick": null,
+   "pick": null,
+   "stake": null,
+   "why": null,
+   "expert_lean": null
   }
  ],
  "final": false,
  "final_at": "2026-12-05T14:07Z",
  "gated": true,
- "locked_count": 5
+ "locked_count": 9
 }
