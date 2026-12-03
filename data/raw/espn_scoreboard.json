@@ -458,7 +458,7 @@
      }
     },
     {
-     "label": "UFC Fight Night: Adesanya vs Magomedov",
+     "label": "UFC Fight Night: Adesanya vs Kopylov",
      "startDate": "2026-12-05T18:00Z",
      "endDate": "2026-12-06T07:59Z",
      "event": {
@@ -488,7 +488,7 @@
    "id": "600062700",
    "uid": "s:3301~l:3321~e:600062700",
    "date": "2026-12-05T15:00Z",
-   "name": "UFC Fight Night: Adesanya vs Magomedov",
+   "name": "UFC Fight Night: Adesanya vs Kopylov",
    "shortName": "UFC Fight Night",
    "season": {
     "year": 2026,
@@ -2111,132 +2111,6 @@
      "format": {
       "regulation": {
        "periods": 3
-      }
-     },
-     "startDate": "2026-12-05T18:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401933595",
-     "uid": "s:3301~l:3321~e:600062700~c:401933595",
-     "date": "2026-12-05T18:00Z",
-     "endDate": "2026-12-05T18:00Z",
-     "type": {
-      "id": "972",
-      "abbreviation": "Middleweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
-     "venue": {
-      "id": "11170",
-      "fullName": "ANB Arena",
-      "address": {
-       "city": "Riyadh",
-       "country": "Saudi Arabia"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4285679",
-       "uid": "s:3301~a:4285679",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Israel Adesanya",
-        "displayName": "Israel Adesanya",
-        "shortName": "I. Adesanya",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/ngr.png",
-         "alt": "Nigeria",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "24-6-0"
-        }
-       ]
-      },
-      {
-       "id": "4421784",
-       "uid": "s:3301~a:4421784",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Shara Magomedov",
-        "displayName": "Shara Magomedov",
-        "shortName": "S. Magomedov",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-         "alt": "Russia",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "17-1-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
-      "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 1:00 PM EST",
-       "shortDetail": "12/5 - 1:00 PM EST"
-      }
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 5
       }
      },
      "startDate": "2026-12-05T18:00Z",

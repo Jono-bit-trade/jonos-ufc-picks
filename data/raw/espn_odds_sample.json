@@ -6,7 +6,7 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "I. Machado Garry -162",
+ "details": "I. Machado Garry -155",
  "overUnder": 4.5,
  "spread": -5.5,
  "overOdds": -215.0,
@@ -14,7 +14,7 @@
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 136,
+  "moneyLine": 130,
   "spreadOdds": -140.0,
   "open": {
    "favorite": false,
@@ -79,12 +79,12 @@
     "american": "-140"
    },
    "moneyLine": {
-    "value": 2.36,
-    "displayValue": "34/25",
-    "alternateDisplayValue": "+136",
-    "decimal": 2.36,
-    "fraction": "34/25",
-    "american": "+136"
+    "value": 2.3,
+    "displayValue": "13/10",
+    "alternateDisplayValue": "+130",
+    "decimal": 2.3,
+    "fraction": "13/10",
+    "american": "+130"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -120,7 +120,7 @@
  "homeAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -162,
+  "moneyLine": -155,
   "spreadOdds": 105.0,
   "open": {
    "favorite": true,
@@ -185,12 +185,12 @@
     "american": "+105"
    },
    "moneyLine": {
-    "value": 1.61,
-    "displayValue": "50/81",
-    "alternateDisplayValue": "-162",
-    "decimal": 1.61,
-    "fraction": "50/81",
-    "american": "-162"
+    "value": 1.64,
+    "displayValue": "20/31",
+    "alternateDisplayValue": "-155",
+    "decimal": 1.64,
+    "fraction": "20/31",
+    "american": "-155"
    },
    "victoryMethod": {
     "koTkoDq": {
