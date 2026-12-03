@@ -2154,3 +2154,38 @@ details.stage-note[open] summary{margin-bottom:4px}
   .lp-t td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:#7d8491;margin-bottom:2px}
   .lp-t tr:has(td[data-l]:only-of-type){grid-template-columns:1fr}
 }
+
+/* bet slip (card page) */
+.betslip{margin:14px 0;border:1px solid #2c2f37;border-radius:6px;background:#141519;padding:0 16px}
+.betslip summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:12px;padding:13px 0;flex-wrap:wrap}
+.betslip summary::-webkit-details-marker{display:none}
+.betslip summary b{font-size:18px;color:#fff}
+.betslip summary span{color:#9aa1ad;font-size:14px}
+.betslip summary::after{content:"Show";margin-left:auto;color:#8b93a2;font-size:13px}
+.betslip[open] summary::after{content:"Hide"}
+.bs-unit{display:flex;align-items:center;gap:12px;margin:0 0 10px;flex-wrap:wrap}
+.bs-unit label{color:#c9ced8;font-size:14px}
+.bs-unit input{width:72px;margin-left:4px;padding:5px 8px;background:#0d0e12;border:1px solid #343844;border-radius:4px;color:#fff;font:inherit}
+.bs-t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.bs-t th{font-size:12px;color:#8b93a2;text-align:left;font-weight:600;padding:6px 8px;border-bottom:1px solid #2c2f37}
+.bs-t td{padding:9px 8px;border-bottom:1px solid #22252c;color:#e6e8ec;vertical-align:top}
+.bs-t td b{color:#fff}
+.bs-t td small{display:block;color:#8b93a2;font-size:12px}
+.bs-t tfoot td{font-weight:700;border-bottom:0}
+.bs-t .bs-over td{opacity:.55}
+.bs-copy{width:100%;margin:0 0 10px;background:#0d0e12;color:#e6e8ec;border:1px solid #343844;border-radius:4px;padding:8px;font:13px/1.4 ui-monospace,monospace}
+.betslip .note{margin:10px 0 14px}
+@media (max-width:640px){.bs-t th:nth-child(3),.bs-t td:nth-child(3){display:none}.bs-t td,.bs-t th{padding:8px 5px}}
+.bs-t .sm-only{display:none}
+@media (max-width:640px){
+  .betslip{padding:0 10px}
+  .bs-t{table-layout:fixed}
+  .bs-t th:nth-child(1){width:42%}
+  .bs-t th:last-child{font-size:0}.bs-t th:last-child .sm-only{display:inline;font-size:12px}
+  .bs-t td{font-size:14px}.bs-t td small{font-size:11px}
+  .bs-t td:first-child b{display:block;line-height:1.2}
+}
+.bs-t td{overflow-wrap:anywhere}
+.bs-t td small{white-space:normal}
+@media (max-width:640px){.bs-t td:first-child{padding-right:8px}.bs-t th:nth-child(2){width:20%}.bs-t th:nth-child(4){width:18%}}
+.bs-t td b{white-space:normal!important;overflow-wrap:anywhere}
