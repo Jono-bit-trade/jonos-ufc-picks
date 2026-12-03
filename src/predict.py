@@ -631,6 +631,12 @@ def main():
             # shift during the week, and the two analyst picks pulled at UFC 334 both won. Model picks are
             # still pulled when their edge is gone (tested on 2023-26 lines).
             q0 = last.loc[fid]
+            # no line now means the books took the fight down: usually a withdrawal or a new opponent.
+            # Nothing posted stays up on it (Dec 2026: Magomedov withdrew, the Adesanya pick stayed up)
+            if pd.isna(up.at[fid, "odds_a"]) or pd.isna(up.at[fid, "odds_b"]):
+                if q0.get("our_pick") == up.at[fid, "our_pick"] and isinstance(q0.get("our_pick"), str) and up.at[fid, "state"] == "pre":
+                    up.at[fid, "our_pick"], up.at[fid, "stake"] = None, None
+                continue
             if isinstance(q0.get("our_pick"), str) and q0.get("our_pick") == q0.get("expert_lean") and q0.get("our_pick") != q0.get("pick") \
                     and q0["our_pick"] in (up.at[fid, "a"], up.at[fid, "b"]) and up.at[fid, "our_pick"] != q0["our_pick"]:
                 up.at[fid, "our_pick"] = q0["our_pick"]
