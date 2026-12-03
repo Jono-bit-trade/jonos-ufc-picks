@@ -221,6 +221,10 @@ def apply_card_changes(card):
         return card
     ch = pd.read_csv(f, dtype=str).fillna("")
     card = card.copy()
+    for col in ("a", "b", "espn_id_a", "espn_id_b", "record_a", "record_b", "country_a", "country_b", "event",
+                "espn_odds_a", "espn_odds_b", "espn_open_a", "espn_open_b", "espn_book"):
+        if col in card:
+            card[col] = card[col].astype(object)   # newer pandas won't mix types in a column
     for _, c in ch[ch["date"].isin(card["date"].astype(str))].iterrows():
         if (card["a"].eq(c["in"]) | card["b"].eq(c["in"])).any():
             continue   # ESPN already has it
@@ -230,7 +234,7 @@ def apply_card_changes(card):
                 continue
             card.loc[hit, s] = c["in"]
             if c["in_espn_id"]:
-                card.loc[hit, f"espn_id_{s}"] = int(c["in_espn_id"])
+                card.loc[hit, f"espn_id_{s}"] = int(c["in_espn_id"]) if card[f"espn_id_{s}"].map(lambda v: isinstance(v, (int, float))).all() else c["in_espn_id"]
             if c["in_record"]:
                 card.loc[hit, f"record_{s}"] = c["in_record"]
             if c["in_country"] and f"country_{s}" in card:
