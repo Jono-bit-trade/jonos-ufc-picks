@@ -780,12 +780,16 @@ window.setPicksOnly = setPicksOnly;
 // ---- bet slip: each open pick in dollars, and as prediction-market contracts (pay $1 if they win) ----
 const cents = o => o == null ? null : 100 * (o < 0 ? -o / (-o + 100) : 100 / (o + 100));
 function unitSize() { try { const v = +localStorage.getItem("unitUsd"); return v > 0 ? v : 50; } catch (e) { return 50; } }
+// fees per contract in cents (Robinhood: up to 1¢ commission plus up to 1¢ exchange fee)
+function feeC() { try { const v = localStorage.getItem("feeCents"); return v != null && +v >= 0 ? +v : 2; } catch (e) { return 2; } }
+function setFee(v) { v = +v; if (v >= 0 && v < 20) { try { localStorage.setItem("feeCents", v); } catch (e) {} } setUnit(unitSize()); }
 function setUnit(v) { v = Math.round(+v * 100) / 100; if (v > 0) { try { localStorage.setItem("unitUsd", v); } catch (e) {} } requestAnimationFrame(() => { const el = $("#betslip"); if (el && el.isConnected && el.parentNode) try { el.outerHTML = unitSlip(window._slipP); } catch (e) {} }); }
 function slipRows(p) {
   const U = unitSize();
   return p.fights.filter(f => f.our_pick && f.stake && (!f.state || f.state === "pre")).map(f => {
-    const isA = f.our_pick === f.a, o = isA ? f.odds_a : f.odds_b, usd = f.stake * U, c = cents(o), mx = cents(f.bet_to);
-    return {f, name: f.our_pick, opp: isA ? f.b : f.a, o, usd, c, n: c ? Math.floor(usd / (c / 100)) : null, mx, over: c != null && mx != null && c > mx + 0.01};
+    // "max" is the most to pay before fees: the bet-to price in cents, less the fee per contract
+    const isA = f.our_pick === f.a, o = isA ? f.odds_a : f.odds_b, usd = f.stake * U, c = cents(o), fee = feeC(), mx0 = cents(f.bet_to), mx = mx0 == null ? null : mx0 - fee;
+    return {f, name: f.our_pick, opp: isA ? f.b : f.a, o, usd, c, n: c ? Math.floor(usd / ((c + fee) / 100)) : null, mx, over: c != null && mx != null && c > mx + 0.01};
   }).sort((x, y) => y.usd - x.usd || (x.c || 0) - (y.c || 0));
 }
 function unitSlip(p) {
@@ -795,19 +799,21 @@ function unitSlip(p) {
   if (!R.length) return "";
   const tot = R.filter(r => !r.over).reduce((a, r) => a + r.usd, 0), money = v => "$" + (Math.round(v * 100) / 100).toFixed(v % 1 ? 2 : 0);
   return `<details class="betslip" id="betslip"${(() => { try { return localStorage.getItem("slipOpen") === "0" ? "" : " open"; } catch (e) { return " open"; } })()} ontoggle="try{localStorage.setItem('slipOpen',this.open?'1':'0')}catch(e){}">
-    <summary><b>Bet slip</b><span>${R.filter(r => !r.over).length} bet${R.filter(r => !r.over).length === 1 ? "" : "s"} · ${money(tot)} at ${money(U)} a unit${R.some(r => r.over) ? ` · ${R.filter(r => r.over).length} past the price` : ""}</span></summary>
+    <summary><b>Bet slip</b><span>${R.filter(r => !r.over).length} bet${R.filter(r => !r.over).length === 1 ? "" : "s"} · ${money(tot)} at ${money(U)} a unit${R.some(r => r.over) ? ` · ${R.filter(r => r.over).length} more if the price is right` : ""}</span></summary>
     <div class="bs-unit"><label>1 unit = $<input type="number" min="1" step="1" value="${U}" inputmode="decimal" onchange="setUnit(this.value)"></label>
+      <label>Fees ¢ per contract <input type="number" min="0" max="10" step="0.5" value="${feeC()}" inputmode="decimal" onchange="setFee(this.value)" style="width:56px"></label>
       <button type="button" class="pill" onclick="copySlip()">Copy slip</button></div>
     <div class="tablewrap"><table class="bs-t"><thead><tr><th>Bet</th><th>Spend</th><th>Price now</th><th>Contracts</th><th>Don't pay over<span class="sm-only">Max</span></th></tr></thead><tbody>
     ${R.map(r => `<tr class="${r.over ? "bs-over" : ""}"><td><b>${esc(r.name)}</b><small>vs ${esc(r.opp)} · ${odds(r.o)}</small></td><td>${money(r.usd)}<small>${r.f.stake}u</small></td>
-      <td>${r.c == null ? "–" : Math.round(r.c) + "¢"}</td><td>${r.n ?? "–"}</td><td>${r.mx == null ? "–" : Math.floor(r.mx) + "¢"}<small>${r.f.bet_to != null ? odds(r.f.bet_to) : ""}</small>${r.over ? `<small class="lost">Past it: skip</small>` : ""}</td></tr>`).join("")}
+      <td>${r.c == null ? "–" : Math.round(r.c) + "¢"}</td><td>${r.n ?? "–"}</td><td>${r.mx == null ? "–" : Math.floor(r.mx) + "¢"}<small>${r.f.bet_to != null ? odds(r.f.bet_to) : ""}</small>${r.over ? `<small class="lost">Books are past this. Bet only if the app shows Max or less</small>` : ""}</td></tr>`).join("")}
     </tbody><tfoot><tr><td>Total</td><td>${money(tot)}</td><td colspan="3"></td></tr></tfoot></table></div>
-    <p class="note">Prices are the sportsbook line in cents. On a prediction market like Kalshi, buy Yes on the fighter; your price will differ a little, so divide the spend by the price you see for the contract count, plus their small fee. Skip any bet priced above "Don't pay over". ${p.final ? "Final picks." : "Early picks: check back on fight day for anything added or pulled."}</p>
+    <p class="note">On Robinhood or Kalshi, buy Yes on the fighter. "Price now" is the sportsbook line in cents; the app's price will differ a little. <b>Compare the app's price with Max</b>: Max is the most to pay, with the fees already taken off, so if the app shows more than Max, skip it. Contracts = spend ÷ (price + fees). ${p.final ? "Final picks." : "Early picks: check back on fight day for anything added or pulled."}</p>
   </details>`;
 }
 function copySlip() {
   const p = window._slipP, R = slipRows(p), U = unitSize();
-  const t = [`${p.event} — bet slip ($${U} a unit)`, ...R.map(r => `${r.name}: $${r.usd.toFixed(2).replace(/\.00$/, "")} (${r.f.stake}u) at ${odds(r.o)} / ${r.c == null ? "-" : Math.round(r.c) + "c"}${r.n ? `, ${r.n} contracts` : ""}${r.mx != null ? `, don't pay over ${Math.floor(r.mx)}c` : ""}${r.over ? " (past the price now: skip)" : ""}`),
+  const t = [`${p.event} — bet slip ($${U} a unit)`, ...R.map(r => `${r.name}: $${r.usd.toFixed(2).replace(/\.00$/, "")} (${r.f.stake}u) at ${odds(r.o)} / ${r.c == null ? "-" : Math.round(r.c) + "c"}${r.n ? `, ${r.n} contracts` : ""}${r.mx != null ? `, don't pay over ${Math.floor(r.mx)}c` : ""}${r.over ? " (books are past this: only if the app shows the max or less)" : ""}`),
+    `Max prices allow ${feeC()}c a contract in fees.`,
     `Total: $${R.filter(r => !r.over).reduce((a, r) => a + r.usd, 0).toFixed(2).replace(/\.00$/, "")}`].join("\n");
   const btn = document.querySelector("#betslip .bs-unit .pill");
   (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { if (btn) { btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy slip", 1800); } },
