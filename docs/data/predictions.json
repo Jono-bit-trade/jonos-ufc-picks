@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:54Z",
+ "updated": "2026-12-03T03:57Z",
  "event": "UFC Fight Night: Adesanya vs Magomedov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -113,9 +113,7 @@
     ]
    },
    "splits": null,
-   "why": [
-    "Close fight and 5 of 7 analysts pick Adesanya"
-   ],
+   "why": [],
    "weight_class": "Middleweight",
    "rounds": 5,
    "segment": "",
@@ -129,7 +127,7 @@
    "debut_b": false,
    "p_model_a": 0.438,
    "p_a": 0.438,
-   "model_pick": "Israel Adesanya",
+   "model_pick": "Shara Magomedov",
    "tier": "Low",
    "fair_odds_a": 128,
    "fair_odds_b": -128,
@@ -348,16 +346,13 @@
    ],
    "edge_a": null,
    "pick": null,
-   "our_pick": "Israel Adesanya",
+   "our_pick": null,
    "bet_to": null,
-   "stake": 1.0,
-   "expert_lean": "Israel Adesanya",
+   "stake": null,
+   "expert_lean": null,
    "check_news": false,
    "moved_against": false,
-   "posted": {
-    "at": "2026-12-01T04:38Z",
-    "odds": -166.0
-   },
+   "posted": null,
    "method": {
     "DEC": 0.505,
     "KO": 0.372,
@@ -464,7 +459,7 @@
     "handle_b": 0.67,
     "bets_a": 0.67,
     "bets_b": 0.33,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Garry",
@@ -505,11 +500,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-22T20:41Z",
-     "a": -175.0,
-     "b": 150.0
-    },
     {
      "t": "2026-11-22T21:07Z",
      "a": -175.0,
@@ -704,6 +694,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": 0.034,
@@ -824,7 +819,7 @@
     "handle_b": 0.03,
     "bets_a": 0.92,
     "bets_b": 0.08,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Riley",
@@ -1036,6 +1031,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -125.0,
      "b": 105.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -125.0,
+     "b": 105.0
     }
    ],
    "edge_a": 0.082,
@@ -1156,7 +1156,7 @@
     "handle_b": 0.93,
     "bets_a": 0.09,
     "bets_b": 0.91,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [],
    "weight_class": "Welterweight",
@@ -1363,6 +1363,11 @@
      "t": "2026-12-03T03:54Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "edge_a": 0.057,
@@ -1480,7 +1485,7 @@
     "handle_b": 0.81,
     "bets_a": 0.13,
     "bets_b": 0.87,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -1687,6 +1692,11 @@
      "t": "2026-12-03T03:54Z",
      "a": 260.0,
      "b": -325.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": 260.0,
+     "b": -325.0
     }
    ],
    "edge_a": 0.044,
@@ -1800,11 +1810,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.43,
-    "handle_b": 0.57,
+    "handle_a": 0.42,
+    "handle_b": 0.58,
     "bets_a": 0.7,
     "bets_b": 0.3,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Our chance 64% vs the line's 60% (4 points of value)",
@@ -2014,6 +2024,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -170.0,
      "b": 142.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -170.0,
+     "b": 142.0
     }
    ],
    "edge_a": 0.035,
@@ -2134,7 +2149,7 @@
     "handle_b": 0.72,
     "bets_a": 0.78,
     "bets_b": 0.22,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Gnizditskiy",
@@ -2346,6 +2361,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
    "edge_a": -0.025,
@@ -2466,7 +2486,7 @@
     "handle_b": 0.89,
     "bets_a": 0.69,
     "bets_b": 0.31,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -2673,6 +2693,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -185.0,
      "b": 154.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -185.0,
+     "b": 154.0
     }
    ],
    "edge_a": 0.022,
@@ -2790,7 +2815,7 @@
     "handle_b": 0.57,
     "bets_a": 0.68,
     "bets_b": 0.32,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Rebecki",
@@ -3000,6 +3025,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "edge_a": 0.006,
@@ -3120,7 +3150,7 @@
     "handle_b": 0.78,
     "bets_a": 0.31,
     "bets_b": 0.69,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Duclos",
@@ -3332,6 +3362,11 @@
      "t": "2026-12-03T03:54Z",
      "a": 110.0,
      "b": -130.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": 110.0,
+     "b": -130.0
     }
    ],
    "edge_a": -0.001,
@@ -3452,7 +3487,7 @@
     "handle_b": 0.47,
     "bets_a": 0.53,
     "bets_b": 0.47,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [],
    "weight_class": "Flyweight",
@@ -3599,7 +3634,7 @@
     "handle_b": 0.16,
     "bets_a": 0.57,
     "bets_b": 0.43,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Andrusca",
@@ -3811,6 +3846,11 @@
      "t": "2026-12-03T03:54Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "edge_a": 0.043,
@@ -3999,7 +4039,7 @@
     "handle_b": 0.07,
     "bets_a": 0.92,
     "bets_b": 0.08,
-    "at": "2026-12-03T03:53Z"
+    "at": "2026-12-03T03:57Z"
    },
    "why": [],
    "weight_class": "Middleweight",
@@ -4059,6 +4099,11 @@
     },
     {
      "t": "2026-12-03T03:54Z",
+     "a": -238.0,
+     "b": 195.0
+    },
+    {
+     "t": "2026-12-03T03:57Z",
      "a": -238.0,
      "b": 195.0
     }
