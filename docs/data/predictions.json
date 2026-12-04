@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:06Z",
+ "updated": "2026-12-04T11:32Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -40,11 +40,11 @@
    "record_b": "16-5-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.3,
-    "handle_b": 0.7,
-    "bets_a": 0.56,
-    "bets_b": 0.44,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.29,
+    "handle_b": 0.71,
+    "bets_a": 0.49,
+    "bets_b": 0.51,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Middleweight",
@@ -89,6 +89,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": -175.0,
+     "b": 145.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": -175.0,
      "b": 145.0
     }
@@ -204,11 +209,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.37,
-    "handle_b": 0.63,
-    "bets_a": 0.67,
-    "bets_b": 0.33,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.41,
+    "handle_b": 0.59,
+    "bets_a": 0.68,
+    "bets_b": 0.32,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Garry",
@@ -249,11 +254,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -180.0,
-     "b": 150.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -180.0,
@@ -448,6 +448,11 @@
      "t": "2026-12-03T22:06Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
    "edge_a": 0.007,
@@ -568,7 +573,7 @@
     "handle_b": 0.04,
     "bets_a": 0.9,
     "bets_b": 0.1,
-    "at": "2026-12-03T22:06Z"
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Riley",
@@ -611,11 +616,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -148.0,
-     "b": 124.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -148.0,
@@ -808,6 +808,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": -125.0,
+     "b": 105.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": -125.0,
      "b": 105.0
     }
@@ -926,11 +931,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.07,
-    "handle_b": 0.93,
+    "handle_a": 0.06,
+    "handle_b": 0.94,
     "bets_a": 0.08,
     "bets_b": 0.92,
-    "at": "2026-12-03T22:06Z"
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Welterweight",
@@ -968,11 +973,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": 164.0,
-     "b": -198.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": 164.0,
@@ -1165,6 +1165,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1282,9 +1287,9 @@
    "splits": {
     "handle_a": 0.17,
     "handle_b": 0.83,
-    "bets_a": 0.11,
-    "bets_b": 0.89,
-    "at": "2026-12-03T22:06Z"
+    "bets_a": 0.1,
+    "bets_b": 0.9,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -1322,11 +1327,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": 245.0,
-     "b": -305.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": 245.0,
@@ -1519,6 +1519,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": 260.0,
+     "b": -325.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": 260.0,
      "b": -325.0
     }
@@ -1634,11 +1639,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.43,
-    "handle_b": 0.57,
-    "bets_a": 0.69,
-    "bets_b": 0.31,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.36,
+    "handle_b": 0.64,
+    "bets_a": 0.7,
+    "bets_b": 0.3,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Our chance 65% vs the line's 62% (3 points of value)",
@@ -1679,11 +1684,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -192.0,
-     "b": 160.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -192.0,
@@ -1876,6 +1876,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": -180.0,
+     "b": 150.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": -180.0,
      "b": 150.0
     }
@@ -1994,17 +1999,17 @@
     ]
    },
    "splits": {
-    "handle_a": 0.38,
-    "handle_b": 0.62,
-    "bets_a": 0.84,
-    "bets_b": 0.16,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.42,
+    "handle_b": 0.58,
+    "bets_a": 0.79,
+    "bets_b": 0.21,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Gnizditskiy",
-    "Our chance 46% vs the line's 44% (2 points of value)",
+    "Our chance 45% vs the line's 43% (2 points of value)",
     "Opponent is back from a 15+ month layoff (those fighters win less than priced)",
-    "Bigger bettors on him: 62% of DraftKings money from 16% of bets"
+    "Bigger bettors on him: 58% of DraftKings money from 21% of bets"
    ],
    "weight_class": "Light Heavyweight",
    "rounds": 3,
@@ -2018,16 +2023,16 @@
    "debut_a": false,
    "debut_b": true,
    "p_model_a": 0.543,
-   "p_a": 0.538,
+   "p_a": 0.547,
    "model_pick": "Ivan Gnizditskiy",
    "tier": "Low",
-   "fair_odds_a": -116,
-   "fair_odds_b": 116,
-   "market_p_a": 0.563,
-   "odds_a": -142.0,
-   "odds_b": 120.0,
-   "best_a": -142.0,
-   "best_b": 120.0,
+   "fair_odds_a": -121,
+   "fair_odds_b": 121,
+   "market_p_a": 0.572,
+   "odds_a": -148.0,
+   "odds_b": 124.0,
+   "best_a": -148.0,
+   "best_b": 124.0,
    "open_a": -110.0,
    "open_b": -110.0,
    "books": 1.0,
@@ -2036,16 +2041,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -142.0,
-     "b": 120.0
+     "a": -148.0,
+     "b": 124.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -118.0,
-     "b": -102.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -118.0,
@@ -2240,9 +2240,14 @@
      "t": "2026-12-03T22:06Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
-   "edge_a": -0.026,
+   "edge_a": -0.025,
    "pick": null,
    "our_pick": "Ivan Gnizditskiy",
    "bet_to": -165,
@@ -2256,19 +2261,19 @@
    },
    "method": {
     "DEC": 0.387,
-    "KO": 0.452,
-    "SUB": 0.161
+    "KO": 0.451,
+    "SUB": 0.162
    },
    "how": {
     "a": {
-     "DEC": 0.204,
-     "KO": 0.215,
-     "SUB": 0.118
+     "DEC": 0.208,
+     "KO": 0.219,
+     "SUB": 0.12
     },
     "b": {
-     "DEC": 0.183,
-     "KO": 0.236,
-     "SUB": 0.043
+     "DEC": 0.179,
+     "KO": 0.232,
+     "SUB": 0.042
     }
    }
   },
@@ -2356,11 +2361,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.24,
-    "handle_b": 0.76,
-    "bets_a": 0.78,
-    "bets_b": 0.22,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.26,
+    "handle_b": 0.74,
+    "bets_a": 0.79,
+    "bets_b": 0.21,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -2375,16 +2380,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.53,
-   "p_a": 0.645,
+   "p_a": 0.653,
    "model_pick": "Abdul Hussein",
    "tier": "Medium",
-   "fair_odds_a": -182,
-   "fair_odds_b": 182,
-   "market_p_a": 0.622,
-   "odds_a": -185.0,
-   "odds_b": 154.0,
-   "best_a": -185.0,
-   "best_b": 154.0,
+   "fair_odds_a": -188,
+   "fair_odds_b": 188,
+   "market_p_a": 0.631,
+   "odds_a": -192.0,
+   "odds_b": 160.0,
+   "best_a": -192.0,
+   "best_b": 160.0,
    "open_a": -148.0,
    "open_b": 124.0,
    "books": 1.0,
@@ -2393,16 +2398,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -185.0,
-     "b": 154.0
+     "a": -192.0,
+     "b": 160.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -148.0,
-     "b": 124.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -148.0,
@@ -2597,6 +2597,11 @@
      "t": "2026-12-03T22:06Z",
      "a": -185.0,
      "b": 154.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
+     "a": -192.0,
+     "b": 160.0
     }
    ],
    "edge_a": 0.022,
@@ -2609,20 +2614,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.433,
-    "KO": 0.317,
-    "SUB": 0.25
+    "DEC": 0.432,
+    "KO": 0.316,
+    "SUB": 0.252
    },
    "how": {
     "a": {
-     "DEC": 0.245,
-     "KO": 0.184,
-     "SUB": 0.216
+     "DEC": 0.248,
+     "KO": 0.186,
+     "SUB": 0.219
     },
     "b": {
-     "DEC": 0.188,
-     "KO": 0.133,
-     "SUB": 0.034
+     "DEC": 0.184,
+     "KO": 0.13,
+     "SUB": 0.033
     }
    }
   },
@@ -2710,11 +2715,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.48,
-    "handle_b": 0.52,
-    "bets_a": 0.7,
-    "bets_b": 0.3,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.52,
+    "handle_b": 0.48,
+    "bets_a": 0.72,
+    "bets_b": 0.28,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Rebecki",
@@ -2755,11 +2760,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -148.0,
-     "b": 124.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -148.0,
@@ -2952,6 +2952,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": -135.0,
      "b": 114.0
     }
@@ -3070,11 +3075,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.21,
-    "handle_b": 0.79,
-    "bets_a": 0.3,
-    "bets_b": 0.7,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.29,
+    "handle_b": 0.71,
+    "bets_a": 0.28,
+    "bets_b": 0.72,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Duclos",
@@ -3117,11 +3122,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": 120.0,
-     "b": -142.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": 120.0,
@@ -3316,6 +3316,11 @@
      "t": "2026-12-03T22:06Z",
      "a": 105.0,
      "b": -125.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
+     "a": 105.0,
+     "b": -125.0
     }
    ],
    "edge_a": -0.0,
@@ -3432,11 +3437,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.55,
-    "handle_b": 0.45,
-    "bets_a": 0.5,
-    "bets_b": 0.5,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.61,
+    "handle_b": 0.39,
+    "bets_a": 0.52,
+    "bets_b": 0.48,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Flyweight",
@@ -3579,17 +3584,16 @@
     ]
    },
    "splits": {
-    "handle_a": 0.83,
-    "handle_b": 0.17,
-    "bets_a": 0.55,
-    "bets_b": 0.45,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.42,
+    "handle_b": 0.58,
+    "bets_a": 0.53,
+    "bets_b": 0.47,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [
     "Close fight and 5 of 7 analysts pick Andrusca",
-    "Our chance 59% vs the line's 55% (4 points of value)",
-    "Rated 196 points higher",
-    "Bigger bettors on him: 83% of DraftKings money from 55% of bets"
+    "Our chance 59% vs the line's 54% (5 points of value)",
+    "Rated 196 points higher"
    ],
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -3603,16 +3607,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.697,
-   "p_a": 0.594,
+   "p_a": 0.586,
    "model_pick": "Pavel Andrusca",
    "tier": "Medium",
-   "fair_odds_a": -146,
-   "fair_odds_b": 146,
-   "market_p_a": 0.551,
-   "odds_a": -135.0,
-   "odds_b": 114.0,
-   "best_a": -135.0,
-   "best_b": 114.0,
+   "fair_odds_a": -141,
+   "fair_odds_b": 141,
+   "market_p_a": 0.543,
+   "odds_a": -130.0,
+   "odds_b": 110.0,
+   "best_a": -130.0,
+   "best_b": 110.0,
    "open_a": -130.0,
    "open_b": 110.0,
    "books": 1.0,
@@ -3621,16 +3625,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -135.0,
-     "b": 114.0
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-24T16:27Z",
-     "a": -135.0,
-     "b": 114.0
-    },
     {
      "t": "2026-11-24T19:01Z",
      "a": -135.0,
@@ -3825,12 +3824,17 @@
      "t": "2026-12-03T22:06Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "edge_a": 0.043,
    "pick": "Pavel Andrusca",
    "our_pick": "Pavel Andrusca",
-   "bet_to": -140,
+   "bet_to": -135,
    "stake": 0.75,
    "expert_lean": "Pavel Andrusca",
    "check_news": false,
@@ -3841,19 +3845,19 @@
    },
    "method": {
     "DEC": 0.409,
-    "KO": 0.403,
+    "KO": 0.404,
     "SUB": 0.187
    },
    "how": {
     "a": {
-     "DEC": 0.251,
-     "KO": 0.212,
-     "SUB": 0.132
+     "DEC": 0.247,
+     "KO": 0.209,
+     "SUB": 0.13
     },
     "b": {
-     "DEC": 0.159,
-     "KO": 0.191,
-     "SUB": 0.055
+     "DEC": 0.162,
+     "KO": 0.196,
+     "SUB": 0.057
     }
    }
   },
@@ -4009,11 +4013,11 @@
    "record_b": "18-8-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.44,
-    "handle_b": 0.56,
-    "bets_a": 0.93,
-    "bets_b": 0.07,
-    "at": "2026-12-03T22:06Z"
+    "handle_a": 0.88,
+    "handle_b": 0.12,
+    "bets_a": 0.91,
+    "bets_b": 0.09,
+    "at": "2026-12-04T11:32Z"
    },
    "why": [],
    "weight_class": "Middleweight",
@@ -4108,6 +4112,11 @@
     },
     {
      "t": "2026-12-03T22:06Z",
+     "a": -285.0,
+     "b": 230.0
+    },
+    {
+     "t": "2026-12-04T11:32Z",
      "a": -285.0,
      "b": 230.0
     }
