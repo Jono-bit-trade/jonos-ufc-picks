@@ -6,15 +6,15 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "I. Adesanya -175",
+ "details": "I. Adesanya -180",
  "overUnder": 3.5,
  "spread": -5.5,
- "overOdds": -135.0,
- "underOdds": 105.0,
+ "overOdds": -125.0,
+ "underOdds": -105.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 145,
+  "moneyLine": 150,
   "spreadOdds": -130.0,
   "open": {
    "favorite": false,
@@ -79,12 +79,12 @@
     "american": "-130"
    },
    "moneyLine": {
-    "value": 2.45,
-    "displayValue": "29/20",
-    "alternateDisplayValue": "+145",
-    "decimal": 2.45,
-    "fraction": "29/20",
-    "american": "+145"
+    "value": 2.5,
+    "displayValue": "6/4",
+    "alternateDisplayValue": "+150",
+    "decimal": 2.5,
+    "fraction": "6/4",
+    "american": "+150"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -96,20 +96,20 @@
      "american": "+240"
     },
     "submission": {
-     "value": 18.0,
-     "displayValue": "17/1",
-     "alternateDisplayValue": "+1700",
-     "decimal": 18.0,
-     "fraction": "17/1",
-     "american": "+1700"
+     "value": 19.0,
+     "displayValue": "18/1",
+     "alternateDisplayValue": "+1800",
+     "decimal": 19.0,
+     "fraction": "18/1",
+     "american": "+1800"
     },
     "points": {
-     "value": 7.5,
-     "displayValue": "13/2",
-     "alternateDisplayValue": "+650",
-     "decimal": 7.5,
-     "fraction": "13/2",
-     "american": "+650"
+     "value": 8.5,
+     "displayValue": "15/2",
+     "alternateDisplayValue": "+750",
+     "decimal": 8.5,
+     "fraction": "15/2",
+     "american": "+750"
     }
    }
   },
@@ -120,7 +120,7 @@
  "homeAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -175,
+  "moneyLine": -180,
   "spreadOdds": -105.0,
   "open": {
    "favorite": true,
@@ -185,29 +185,29 @@
     "american": "-105"
    },
    "moneyLine": {
-    "value": 1.57,
-    "displayValue": "4/7",
-    "alternateDisplayValue": "-175",
-    "decimal": 1.57,
-    "fraction": "4/7",
-    "american": "-175"
+    "value": 1.55,
+    "displayValue": "5/9",
+    "alternateDisplayValue": "-180",
+    "decimal": 1.55,
+    "fraction": "5/9",
+    "american": "-180"
    },
    "victoryMethod": {
     "koTkoDq": {
-     "value": 3.3,
-     "displayValue": "23/10",
-     "alternateDisplayValue": "+230",
-     "decimal": 3.3,
-     "fraction": "23/10",
-     "american": "+230"
+     "value": 3.4,
+     "displayValue": "12/5",
+     "alternateDisplayValue": "+240",
+     "decimal": 3.4,
+     "fraction": "12/5",
+     "american": "+240"
     },
     "submission": {
-     "value": 29.0,
-     "displayValue": "28/1",
-     "alternateDisplayValue": "+2800",
-     "decimal": 29.0,
-     "fraction": "28/1",
-     "american": "+2800"
+     "value": 31.0,
+     "displayValue": "30/1",
+     "alternateDisplayValue": "+3000",
+     "decimal": 31.0,
+     "fraction": "30/1",
+     "american": "+3000"
     },
     "points": {
      "value": 2.5,
@@ -379,20 +379,20 @@
  },
  "current": {
   "over": {
-   "value": 1.74,
-   "displayValue": "20/27",
-   "alternateDisplayValue": "-135",
-   "decimal": 1.74,
-   "fraction": "20/27",
-   "american": "-135"
+   "value": 1.8,
+   "displayValue": "4/5",
+   "alternateDisplayValue": "-125",
+   "decimal": 1.8,
+   "fraction": "4/5",
+   "american": "-125"
   },
   "under": {
-   "value": 2.05,
-   "displayValue": "21/20",
-   "alternateDisplayValue": "+105",
-   "decimal": 2.05,
-   "fraction": "21/20",
-   "american": "+105"
+   "value": 1.95,
+   "displayValue": "20/21",
+   "alternateDisplayValue": "-105",
+   "decimal": 1.95,
+   "fraction": "20/21",
+   "american": "-105"
   },
   "total": {
    "alternateDisplayValue": "3.5",
