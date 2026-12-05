@@ -1075,17 +1075,17 @@
       }
      ],
      "status": {
-      "clock": 236.0,
-      "displayClock": "3:56",
-      "period": 2,
+      "clock": 200.0,
+      "displayClock": "3:20",
+      "period": 3,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R2, 3:56",
-       "shortDetail": "R2, 3:56"
+       "detail": "R3, 3:20",
+       "shortDetail": "R3, 3:20"
       }
      },
      "broadcasts": [
@@ -1098,70 +1098,70 @@
      ],
      "details": [
       {
-       "id": "27368",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27367",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27366",
-       "type": {
-        "id": "16",
-        "text": "Submission Attempt"
-       }
-      },
-      {
-       "id": "27365",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27364",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27363",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27362",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27328",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27327",
+       "id": "27386",
        "type": {
         "id": "13",
         "text": "Takedown"
        }
       },
       {
-       "id": "27326",
+       "id": "27385",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27384",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27383",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27382",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27381",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27380",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27379",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27378",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27377",
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
