@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:26Z",
+ "updated": "2026-12-05T16:28Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -179,7 +179,7 @@
    "rating_b": 1646,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.569,
+   "p_model_a": 0.57,
    "p_a": 0.59,
    "model_pick": "Israel Adesanya",
    "tier": "Medium",
@@ -270,6 +270,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": -166.0,
+     "b": 140.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": -166.0,
      "b": 140.0
     }
@@ -406,11 +411,11 @@
    "rating_b": 1741,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.563,
-   "odds_a": -142.0,
-   "odds_b": 120.0,
-   "best_a": -142.0,
-   "best_b": 120.0,
+   "market_p_a": 0.551,
+   "odds_a": -135.0,
+   "odds_b": 114.0,
+   "best_a": -135.0,
+   "best_b": 114.0,
    "open_a": -170.0,
    "open_b": 142.0,
    "books": 1.0,
@@ -419,16 +424,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -142.0,
-     "b": 120.0
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-27T18:18Z",
-     "a": -170.0,
-     "b": 142.0
-    },
     {
      "t": "2026-11-27T22:46Z",
      "a": -170.0,
@@ -623,6 +623,11 @@
      "t": "2026-12-05T16:26Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "locked": true,
@@ -752,11 +757,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-27T18:18Z",
-     "a": -135.0,
-     "b": 114.0
-    },
     {
      "t": "2026-11-27T22:46Z",
      "a": -135.0,
@@ -951,6 +951,11 @@
      "t": "2026-12-05T16:26Z",
      "a": -122.0,
      "b": 102.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "locked": true,
@@ -1080,11 +1085,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-27T18:18Z",
-     "a": 154.0,
-     "b": -185.0
-    },
     {
      "t": "2026-11-27T22:46Z",
      "a": 154.0,
@@ -1277,6 +1277,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1409,11 +1414,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-27T18:18Z",
-     "a": 235.0,
-     "b": -290.0
-    },
-    {
      "t": "2026-11-27T22:46Z",
      "a": 235.0,
      "b": -290.0
@@ -1605,6 +1605,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": 230.0,
+     "b": -285.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": 230.0,
      "b": -285.0
     }
@@ -1737,11 +1742,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-27T18:18Z",
-     "a": -185.0,
-     "b": 154.0
-    },
-    {
      "t": "2026-11-27T22:46Z",
      "a": -185.0,
      "b": 154.0
@@ -1933,6 +1933,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": -198.0,
+     "b": 164.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": -198.0,
      "b": 164.0
     }
@@ -2065,11 +2070,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-27T18:18Z",
-     "a": -125.0,
-     "b": 102.0
-    },
-    {
      "t": "2026-11-27T22:46Z",
      "a": -125.0,
      "b": 102.0
@@ -2261,6 +2261,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": -155.0,
+     "b": 130.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": -155.0,
      "b": 130.0
     }
@@ -2393,11 +2398,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-27T18:18Z",
-     "a": -180.0,
-     "b": 150.0
-    },
-    {
      "t": "2026-11-27T22:46Z",
      "a": -180.0,
      "b": 150.0
@@ -2589,6 +2589,11 @@
     },
     {
      "t": "2026-12-05T16:26Z",
+     "a": -205.0,
+     "b": 170.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
      "a": -205.0,
      "b": 170.0
     }
@@ -2721,11 +2726,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-27T18:18Z",
-     "a": -130.0,
-     "b": 110.0
-    },
-    {
      "t": "2026-11-27T22:46Z",
      "a": -130.0,
      "b": 110.0
@@ -2919,6 +2919,11 @@
      "t": "2026-12-05T16:26Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-05T16:28Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
    "locked": true,
@@ -3023,8 +3028,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1500,
    "rating_b": 1596,
@@ -3033,20 +3038,14 @@
    "market_p_a": 0.5,
    "odds_a": -110.0,
    "odds_b": -110.0,
-   "best_a": -110.0,
-   "best_b": -110.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": 120.0,
    "open_b": -142.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -110.0,
-     "b": -110.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-11-27T18:18Z",
@@ -3272,7 +3271,7 @@
     "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -3282,7 +3281,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "138 MMA",
@@ -3347,17 +3346,29 @@
     "bets_b": 0.45,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [],
    "weight_class": "Flyweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R1, 3:05",
-   "result": null,
+   "state": "post",
+   "status": "Submission, round 1 1:36",
+   "result": {
+    "winner": "Jafel Filho",
+    "draw": false,
+    "detail": "Submission, round 1 1:36",
+    "pick_won": false
+   },
    "rating_a": 1499,
    "rating_b": 1535,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.301,
+   "p_a": 0.301,
+   "model_pick": "Jafel Filho",
+   "tier": "Medium",
+   "fair_odds_a": 232,
+   "fair_odds_b": -232,
    "market_p_a": null,
    "odds_a": null,
    "odds_b": null,
@@ -3370,13 +3381,33 @@
    "best_book_b": null,
    "book_prices": [],
    "line_history": [],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": null,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.427,
+    "KO": 0.305,
+    "SUB": 0.268
+   },
+   "how": {
+    "a": {
+     "DEC": 0.152,
+     "KO": 0.122,
+     "SUB": 0.025
+    },
+    "b": {
+     "DEC": 0.275,
+     "KO": 0.182,
+     "SUB": 0.243
+    }
+   },
+   "sample": false
   },
   {
    "a": "Pavel Andrusca",
@@ -3840,8 +3871,8 @@
    "rating_b": 1621,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.464,
-   "p_a": 0.464,
+   "p_model_a": 0.463,
+   "p_a": 0.463,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
    "fair_odds_a": 116,
@@ -3869,19 +3900,19 @@
    "posted": null,
    "method": {
     "DEC": 0.468,
-    "KO": 0.33,
+    "KO": 0.329,
     "SUB": 0.203
    },
    "how": {
     "a": {
      "DEC": 0.217,
-     "KO": 0.209,
+     "KO": 0.208,
      "SUB": 0.038
     },
     "b": {
      "DEC": 0.251,
      "KO": 0.121,
-     "SUB": 0.165
+     "SUB": 0.166
     }
    },
    "sample": false
