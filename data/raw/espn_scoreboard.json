@@ -1515,7 +1515,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "11-3-0"
+         "summary": "12-3-0"
         }
        ]
       },
@@ -1796,6 +1796,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27445",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27444",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
       {
        "id": "27443",
        "type": {
