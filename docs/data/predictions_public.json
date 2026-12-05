@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:52Z",
+ "updated": "2026-12-05T16:59Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -302,6 +302,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.01,
@@ -454,11 +459,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": -170.0,
-     "b": 142.0
-    },
     {
      "t": "2026-11-29T00:49Z",
      "a": -170.0,
@@ -653,6 +653,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "locked": true,
@@ -782,11 +787,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": -130.0,
-     "b": 110.0
-    },
     {
      "t": "2026-11-29T00:49Z",
      "a": -130.0,
@@ -981,6 +981,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -122.0,
      "b": 102.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "locked": true,
@@ -1110,11 +1115,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": 154.0,
-     "b": -185.0
-    },
     {
      "t": "2026-11-29T00:49Z",
      "a": 154.0,
@@ -1307,6 +1307,11 @@
     },
     {
      "t": "2026-12-05T16:52Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1439,11 +1444,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-28T22:44Z",
-     "a": 260.0,
-     "b": -325.0
-    },
-    {
      "t": "2026-11-29T00:49Z",
      "a": 260.0,
      "b": -325.0
@@ -1635,6 +1635,11 @@
     },
     {
      "t": "2026-12-05T16:52Z",
+     "a": 230.0,
+     "b": -285.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
      "a": 230.0,
      "b": -285.0
     }
@@ -1767,11 +1772,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-28T22:44Z",
-     "a": -185.0,
-     "b": 154.0
-    },
-    {
      "t": "2026-11-29T00:49Z",
      "a": -185.0,
      "b": 154.0
@@ -1965,6 +1965,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -205.0,
      "b": 170.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -205.0,
+     "b": 170.0
     }
    ],
    "locked": true,
@@ -2094,11 +2099,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": -142.0,
-     "b": 120.0
-    },
     {
      "t": "2026-11-29T00:49Z",
      "a": -142.0,
@@ -2293,6 +2293,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "locked": true,
@@ -2422,11 +2427,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-28T22:44Z",
-     "a": -175.0,
-     "b": 145.0
-    },
     {
      "t": "2026-11-29T00:49Z",
      "a": -175.0,
@@ -2621,6 +2621,11 @@
      "t": "2026-12-05T16:52Z",
      "a": -205.0,
      "b": 170.0
+    },
+    {
+     "t": "2026-12-05T16:59Z",
+     "a": -205.0,
+     "b": 170.0
     }
    ],
    "locked": false,
@@ -2725,8 +2730,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Walkouts",
    "result": null,
    "rating_a": 1582,
    "rating_b": 1569,
@@ -2735,20 +2740,14 @@
    "market_p_a": 0.572,
    "odds_a": -148.0,
    "odds_b": 124.0,
-   "best_a": -148.0,
-   "best_b": 124.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -148.0,
    "open_b": 124.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -148.0,
-     "b": 124.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-11-28T22:44Z",
@@ -2975,7 +2974,7 @@
     "high_b": 1,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -2984,7 +2983,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "MMA Experts",
@@ -3049,17 +3048,34 @@
     "bets_b": 0.65,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [
+    "Close fight and 5 of 7 analysts pick Duclos",
+    "Our chance 50% vs the line's 50%",
+    "Opponent is making his UFC debut",
+    "Rated 96 points higher"
+   ],
    "weight_class": "Middleweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R3, 3:25",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Matthieu Letho Duclos",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1500,
    "rating_b": 1596,
    "debut_a": true,
    "debut_b": false,
+   "p_model_a": 0.359,
+   "p_a": 0.501,
+   "model_pick": "Matthieu Letho Duclos",
+   "tier": "Low",
+   "fair_odds_a": -100,
+   "fair_odds_b": 100,
    "market_p_a": 0.5,
    "odds_a": -110.0,
    "odds_b": -110.0,
@@ -3273,13 +3289,36 @@
      "b": -110.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.001,
    "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "our_pick": "Matthieu Letho Duclos",
+   "bet_to": -165,
+   "stake": 1.5,
+   "expert_lean": "Matthieu Letho Duclos",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-12-01T04:38Z",
+    "odds": -130.0
+   },
+   "method": {
+    "DEC": 0.392,
+    "KO": 0.405,
+    "SUB": 0.203
+   },
+   "how": {
+    "a": {
+     "DEC": 0.148,
+     "KO": 0.122,
+     "SUB": 0.087
+    },
+    "b": {
+     "DEC": 0.244,
+     "KO": 0.283,
+     "SUB": 0.116
+    }
+   },
+   "sample": false
   },
   {
    "a": "Bruno Silva",
@@ -3427,7 +3466,7 @@
      "SUB": 0.025
     },
     "b": {
-     "DEC": 0.275,
+     "DEC": 0.274,
      "KO": 0.182,
      "SUB": 0.243
     }
@@ -3777,19 +3816,19 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.414,
-    "KO": 0.39,
-    "SUB": 0.196
+    "DEC": 0.415,
+    "KO": 0.389,
+    "SUB": 0.195
    },
    "how": {
     "a": {
-     "DEC": 0.296,
-     "KO": 0.249,
+     "DEC": 0.297,
+     "KO": 0.248,
      "SUB": 0.155
     },
     "b": {
      "DEC": 0.118,
-     "KO": 0.142,
+     "KO": 0.141,
      "SUB": 0.041
     }
    },
@@ -3935,9 +3974,9 @@
      "SUB": 0.038
     },
     "b": {
-     "DEC": 0.251,
+     "DEC": 0.25,
      "KO": 0.121,
-     "SUB": 0.166
+     "SUB": 0.165
     }
    },
    "sample": false
@@ -4210,7 +4249,7 @@
      "SUB": 0.149
     },
     "b": {
-     "DEC": 0.192,
+     "DEC": 0.193,
      "KO": 0.148,
      "SUB": 0.053
     }
@@ -4221,5 +4260,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 8
+ "locked_count": 7
 }

@@ -217,12 +217,22 @@
   }
  ],
  "ours": {
-  "bets": 21,
-  "wins": 16,
-  "units": 1.74,
-  "roi_pct": 8.3,
-  "moved_toward_pct": 90.0,
+  "bets": 22,
+  "wins": 17,
+  "units": 2.65,
+  "roi_pct": 12.0,
+  "moved_toward_pct": 85.7,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Modestino Rodrigues vs Matthieu Letho Duclos",
+    "pick": "Matthieu Letho Duclos",
+    "odds": -110,
+    "won": true,
+    "method": "DEC",
+    "units": 0.91,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-05",
     "fight": "Pavel Andrusca vs Mehemmedeli Osmanli",
@@ -275,6 +285,16 @@
    },
    {
     "date": "2026-11-14",
+    "fight": "Alatengheili vs Juan Diaz",
+    "pick": "Juan Diaz",
+    "odds": -485,
+    "won": true,
+    "method": "DEC",
+    "units": 0.21,
+    "moved_toward": true
+   },
+   {
+    "date": "2026-11-14",
     "fight": "Bilal Hasan vs Luis Gurule",
     "pick": "Bilal Hasan",
     "odds": -1050,
@@ -301,16 +321,6 @@
     "won": true,
     "method": "DEC",
     "units": 0.25,
-    "moved_toward": true
-   },
-   {
-    "date": "2026-11-14",
-    "fight": "Alatengheili vs Juan Diaz",
-    "pick": "Juan Diaz",
-    "odds": -485,
-    "won": true,
-    "method": "DEC",
-    "units": 0.21,
     "moved_toward": true
    },
    {
