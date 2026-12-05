@@ -1567,7 +1567,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "8-1-0"
+         "summary": "8-2-0"
         }
        ]
       }
@@ -1774,17 +1774,17 @@
       }
      ],
      "status": {
-      "clock": 211.0,
-      "displayClock": "3:31",
-      "period": 1,
+      "clock": 178.0,
+      "displayClock": "2:58",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 3:31",
-       "shortDetail": "R1, 3:31"
+       "detail": "R2, 2:58",
+       "shortDetail": "R2, 2:58"
       }
      },
      "broadcasts": [
@@ -1797,45 +1797,73 @@
      ],
      "details": [
       {
-       "id": "27429",
+       "id": "27474",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27473",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27472",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27471",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27470",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27449",
        "type": {
         "id": "5",
         "text": "Round Start"
        }
       },
       {
-       "id": "27428",
+       "id": "27448",
        "type": {
-        "id": "4",
-        "text": "Staredown"
+        "id": "18",
+        "text": "Round End"
        }
       },
       {
-       "id": "27445",
+       "id": "27447",
        "type": {
-        "id": "3",
-        "text": "Tale of the tape"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27444",
+       "id": "27446",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27443",
+       "id": "27451",
        "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27442",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
+        "id": "13",
+        "text": "Takedown"
        }
       }
      ],
