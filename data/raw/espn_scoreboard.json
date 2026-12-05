@@ -2875,17 +2875,17 @@
       }
      ],
      "status": {
-      "clock": 179.0,
-      "displayClock": "2:59",
-      "period": 2,
+      "clock": 263.0,
+      "displayClock": "4:23",
+      "period": 3,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R2, 2:59",
-       "shortDetail": "R2, 2:59"
+       "detail": "R3, 4:23",
+       "shortDetail": "R3, 4:23"
       }
      },
      "broadcasts": [
@@ -2897,6 +2897,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27594",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27593",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
       {
        "id": "27592",
        "type": {
@@ -2951,20 +2965,6 @@
        "type": {
         "id": "5",
         "text": "Round Start"
-       }
-      },
-      {
-       "id": "27584",
-       "type": {
-        "id": "4",
-        "text": "Staredown"
-       }
-      },
-      {
-       "id": "27583",
-       "type": {
-        "id": "3",
-        "text": "Tale of the tape"
        }
       }
      ],
