@@ -3574,8 +3574,8 @@
       }
      ],
      "status": {
-      "clock": 298.0,
-      "displayClock": "4:58",
+      "clock": 143.0,
+      "displayClock": "2:23",
       "period": 1,
       "type": {
        "id": "31",
@@ -3583,8 +3583,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 4:58",
-       "shortDetail": "R1, 4:58"
+       "detail": "R1, 2:23",
+       "shortDetail": "R1, 2:23"
       }
      },
      "broadcasts": [
@@ -3596,6 +3596,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27629",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
       {
        "id": "27628",
        "type": {
