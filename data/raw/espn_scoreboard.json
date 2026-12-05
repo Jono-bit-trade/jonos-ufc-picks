@@ -1975,17 +1975,17 @@
       }
      ],
      "status": {
-      "clock": 211.0,
-      "displayClock": "3:31",
-      "period": 2,
+      "clock": 273.0,
+      "displayClock": "4:33",
+      "period": 3,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R2, 3:31",
-       "shortDetail": "R2, 3:31"
+       "detail": "R3, 4:33",
+       "shortDetail": "R3, 4:33"
       }
      },
      "broadcasts": [
@@ -1998,66 +1998,73 @@
      ],
      "details": [
       {
-       "id": "27487",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27486",
+       "id": "27498",
        "type": {
         "id": "18",
         "text": "Round End"
        }
       },
       {
-       "id": "27485",
+       "id": "27497",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27496",
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27484",
+       "id": "27495",
        "type": {
-        "id": "5",
-        "text": "Round Start"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27483",
+       "id": "27494",
        "type": {
-        "id": "4",
-        "text": "Staredown"
+        "id": "13",
+        "text": "Takedown"
        }
       },
       {
-       "id": "27454",
+       "id": "27493",
        "type": {
-        "id": "3",
-        "text": "Tale of the tape"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27482",
+       "id": "27492",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27481",
+       "id": "27491",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27480",
+       "id": "27490",
        "type": {
-        "id": "1",
-        "text": "Fight Open"
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27489",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
        }
       }
      ],
