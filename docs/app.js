@@ -1929,7 +1929,7 @@ function viewUnits() {
     <h2>Why stakes vary</h2>
     <ul>
       <li><b>By price:</b> 1.5u at -199 or longer, 1u from -200 to -399, 0.5u at -400 or shorter. Heavy favorites win often, but one loss wipes out several wins, so they get less.</li>
-      <li><b>By edge:</b> when our chance beats the line by only 3 to 5 points, the stake is halved. Picks with a 5+ point edge get the full stake. Analyst picks get half the stake (from Dec 6, 2026).</li>
+      <li><b>By edge:</b> when our chance beats the line by only 3 to 5 points, the stake is halved. Picks with a 5+ point edge, and analyst picks, get the full stake.</li>
       <li>Tested on past cards, these stakes made more per unit risked than betting everything at 1 unit.</li>
     </ul>
     <h2>"Bet to" prices</h2>
@@ -2149,7 +2149,7 @@ function yearTable(mr) {
     <p class="note">Our picks each year at the average sportsbook's closing price.</p>
     <details class="fine"><summary>How it's graded</summary><ul>
       <li><b>Prices:</b> the average of 3+ sportsbooks' closing lines where we have them (most fights from 2019 on), otherwise the one closing line. A better price than average is upside the record doesn't count.</li>
-      <li><b>Stakes:</b> 1.5u at -199 or longer, 1u from -200 to -399, 0.5u at -400 or shorter. Half that when our edge is 3-5 points (5+ points gets the full stake). Analyst picks get half. <a href="#/units">How to size your bets</a>.</li>
+      <li><b>Stakes:</b> 1.5u at -199 or longer, 1u from -200 to -399, 0.5u at -400 or shorter. Half that when our edge is 3-5 points (5+ points gets the full stake; analyst picks keep it). <a href="#/units">How to size your bets</a>.</li>
       <li><b>Close fights:</b> where the model has no pick but 65%+ of tracked analysts agree, their side is our pick (since April 2026).</li>
       <li><b>Early and final picks:</b> picks go up as the lines open. A model pick is pulled only if the line moves and our edge for it is gone before fight day; an analyst pick stays up once posted. Picks are graded at the price when the fight starts.</li>
       <li><b>Heavy favorites:</b> no picks at -600 or shorter. Since 2020 they were about break-even (they win, but barely pay), so the fight shows our chance without a pick.</li>
