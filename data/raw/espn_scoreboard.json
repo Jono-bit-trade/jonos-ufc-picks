@@ -3373,8 +3373,8 @@
       }
      ],
      "status": {
-      "clock": 243.0,
-      "displayClock": "4:03",
+      "clock": 53.0,
+      "displayClock": "0:53",
       "period": 3,
       "type": {
        "id": "31",
@@ -3382,8 +3382,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R3, 4:03",
-       "shortDetail": "R3, 4:03"
+       "detail": "R3, 0:53",
+       "shortDetail": "R3, 0:53"
       }
      },
      "broadcasts": [
@@ -3395,6 +3395,55 @@
       }
      ],
      "details": [
+      {
+       "id": "27658",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27657",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27656",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27655",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27654",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27653",
+       "type": {
+        "id": "16",
+        "text": "Submission Attempt"
+       }
+      },
+      {
+       "id": "27652",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27651",
        "type": {
@@ -3414,55 +3463,6 @@
        "type": {
         "id": "15",
         "text": "Reversal"
-       }
-      },
-      {
-       "id": "27648",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27647",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27646",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27645",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27644",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27643",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27624",
-       "type": {
-        "id": "18",
-        "text": "Round End"
        }
       }
      ],
