@@ -2425,17 +2425,17 @@
       }
      ],
      "status": {
-      "clock": 4.0,
-      "displayClock": "0:04",
-      "period": 1,
+      "clock": 221.0,
+      "displayClock": "3:41",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 0:04",
-       "shortDetail": "R1, 0:04"
+       "detail": "R2, 3:41",
+       "shortDetail": "R2, 3:41"
       }
      },
      "broadcasts": [
@@ -2447,6 +2447,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27532",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27531",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
       {
        "id": "27530",
        "type": {
@@ -2501,13 +2515,6 @@
        "type": {
         "id": "2",
         "text": "Walkout"
-       }
-      },
-      {
-       "id": "27466",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
        }
       }
      ],
