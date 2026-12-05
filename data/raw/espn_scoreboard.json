@@ -3124,17 +3124,17 @@
       }
      ],
      "status": {
-      "clock": 197.0,
-      "displayClock": "3:17",
+      "clock": 0.0,
+      "displayClock": "-",
       "period": 3,
       "type": {
-       "id": "31",
-       "name": "STATUS_IN_PROGRESS_2",
+       "id": "144",
+       "name": "STATUS_END_OF_FIGHT",
        "state": "in",
        "completed": false,
-       "description": "In Progress",
-       "detail": "R3, 3:17",
-       "shortDetail": "R3, 3:17"
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
       }
      },
      "broadcasts": [
@@ -3146,6 +3146,27 @@
       }
      ],
      "details": [
+      {
+       "id": "27637",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27636",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27635",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27634",
        "type": {
@@ -3193,27 +3214,6 @@
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27610",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27569",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27568",
-       "type": {
-        "id": "18",
-        "text": "Round End"
        }
       }
      ],
