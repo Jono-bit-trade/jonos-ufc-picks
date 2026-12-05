@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:37Z",
+ "updated": "2026-12-05T19:44Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -180,7 +180,7 @@
    "rating_b": 1646,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.569,
+   "p_model_a": 0.57,
    "p_a": 0.579,
    "model_pick": "Israel Adesanya",
    "tier": "Low",
@@ -204,11 +204,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-05T16:33Z",
-     "a": -166.0,
-     "b": 140.0
-    },
     {
      "t": "2026-12-05T16:40Z",
      "a": -166.0,
@@ -403,6 +398,11 @@
      "t": "2026-12-05T19:37Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T19:44Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": -0.004,
@@ -429,7 +429,7 @@
      "SUB": 0.122
     },
     "b": {
-     "DEC": 0.15,
+     "DEC": 0.149,
      "KO": 0.233,
      "SUB": 0.038
     }
@@ -556,11 +556,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-05T16:33Z",
-     "a": -135.0,
-     "b": 114.0
-    },
-    {
      "t": "2026-12-05T16:40Z",
      "a": -135.0,
      "b": 114.0
@@ -754,6 +749,11 @@
      "t": "2026-12-05T19:37Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-05T19:44Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "locked": true,
@@ -858,8 +858,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 1:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1665,
    "rating_b": 1563,
@@ -868,20 +868,14 @@
    "market_p_a": 0.526,
    "odds_a": -122.0,
    "odds_b": 102.0,
-   "best_a": -122.0,
-   "best_b": 102.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -148.0,
    "open_b": 124.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -122.0,
-     "b": 102.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-05T16:33Z",
@@ -1107,7 +1101,7 @@
     "high_a": 1,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -1117,7 +1111,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "MMA Experts",
@@ -1182,17 +1176,29 @@
     "bets_b": 0.85,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [],
    "weight_class": "Welterweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "in",
-   "status": "R3, 4:23",
-   "result": null,
+   "state": "post",
+   "status": "Split decision, round 3 -",
+   "result": {
+    "winner": "Levan Chokheli",
+    "draw": false,
+    "detail": "Split decision, round 3 -",
+    "pick_won": true
+   },
    "rating_a": 1579,
    "rating_b": 1580,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.431,
+   "p_a": 0.474,
+   "model_pick": "Levan Chokheli",
+   "tier": "Low",
+   "fair_odds_a": 111,
+   "fair_odds_b": -111,
    "market_p_a": 0.417,
    "odds_a": 130.0,
    "odds_b": -155.0,
@@ -1406,13 +1412,33 @@
      "b": -155.0
     }
    ],
-   "locked": true,
-   "hidden": true,
+   "edge_a": 0.057,
+   "pick": "Levan Chokheli",
    "our_pick": null,
-   "pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.351,
+    "KO": 0.432,
+    "SUB": 0.217
+   },
+   "how": {
+    "a": {
+     "DEC": 0.153,
+     "KO": 0.184,
+     "SUB": 0.095
+    },
+    "b": {
+     "DEC": 0.198,
+     "KO": 0.248,
+     "SUB": 0.122
+    }
+   },
+   "sample": false
   },
   {
    "a": "Mairon Santos",
@@ -1756,13 +1782,13 @@
    },
    "how": {
     "a": {
-     "DEC": 0.401,
-     "KO": 0.274,
+     "DEC": 0.4,
+     "KO": 0.273,
      "SUB": 0.13
     },
     "b": {
-     "DEC": 0.098,
-     "KO": 0.054,
+     "DEC": 0.1,
+     "KO": 0.055,
      "SUB": 0.042
     }
    },
@@ -2110,19 +2136,19 @@
     "odds": -192.0
    },
    "method": {
-    "DEC": 0.38,
-    "KO": 0.506,
+    "DEC": 0.381,
+    "KO": 0.505,
     "SUB": 0.114
    },
    "how": {
     "a": {
      "DEC": 0.235,
-     "KO": 0.342,
+     "KO": 0.34,
      "SUB": 0.07
     },
     "b": {
-     "DEC": 0.145,
-     "KO": 0.164,
+     "DEC": 0.147,
+     "KO": 0.165,
      "SUB": 0.044
     }
    },
@@ -2477,14 +2503,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.207,
-     "KO": 0.218,
-     "SUB": 0.118
+     "DEC": 0.208,
+     "KO": 0.219,
+     "SUB": 0.119
     },
     "b": {
-     "DEC": 0.181,
-     "KO": 0.233,
-     "SUB": 0.043
+     "DEC": 0.18,
+     "KO": 0.232,
+     "SUB": 0.042
     }
    },
    "sample": false
@@ -2827,7 +2853,7 @@
    "method": {
     "DEC": 0.452,
     "KO": 0.326,
-    "SUB": 0.223
+    "SUB": 0.222
    },
    "how": {
     "a": {
@@ -2836,7 +2862,7 @@
      "SUB": 0.178
     },
     "b": {
-     "DEC": 0.247,
+     "DEC": 0.248,
      "KO": 0.174,
      "SUB": 0.044
     }
@@ -3547,18 +3573,18 @@
     "odds": -130.0
    },
    "method": {
-    "DEC": 0.392,
+    "DEC": 0.393,
     "KO": 0.405,
     "SUB": 0.202
    },
    "how": {
     "a": {
-     "DEC": 0.147,
+     "DEC": 0.148,
      "KO": 0.121,
      "SUB": 0.086
     },
     "b": {
-     "DEC": 0.245,
+     "DEC": 0.246,
      "KO": 0.284,
      "SUB": 0.116
     }
@@ -4061,20 +4087,20 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.418,
-    "KO": 0.387,
-    "SUB": 0.195
+    "DEC": 0.42,
+    "KO": 0.386,
+    "SUB": 0.194
    },
    "how": {
     "a": {
-     "DEC": 0.299,
-     "KO": 0.247,
+     "DEC": 0.3,
+     "KO": 0.246,
      "SUB": 0.154
     },
     "b": {
      "DEC": 0.119,
      "KO": 0.14,
-     "SUB": 0.041
+     "SUB": 0.04
     }
    },
    "sample": false
@@ -4208,13 +4234,13 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.468,
+    "DEC": 0.469,
     "KO": 0.329,
     "SUB": 0.203
    },
    "how": {
     "a": {
-     "DEC": 0.217,
+     "DEC": 0.218,
      "KO": 0.208,
      "SUB": 0.038
     },
@@ -4484,19 +4510,19 @@
    "posted": null,
    "method": {
     "DEC": 0.478,
-    "KO": 0.32,
-    "SUB": 0.202
+    "KO": 0.321,
+    "SUB": 0.201
    },
    "how": {
     "a": {
-     "DEC": 0.286,
-     "KO": 0.173,
-     "SUB": 0.15
+     "DEC": 0.284,
+     "KO": 0.171,
+     "SUB": 0.148
     },
     "b": {
-     "DEC": 0.191,
-     "KO": 0.147,
-     "SUB": 0.052
+     "DEC": 0.195,
+     "KO": 0.149,
+     "SUB": 0.053
     }
    },
    "sample": false
@@ -4505,5 +4531,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 3
+ "locked_count": 2
 }
