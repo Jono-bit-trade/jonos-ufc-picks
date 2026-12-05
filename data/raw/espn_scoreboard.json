@@ -1975,8 +1975,8 @@
       }
      ],
      "status": {
-      "clock": 273.0,
-      "displayClock": "4:33",
+      "clock": 117.0,
+      "displayClock": "1:57",
       "period": 3,
       "type": {
        "id": "31",
@@ -1984,8 +1984,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R3, 4:33",
-       "shortDetail": "R3, 4:33"
+       "detail": "R3, 1:57",
+       "shortDetail": "R3, 1:57"
       }
      },
      "broadcasts": [
@@ -1997,6 +1997,41 @@
       }
      ],
      "details": [
+      {
+       "id": "27503",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27502",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27501",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27500",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27499",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
       {
        "id": "27498",
        "type": {
@@ -2027,41 +2062,6 @@
       },
       {
        "id": "27494",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27493",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27492",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27491",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27490",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27489",
        "type": {
         "id": "13",
         "text": "Takedown"
