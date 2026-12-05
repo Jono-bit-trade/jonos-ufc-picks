@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:16Z",
+ "updated": "2026-12-05T20:19Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -180,7 +180,7 @@
    "rating_b": 1646,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.57,
+   "p_model_a": 0.569,
    "p_a": 0.579,
    "model_pick": "Israel Adesanya",
    "tier": "Low",
@@ -204,11 +204,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-05T17:12Z",
-     "a": -166.0,
-     "b": 140.0
-    },
     {
      "t": "2026-12-05T17:17Z",
      "a": -166.0,
@@ -403,6 +398,11 @@
      "t": "2026-12-05T20:16Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T20:19Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": -0.004,
@@ -429,7 +429,7 @@
      "SUB": 0.122
     },
     "b": {
-     "DEC": 0.149,
+     "DEC": 0.15,
      "KO": 0.233,
      "SUB": 0.038
     }
@@ -530,8 +530,8 @@
    "rounds": 5,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 1:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1808,
    "rating_b": 1741,
@@ -540,20 +540,14 @@
    "market_p_a": 0.551,
    "odds_a": -135.0,
    "odds_b": 114.0,
-   "best_a": -135.0,
-   "best_b": 114.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -170.0,
    "open_b": 142.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -135.0,
-     "b": 114.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-05T17:12Z",
@@ -779,7 +773,7 @@
     "high_a": 3,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -789,7 +783,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "JakeGerberMMA",
@@ -854,17 +848,34 @@
     "bets_b": 0.17,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [
+    "Close fight and 6 of 7 analysts pick Riley",
+    "Our chance 61% vs the line's 53% (8 points of value)",
+    "Opponent is back from a 15+ month layoff (those fighters win less than priced)",
+    "Rated 101 points higher"
+   ],
    "weight_class": "Featherweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "in",
-   "status": "Final",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Luke Riley",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": true
+   },
    "rating_a": 1665,
    "rating_b": 1563,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.625,
+   "p_a": 0.608,
+   "model_pick": "Luke Riley",
+   "tier": "Medium",
+   "fair_odds_a": -155,
+   "fair_odds_b": 155,
    "market_p_a": 0.526,
    "odds_a": -122.0,
    "odds_b": 102.0,
@@ -1078,13 +1089,36 @@
      "b": 102.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
-   "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "edge_a": 0.082,
+   "pick": "Luke Riley",
+   "our_pick": "Luke Riley",
+   "bet_to": -150,
+   "stake": 1.5,
+   "expert_lean": "Luke Riley",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-11-24T14:48Z",
+    "odds": -148.0
+   },
+   "method": {
+    "DEC": 0.455,
+    "KO": 0.372,
+    "SUB": 0.173
+   },
+   "how": {
+    "a": {
+     "DEC": 0.261,
+     "KO": 0.301,
+     "SUB": 0.065
+    },
+    "b": {
+     "DEC": 0.194,
+     "KO": 0.071,
+     "SUB": 0.108
+    }
+   },
+   "sample": false
   },
   {
    "a": "Levan Chokheli",
@@ -1782,12 +1816,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.4,
+     "DEC": 0.401,
      "KO": 0.273,
      "SUB": 0.13
     },
     "b": {
-     "DEC": 0.1,
+     "DEC": 0.099,
      "KO": 0.055,
      "SUB": 0.042
     }
@@ -2143,12 +2177,12 @@
    "how": {
     "a": {
      "DEC": 0.235,
-     "KO": 0.34,
+     "KO": 0.341,
      "SUB": 0.07
     },
     "b": {
-     "DEC": 0.147,
-     "KO": 0.165,
+     "DEC": 0.146,
+     "KO": 0.164,
      "SUB": 0.044
     }
    },
@@ -2503,12 +2537,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.208,
-     "KO": 0.219,
+     "DEC": 0.207,
+     "KO": 0.218,
      "SUB": 0.119
     },
     "b": {
-     "DEC": 0.18,
+     "DEC": 0.181,
      "KO": 0.232,
      "SUB": 0.042
     }
@@ -3222,7 +3256,7 @@
      "SUB": 0.084
     },
     "b": {
-     "DEC": 0.321,
+     "DEC": 0.322,
      "KO": 0.206,
      "SUB": 0.078
     }
@@ -3579,7 +3613,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.148,
+     "DEC": 0.147,
      "KO": 0.121,
      "SUB": 0.086
     },
@@ -4087,7 +4121,7 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.42,
+    "DEC": 0.419,
     "KO": 0.386,
     "SUB": 0.194
    },
@@ -4206,8 +4240,8 @@
    "rating_b": 1621,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.463,
-   "p_a": 0.463,
+   "p_model_a": 0.464,
+   "p_a": 0.464,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
    "fair_odds_a": 116,
@@ -4516,11 +4550,11 @@
    "how": {
     "a": {
      "DEC": 0.284,
-     "KO": 0.171,
+     "KO": 0.172,
      "SUB": 0.148
     },
     "b": {
-     "DEC": 0.195,
+     "DEC": 0.194,
      "KO": 0.149,
      "SUB": 0.053
     }
@@ -4531,5 +4565,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 2
+ "locked_count": 1
 }

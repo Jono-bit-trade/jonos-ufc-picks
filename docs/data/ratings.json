@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:16Z",
+ "updated": "2026-12-05T20:19Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -250,20 +250,20 @@
    "record": "10-2"
   },
   {
-   "fighter": "Diego Lopes",
-   "rating": 1807,
-   "rd": 109,
-   "last_fight": "2026-06-14",
-   "division": "Featherweight",
-   "record": "7-3"
-  },
-  {
    "fighter": "Paddy Pimblett",
    "rating": 1807,
    "rd": 114,
    "last_fight": "2026-07-11",
    "division": "Lightweight",
    "record": "8-1"
+  },
+  {
+   "fighter": "Diego Lopes",
+   "rating": 1807,
+   "rd": 109,
+   "last_fight": "2026-06-14",
+   "division": "Featherweight",
+   "record": "7-3"
   },
   {
    "fighter": "Song Yadong",
@@ -306,20 +306,12 @@
    "record": "7-1"
   },
   {
-   "fighter": "Zhang Weili",
+   "fighter": "Leon Edwards",
    "rating": 1795,
-   "rd": 104,
+   "rd": 98,
    "last_fight": "2025-11-15",
-   "division": "Women's Flyweight",
-   "record": "10-3"
-  },
-  {
-   "fighter": "Kevin Vallejos",
-   "rating": 1795,
-   "rd": 131,
-   "last_fight": "2026-11-21",
-   "division": "Featherweight",
-   "record": "5-0"
+   "division": "Welterweight",
+   "record": "14-5"
   },
   {
    "fighter": "Dustin Poirier",
@@ -330,12 +322,12 @@
    "record": "22-9"
   },
   {
-   "fighter": "Leon Edwards",
+   "fighter": "Zhang Weili",
    "rating": 1795,
-   "rd": 98,
+   "rd": 104,
    "last_fight": "2025-11-15",
-   "division": "Welterweight",
-   "record": "14-5"
+   "division": "Women's Flyweight",
+   "record": "10-3"
   },
   {
    "fighter": "Joe Pyfer",
@@ -344,6 +336,14 @@
    "last_fight": "2026-03-28",
    "division": "Middleweight",
    "record": "7-1"
+  },
+  {
+   "fighter": "Kevin Vallejos",
+   "rating": 1795,
+   "rd": 131,
+   "last_fight": "2026-11-21",
+   "division": "Featherweight",
+   "record": "5-0"
   },
   {
    "fighter": "Lerone Murphy",
@@ -1136,20 +1136,20 @@
      "record": "8-3"
     },
     {
+     "fighter": "Luke Riley",
+     "rating": 1694,
+     "rd": 143,
+     "last_fight": "2026-12-05",
+     "division": "Featherweight",
+     "record": "4-0"
+    },
+    {
      "fighter": "Youssef Zalal",
      "rating": 1689,
      "rd": 106,
      "last_fight": "2026-04-25",
      "division": "Featherweight",
      "record": "8-4"
-    },
-    {
-     "fighter": "Cub Swanson",
-     "rating": 1684,
-     "rd": 93,
-     "last_fight": "2026-04-11",
-     "division": "Featherweight",
-     "record": "16-10"
     }
    ]
   },
@@ -1745,20 +1745,20 @@
      "record": "17-13"
     },
     {
-     "fighter": "Amanda Lemos",
-     "rating": 1627,
-     "rd": 97,
-     "last_fight": "2026-08-08",
-     "division": "Women's Strawweight",
-     "record": "9-7"
-    },
-    {
      "fighter": "Tecia Pennington",
      "rating": 1627,
      "rd": 99,
      "last_fight": "2025-11-08",
      "division": "Women's Strawweight",
      "record": "11-8"
+    },
+    {
+     "fighter": "Amanda Lemos",
+     "rating": 1627,
+     "rd": 97,
+     "last_fight": "2026-08-08",
+     "division": "Women's Strawweight",
+     "record": "9-7"
     },
     {
      "fighter": "Tabatha Ricci",

@@ -1,10 +1,20 @@
 {
- "bets": 24,
- "wins": 18,
- "units": 5.6,
- "roi_pct": 23.3,
- "moved_toward_pct": 90.9,
+ "bets": 25,
+ "wins": 19,
+ "units": 6.42,
+ "roi_pct": 25.7,
+ "moved_toward_pct": 87.0,
  "recent": [
+  {
+   "date": "2026-12-05",
+   "fight": "Luke Riley vs Gabriel Santos",
+   "pick": "Luke Riley",
+   "odds": -122,
+   "won": true,
+   "method": "DEC",
+   "units": 0.82,
+   "moved_toward": false
+  },
   {
    "date": "2026-12-05",
    "fight": "Levan Chokheli vs Islam Dulatov",
@@ -247,12 +257,22 @@
   }
  ],
  "ours": {
-  "bets": 25,
-  "wins": 18,
-  "units": 1.11,
-  "roi_pct": 4.4,
-  "moved_toward_pct": 82.6,
+  "bets": 26,
+  "wins": 19,
+  "units": 1.93,
+  "roi_pct": 7.4,
+  "moved_toward_pct": 79.2,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Luke Riley vs Gabriel Santos",
+    "pick": "Luke Riley",
+    "odds": -122,
+    "won": true,
+    "method": "DEC",
+    "units": 0.82,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-05",
     "fight": "Magomed Tuchalov vs Ion Cutelaba",
@@ -345,12 +365,12 @@
    },
    {
     "date": "2026-11-14",
-    "fight": "Jared Gordon vs Melquizael Costa",
-    "pick": "Melquizael Costa",
-    "odds": -395,
-    "won": true,
-    "method": "DEC",
-    "units": 0.25,
+    "fight": "Donte Johnson vs Cesar Almeida",
+    "pick": "Donte Johnson",
+    "odds": -218,
+    "won": false,
+    "method": "KO",
+    "units": -1.0,
     "moved_toward": true
    },
    {
@@ -365,12 +385,12 @@
    },
    {
     "date": "2026-11-14",
-    "fight": "Donte Johnson vs Cesar Almeida",
-    "pick": "Donte Johnson",
-    "odds": -218,
-    "won": false,
-    "method": "KO",
-    "units": -1.0,
+    "fight": "Jared Gordon vs Melquizael Costa",
+    "pick": "Melquizael Costa",
+    "odds": -395,
+    "won": true,
+    "method": "DEC",
+    "units": 0.25,
     "moved_toward": true
    },
    {
