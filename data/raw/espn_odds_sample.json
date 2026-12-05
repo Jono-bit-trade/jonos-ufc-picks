@@ -9,8 +9,8 @@
  "details": "I. Adesanya -155",
  "overUnder": 3.5,
  "spread": -5.5,
- "overOdds": -145.0,
- "underOdds": 114.0,
+ "overOdds": -140.0,
+ "underOdds": 110.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
@@ -281,6 +281,19 @@
   {
    "language": "en-US",
    "rel": [
+    "game",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35130682",
+   "text": "Game",
+   "shortText": "Game",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
     "homeMovKoTkoDq",
     "desktop",
     "bets"
@@ -379,20 +392,20 @@
  },
  "current": {
   "over": {
-   "value": 1.68,
-   "displayValue": "20/29",
-   "alternateDisplayValue": "-145",
-   "decimal": 1.68,
-   "fraction": "20/29",
-   "american": "-145"
+   "value": 1.71,
+   "displayValue": "5/7",
+   "alternateDisplayValue": "-140",
+   "decimal": 1.71,
+   "fraction": "5/7",
+   "american": "-140"
   },
   "under": {
-   "value": 2.14,
-   "displayValue": "57/50",
-   "alternateDisplayValue": "+114",
-   "decimal": 2.14,
-   "fraction": "57/50",
-   "american": "+114"
+   "value": 2.1,
+   "displayValue": "11/10",
+   "alternateDisplayValue": "+110",
+   "decimal": 2.1,
+   "fraction": "11/10",
+   "american": "+110"
   },
   "total": {
    "alternateDisplayValue": "3.5",

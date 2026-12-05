@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:27Z",
+ "updated": "2026-12-05T20:30Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -205,11 +205,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-05T17:28Z",
-     "a": -166.0,
-     "b": 140.0
-    },
-    {
      "t": "2026-12-05T17:31Z",
      "a": -166.0,
      "b": 140.0
@@ -403,6 +398,11 @@
      "t": "2026-12-05T20:27Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T20:30Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": -0.004,
@@ -531,7 +531,7 @@
    "segment": "",
    "start": "2026-12-05T18:00Z",
    "state": "in",
-   "status": "Walkouts",
+   "status": "R1, 4:50",
    "result": null,
    "rating_a": 1808,
    "rating_b": 1741,
