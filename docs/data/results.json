@@ -257,12 +257,22 @@
   }
  ],
  "ours": {
-  "bets": 26,
-  "wins": 19,
-  "units": 1.93,
-  "roi_pct": 7.4,
-  "moved_toward_pct": 79.2,
+  "bets": 27,
+  "wins": 20,
+  "units": 2.67,
+  "roi_pct": 9.9,
+  "moved_toward_pct": 76.0,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Ian Machado Garry vs Yaroslav Amosov",
+    "pick": "Ian Machado Garry",
+    "odds": -135,
+    "won": true,
+    "method": NaN,
+    "units": 0.74,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-05",
     "fight": "Luke Riley vs Gabriel Santos",

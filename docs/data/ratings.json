@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:49Z",
+ "updated": "2026-12-05T20:54Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -154,6 +154,14 @@
    "record": "10-1"
   },
   {
+   "fighter": "Ian Machado Garry",
+   "rating": 1830,
+   "rd": 102,
+   "last_fight": "2026-12-05",
+   "division": "Welterweight",
+   "record": "11-2"
+  },
+  {
    "fighter": "Aljamain Sterling",
    "rating": 1827,
    "rd": 91,
@@ -226,14 +234,6 @@
    "record": "6-0"
   },
   {
-   "fighter": "Sean O'Malley",
-   "rating": 1810,
-   "rd": 100,
-   "last_fight": "2026-06-14",
-   "division": "Bantamweight",
-   "record": "12-3"
-  },
-  {
    "fighter": "Movsar Evloev",
    "rating": 1810,
    "rd": 110,
@@ -242,12 +242,12 @@
    "record": "10-1"
   },
   {
-   "fighter": "Ian Machado Garry",
-   "rating": 1808,
-   "rd": 105,
-   "last_fight": "2026-08-15",
-   "division": "Welterweight",
-   "record": "10-2"
+   "fighter": "Sean O'Malley",
+   "rating": 1810,
+   "rd": 100,
+   "last_fight": "2026-06-14",
+   "division": "Bantamweight",
+   "record": "12-3"
   },
   {
    "fighter": "Paddy Pimblett",
@@ -814,20 +814,20 @@
      "record": "7-1"
     },
     {
+     "fighter": "Ian Machado Garry",
+     "rating": 1830,
+     "rd": 102,
+     "last_fight": "2026-12-05",
+     "division": "Welterweight",
+     "record": "11-2"
+    },
+    {
      "fighter": "Sean Brady",
      "rating": 1817,
      "rd": 107,
      "last_fight": "2026-05-09",
      "division": "Welterweight",
      "record": "9-2"
-    },
-    {
-     "fighter": "Ian Machado Garry",
-     "rating": 1808,
-     "rd": 105,
-     "last_fight": "2026-08-15",
-     "division": "Welterweight",
-     "record": "10-2"
     },
     {
      "fighter": "Leon Edwards",
@@ -894,12 +894,12 @@
      "record": "6-0"
     },
     {
-     "fighter": "Yaroslav Amosov",
-     "rating": 1741,
-     "rd": 166,
-     "last_fight": "2026-05-09",
+     "fighter": "Michael Chiesa",
+     "rating": 1728,
+     "rd": 95,
+     "last_fight": "2026-03-28",
      "division": "Welterweight",
-     "record": "2-0"
+     "record": "15-7"
     }
    ]
   },
