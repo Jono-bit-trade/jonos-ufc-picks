@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:20Z",
+ "updated": "2026-12-05T18:27Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -398,6 +398,11 @@
      "t": "2026-12-05T18:20Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-05T18:27Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": -0.008,
@@ -522,7 +527,7 @@
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Garry",
-    "Our chance 57% vs the line's 56% (1 point of value)"
+    "Our chance 56% vs the line's 55% (1 point of value)"
    ],
    "weight_class": "Welterweight",
    "rounds": 5,
@@ -536,16 +541,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.622,
-   "p_a": 0.573,
+   "p_a": 0.565,
    "model_pick": "Ian Machado Garry",
    "tier": "Low",
-   "fair_odds_a": -134,
-   "fair_odds_b": 134,
-   "market_p_a": 0.563,
-   "odds_a": -142.0,
-   "odds_b": 120.0,
-   "best_a": -142.0,
-   "best_b": 120.0,
+   "fair_odds_a": -130,
+   "fair_odds_b": 130,
+   "market_p_a": 0.551,
+   "odds_a": -135.0,
+   "odds_b": 114.0,
+   "best_a": -135.0,
+   "best_b": 114.0,
    "open_a": -170.0,
    "open_b": 142.0,
    "books": 1.0,
@@ -554,16 +559,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -142.0,
-     "b": 120.0
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T16:28Z",
-     "a": -155.0,
-     "b": 130.0
-    },
     {
      "t": "2026-12-03T20:18Z",
      "a": -148.0,
@@ -758,9 +758,14 @@
      "t": "2026-12-05T18:20Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-05T18:27Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
-   "edge_a": 0.009,
+   "edge_a": 0.014,
    "pick": null,
    "our_pick": "Ian Machado Garry",
    "bet_to": -165,
@@ -774,19 +779,19 @@
    },
    "method": {
     "DEC": 0.346,
-    "KO": 0.45,
-    "SUB": 0.204
+    "KO": 0.448,
+    "SUB": 0.207
    },
    "how": {
     "a": {
-     "DEC": 0.223,
-     "KO": 0.327,
+     "DEC": 0.22,
+     "KO": 0.323,
      "SUB": 0.023
     },
     "b": {
-     "DEC": 0.124,
-     "KO": 0.123,
-     "SUB": 0.18
+     "DEC": 0.126,
+     "KO": 0.125,
+     "SUB": 0.184
     }
    }
   },
@@ -882,7 +887,7 @@
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Riley",
-    "Our chance 63% vs the line's 54% (9 points of value)",
+    "Our chance 61% vs the line's 53% (8 points of value)",
     "Opponent is back from a 15+ month layoff (those fighters win less than priced)",
     "Rated 101 points higher"
    ],
@@ -898,16 +903,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.624,
-   "p_a": 0.625,
+   "p_a": 0.608,
    "model_pick": "Luke Riley",
    "tier": "Medium",
-   "fair_odds_a": -166,
-   "fair_odds_b": 166,
-   "market_p_a": 0.543,
-   "odds_a": -130.0,
-   "odds_b": 110.0,
-   "best_a": -130.0,
-   "best_b": 110.0,
+   "fair_odds_a": -155,
+   "fair_odds_b": 155,
+   "market_p_a": 0.526,
+   "odds_a": -122.0,
+   "odds_b": 102.0,
+   "best_a": -122.0,
+   "best_b": 102.0,
    "open_a": -148.0,
    "open_b": 124.0,
    "books": 1.0,
@@ -916,16 +921,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -130.0,
-     "b": 110.0
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T16:28Z",
-     "a": -125.0,
-     "b": 105.0
-    },
     {
      "t": "2026-12-03T20:18Z",
      "a": -125.0,
@@ -1120,12 +1120,17 @@
      "t": "2026-12-05T18:20Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-05T18:27Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "edge_a": 0.082,
    "pick": "Luke Riley",
    "our_pick": "Luke Riley",
-   "bet_to": -160,
+   "bet_to": -150,
    "stake": 1.5,
    "expert_lean": "Luke Riley",
    "check_news": false,
@@ -1135,20 +1140,20 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.455,
-    "KO": 0.371,
-    "SUB": 0.174
+    "DEC": 0.457,
+    "KO": 0.366,
+    "SUB": 0.177
    },
    "how": {
     "a": {
-     "DEC": 0.26,
-     "KO": 0.3,
-     "SUB": 0.065
+     "DEC": 0.253,
+     "KO": 0.292,
+     "SUB": 0.063
     },
     "b": {
-     "DEC": 0.196,
-     "KO": 0.071,
-     "SUB": 0.109
+     "DEC": 0.204,
+     "KO": 0.074,
+     "SUB": 0.114
     }
    }
   },
@@ -1278,11 +1283,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T16:28Z",
-     "a": 136.0,
-     "b": -162.0
-    },
     {
      "t": "2026-12-03T20:18Z",
      "a": 136.0,
@@ -1475,6 +1475,11 @@
     },
     {
      "t": "2026-12-05T18:20Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T18:27Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1609,16 +1614,16 @@
    "debut_a": false,
    "debut_b": true,
    "p_model_a": 0.802,
-   "p_a": 0.348,
+   "p_a": 0.342,
    "model_pick": "Akbar Abdullaev",
    "tier": "Medium",
-   "fair_odds_a": 188,
-   "fair_odds_b": -188,
-   "market_p_a": 0.3,
-   "odds_a": 220.0,
-   "odds_b": -270.0,
-   "best_a": 220.0,
-   "best_b": -270.0,
+   "fair_odds_a": 192,
+   "fair_odds_b": -192,
+   "market_p_a": 0.295,
+   "odds_a": 225.0,
+   "odds_b": -278.0,
+   "best_a": 225.0,
+   "best_b": -278.0,
    "open_a": 245.0,
    "open_b": -305.0,
    "books": 1.0,
@@ -1627,16 +1632,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 220.0,
-     "b": -270.0
+     "a": 225.0,
+     "b": -278.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T16:28Z",
-     "a": 260.0,
-     "b": -325.0
-    },
     {
      "t": "2026-12-03T20:18Z",
      "a": 260.0,
@@ -1831,9 +1831,14 @@
      "t": "2026-12-05T18:20Z",
      "a": 220.0,
      "b": -270.0
+    },
+    {
+     "t": "2026-12-05T18:27Z",
+     "a": 225.0,
+     "b": -278.0
     }
    ],
-   "edge_a": 0.048,
+   "edge_a": 0.047,
    "pick": "Mairon Santos",
    "our_pick": null,
    "bet_to": null,
@@ -1849,14 +1854,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.174,
-     "KO": 0.118,
+     "DEC": 0.171,
+     "KO": 0.116,
      "SUB": 0.056
     },
     "b": {
-     "DEC": 0.329,
-     "KO": 0.183,
-     "SUB": 0.14
+     "DEC": 0.332,
+     "KO": 0.185,
+     "SUB": 0.141
     }
    }
   },
@@ -1959,7 +1964,7 @@
    "segment": "",
    "start": "2026-12-05T18:00Z",
    "state": "in",
-   "status": "Walkouts",
+   "status": "R1, 3:09",
    "result": null,
    "rating_a": 1546,
    "rating_b": 1544,
