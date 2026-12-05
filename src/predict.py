@@ -685,6 +685,37 @@ def main():
         for c in ["p_model", "p_final", "fair_a", "odds_a", "odds_b", "edge_a", "pick", "our_pick", "expert_lean", "stake"]:
             if c in lg:
                 up.loc[frozen, c] = lg.loc[frozen, c]
+    # final picks are the ones standing when the first fight begins. Every update before that saves them to
+    # data/precard_picks.csv; once the card is under way, every fight keeps that pick, stake and pass, whether
+    # or not the scheduled final run happened, and nothing new is added mid-card (Dec 5: GitHub skipped the
+    # final run, the live loop re-staked Tuchalov off the moving line and added Adesanya when his line arrived).
+    snapf = path("precard_picks.csv")
+    _cols = ["our_pick", "stake", "pick", "pulled"]
+    if not card["state"].isin(["in", "post"]).any():
+        snap = up[[c for c in ["date", "a", "b"] + _cols if c in up]].copy()
+        snap["saved"] = NOW.strftime("%Y-%m-%dT%H:%MZ")
+        snap.reset_index().to_csv(snapf, index=False)
+    else:
+        if not os.path.exists(snapf):
+            # a run already under way when the snapshot was committed: read main's copy (the live loop fetches main)
+            import subprocess
+            try:
+                txt = subprocess.run(["git", "show", "origin/main:data/precard_picks.csv"], capture_output=True, text=True, timeout=20).stdout
+                if txt.strip():
+                    open(snapf, "w").write(txt)
+            except Exception:
+                pass
+    if card["state"].isin(["in", "post"]).any() and os.path.exists(snapf):
+        snap = pd.read_csv(snapf).set_index("fight_id")
+        for fid in up.index[up.index.isin(snap.index)]:
+            q = snap.loc[fid]
+            up.at[fid, "our_pick"] = q["our_pick"] if isinstance(q.get("our_pick"), str) else None
+            up.at[fid, "stake"] = float(q["stake"]) if pd.notna(q.get("stake")) else None
+            up.at[fid, "pick"] = q["pick"] if isinstance(q.get("pick"), str) else None
+            if isinstance(q.get("pulled"), str):
+                up.at[fid, "pulled"], up.at[fid, "moved_against"] = q["pulled"], True
+            else:
+                up.at[fid, "pulled"], up.at[fid, "moved_against"] = None, False
     fresh = up[~started].reset_index()
     if len(fresh):
         cols = ["fight_id", "date", "a", "b", "p_model", "p_final", "fair_a", "odds_a", "odds_b",
