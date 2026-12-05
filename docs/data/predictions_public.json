@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:51Z",
+ "updated": "2026-12-05T22:28Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -36,15 +36,15 @@
    "b_slug": "roman-kopylov",
    "a_id": "4285679",
    "b_id": "4300149",
-   "record_a": "24-6-0",
-   "record_b": "16-5-0",
+   "record_a": "24-7-0",
+   "record_b": "17-5-0",
    "experts": {
     "picks_a": 10,
     "picks_b": 3,
     "high_a": 1,
     "high_b": 1,
     "url": null,
-    "win_a": 1,
+    "win_a": 2,
     "win_b": 0,
     "analysts": [
      {
@@ -52,8 +52,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "218-129",
-      "units": 0.57,
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -61,8 +61,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Decision",
-      "record": "228-123",
-      "units": 18.8,
+      "record": "234-130",
+      "units": 16.9,
       "winning": true
      },
      {
@@ -70,8 +70,8 @@
       "side": "a",
       "conf": "High",
       "method": "Decision",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -79,8 +79,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -88,35 +88,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "115-59",
-      "units": -2.88,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "b",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
-      "winning": false
-     },
-     {
-      "name": "138 MMA",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "206-136",
-      "units": -9.08,
-      "winning": false
-     },
-     {
-      "name": "Kunath",
-      "side": "a",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "195-123",
-      "units": -10.17,
+      "record": "122-65",
+      "units": -3.07,
       "winning": false
      },
      {
@@ -124,8 +97,35 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "215-118",
-      "units": -12.77,
+      "record": "223-123",
+      "units": -10.36,
+      "winning": false
+     },
+     {
+      "name": "138 MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -133,8 +133,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -142,8 +142,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "195-119",
-      "units": -18.46,
+      "record": "200-127",
+      "units": -22.91,
       "winning": false
      },
      {
@@ -151,8 +151,8 @@
       "side": "b",
       "conf": "Low",
       "method": "KO/TKO",
-      "record": "105-64",
-      "units": -5.33,
+      "record": "108-74",
+      "units": -12.41,
       "winning": false
      },
      {
@@ -160,8 +160,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Decision",
-      "record": "49-34",
-      "units": -9.35,
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      }
     ]
@@ -260,8 +260,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -269,8 +269,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -278,17 +278,8 @@
       "side": "b",
       "conf": "High",
       "method": "Decision",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -296,8 +287,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      },
      {
@@ -305,8 +296,17 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -314,8 +314,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      }
     ]
@@ -413,8 +413,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -422,8 +422,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -431,8 +431,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -440,8 +440,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -449,8 +449,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      },
      {
@@ -458,8 +458,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -467,8 +467,8 @@
       "side": "b",
       "conf": "Low",
       "method": "Decision",
-      "record": "217-126",
-      "units": -8.21,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      }
     ]
@@ -568,8 +568,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -577,17 +577,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "b",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -595,8 +586,17 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -604,8 +604,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -613,8 +613,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -622,8 +622,8 @@
       "side": "b",
       "conf": "Low",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
@@ -715,8 +715,8 @@
       "side": "b",
       "conf": "High",
       "method": "Submission",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -724,8 +724,8 @@
       "side": "b",
       "conf": "High",
       "method": null,
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -733,8 +733,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -742,17 +742,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "b",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -760,8 +751,17 @@
       "side": "b",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -769,8 +769,8 @@
       "side": "b",
       "conf": "Low",
       "method": null,
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      }
     ]
@@ -862,8 +862,8 @@
       "side": "b",
       "conf": "Low",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -871,8 +871,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      },
      {
@@ -880,8 +880,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -889,17 +889,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "b",
-      "conf": "Low",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -907,8 +898,17 @@
       "side": "a",
       "conf": "Low",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "b",
+      "conf": "Low",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -916,8 +916,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Submission",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      }
     ]
@@ -1015,8 +1015,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1024,8 +1024,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -1033,8 +1033,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1042,8 +1042,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1051,8 +1051,8 @@
       "side": "b",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      },
      {
@@ -1060,8 +1060,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Submission",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1069,8 +1069,8 @@
       "side": "b",
       "conf": "Low",
       "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      }
     ]
@@ -1169,8 +1169,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1178,17 +1178,8 @@
       "side": "a",
       "conf": "High",
       "method": "Submission",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1196,8 +1187,17 @@
       "side": "b",
       "conf": "Med",
       "method": null,
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1205,8 +1205,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1214,8 +1214,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1223,8 +1223,8 @@
       "side": "b",
       "conf": "Low",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      }
     ]
@@ -1316,26 +1316,26 @@
       "side": "b",
       "conf": "Med",
       "method": "Decision",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
-      "winning": false
      },
      {
       "name": "Artem MMA",
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1343,8 +1343,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1352,8 +1352,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1361,8 +1361,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1370,8 +1370,8 @@
       "side": "b",
       "conf": "Low",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      }
     ]
@@ -1469,8 +1469,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1478,17 +1478,8 @@
       "side": "b",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1496,8 +1487,17 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1505,8 +1505,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1514,8 +1514,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1523,8 +1523,8 @@
       "side": "b",
       "conf": "Low",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
@@ -1624,8 +1624,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1633,8 +1633,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      },
      {
@@ -1642,8 +1642,8 @@
       "side": "b",
       "conf": "Med",
       "method": "Submission",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -1651,8 +1651,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Submission",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1660,8 +1660,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Submission",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1669,8 +1669,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1678,8 +1678,8 @@
       "side": "b",
       "conf": "Low",
       "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      }
     ]
@@ -1771,8 +1771,8 @@
       "side": "b",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1780,8 +1780,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -1789,8 +1789,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      },
      {
@@ -1798,8 +1798,8 @@
       "side": "b",
       "conf": "High",
       "method": "Submission",
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1807,8 +1807,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1816,8 +1816,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1825,8 +1825,8 @@
       "side": "a",
       "conf": "Low",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
       "winning": false
      }
     ]
@@ -1925,8 +1925,8 @@
       "side": "b",
       "conf": "Low",
       "method": "Decision",
-      "record": "216-117",
-      "units": 0.14,
+      "record": "224-121",
+      "units": 3.8,
       "winning": true
      },
      {
@@ -1934,8 +1934,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "221-122",
-      "units": -9.31,
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      },
      {
@@ -1943,17 +1943,8 @@
       "side": "a",
       "conf": "High",
       "method": "Decision",
-      "record": "201-141",
-      "units": -33.07,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "217-126",
-      "units": -8.21,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -1961,8 +1952,17 @@
       "side": "b",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1970,8 +1970,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "217-125",
-      "units": -17.09,
+      "record": "224-131",
+      "units": -18.36,
       "winning": false
      },
      {
@@ -1979,8 +1979,8 @@
       "side": "a",
       "conf": "Med",
       "method": "Decision",
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      }
     ]
@@ -2064,7 +2064,7 @@
     "high_a": 2,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 1,
     "analysts": [
      {
@@ -2072,8 +2072,8 @@
       "side": "b",
       "conf": "Med",
       "method": "Decision",
-      "record": "218-129",
-      "units": 0.57,
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -2081,8 +2081,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Decision",
-      "record": "228-123",
-      "units": 18.8,
+      "record": "234-130",
+      "units": 16.9,
       "winning": true
      },
      {
@@ -2090,8 +2090,8 @@
       "side": "a",
       "conf": "High",
       "method": "Decision",
-      "record": "115-59",
-      "units": -2.88,
+      "record": "122-65",
+      "units": -3.07,
       "winning": false
      },
      {
@@ -2099,26 +2099,8 @@
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
-      "record": "195-123",
-      "units": -10.17,
-      "winning": false
-     },
-     {
-      "name": "FALSE PROFIT",
-      "side": "a",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "105-64",
-      "units": -5.33,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "217-126",
-      "units": -8.21,
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -2126,8 +2108,26 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "206-136",
-      "units": -9.08,
+      "record": "212-143",
+      "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
       "winning": false
      },
      {
@@ -2135,8 +2135,8 @@
       "side": "a",
       "conf": "Med",
       "method": "KO/TKO",
-      "record": "49-34",
-      "units": -9.35,
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -2144,8 +2144,8 @@
       "side": "a",
       "conf": "Med",
       "method": null,
-      "record": "201-141",
-      "units": -33.07,
+      "record": "207-148",
+      "units": -34.66,
       "winning": false
      },
      {
@@ -2153,8 +2153,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Decision",
-      "record": "215-118",
-      "units": -12.77,
+      "record": "223-123",
+      "units": -10.36,
       "winning": false
      },
      {
@@ -2162,8 +2162,8 @@
       "side": "a",
       "conf": "Low",
       "method": "Decision",
-      "record": "195-119",
-      "units": -18.46,
+      "record": "200-127",
+      "units": -22.91,
       "winning": false
      },
      {
@@ -2171,8 +2171,8 @@
       "side": "a",
       "conf": "Low",
       "method": null,
-      "record": "213-126",
-      "units": -22.32,
+      "record": "219-132",
+      "units": -24.25,
       "winning": false
      }
     ]
