@@ -3574,17 +3574,17 @@
       }
      ],
      "status": {
-      "clock": 143.0,
-      "displayClock": "2:23",
-      "period": 1,
+      "clock": 206.0,
+      "displayClock": "3:26",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 2:23",
-       "shortDetail": "R1, 2:23"
+       "detail": "R2, 3:26",
+       "shortDetail": "R2, 3:26"
       }
      },
      "broadcasts": [
@@ -3596,6 +3596,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27691",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27690",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
       {
        "id": "27629",
        "type": {
