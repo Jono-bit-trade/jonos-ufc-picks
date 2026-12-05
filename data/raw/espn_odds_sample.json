@@ -6,7 +6,7 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "I. Adesanya -166",
+ "details": "I. Adesanya -162",
  "overUnder": 3.5,
  "spread": -5.5,
  "overOdds": -140.0,
@@ -14,7 +14,7 @@
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 140,
+  "moneyLine": 136,
   "spreadOdds": -130.0,
   "open": {
    "favorite": false,
@@ -79,12 +79,12 @@
     "american": "-130"
    },
    "moneyLine": {
-    "value": 2.4,
-    "displayValue": "7/5",
-    "alternateDisplayValue": "+140",
-    "decimal": 2.4,
-    "fraction": "7/5",
-    "american": "+140"
+    "value": 2.36,
+    "displayValue": "34/25",
+    "alternateDisplayValue": "+136",
+    "decimal": 2.36,
+    "fraction": "34/25",
+    "american": "+136"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -120,7 +120,7 @@
  "homeAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -166,
+  "moneyLine": -162,
   "spreadOdds": -105.0,
   "open": {
    "favorite": true,
@@ -185,12 +185,12 @@
     "american": "-105"
    },
    "moneyLine": {
-    "value": 1.6,
-    "displayValue": "50/83",
-    "alternateDisplayValue": "-166",
-    "decimal": 1.6,
-    "fraction": "50/83",
-    "american": "-166"
+    "value": 1.61,
+    "displayValue": "50/81",
+    "alternateDisplayValue": "-162",
+    "decimal": 1.61,
+    "fraction": "50/81",
+    "american": "-162"
    },
    "victoryMethod": {
     "koTkoDq": {

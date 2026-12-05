@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:59Z",
+ "updated": "2026-12-05T18:02Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -166,6 +166,7 @@
    },
    "why": [
     "Close fight and 9 of 12 analysts pick Adesanya",
+    "Our chance 59% vs the line's 59%",
     "Rated 118 points higher"
    ],
    "weight_class": "Middleweight",
@@ -180,16 +181,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.57,
-   "p_a": 0.59,
+   "p_a": 0.586,
    "model_pick": "Israel Adesanya",
    "tier": "Medium",
-   "fair_odds_a": -144,
-   "fair_odds_b": 144,
-   "market_p_a": 0.6,
-   "odds_a": -166.0,
-   "odds_b": 140.0,
-   "best_a": -166.0,
-   "best_b": 140.0,
+   "fair_odds_a": -141,
+   "fair_odds_b": 141,
+   "market_p_a": 0.593,
+   "odds_a": -162.0,
+   "odds_b": 136.0,
+   "best_a": -162.0,
+   "best_b": 136.0,
    "open_a": -155.0,
    "open_b": 130.0,
    "books": 1.0,
@@ -198,8 +199,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -166.0,
-     "b": 140.0
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "line_history": [
@@ -377,9 +378,14 @@
      "t": "2026-12-05T17:59Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T18:02Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
-   "edge_a": -0.01,
+   "edge_a": -0.008,
    "pick": null,
    "our_pick": "Israel Adesanya",
    "bet_to": -165,
@@ -392,20 +398,20 @@
     "odds": -166.0
    },
    "method": {
-    "DEC": 0.456,
-    "KO": 0.382,
-    "SUB": 0.162
+    "DEC": 0.455,
+    "KO": 0.384,
+    "SUB": 0.161
    },
    "how": {
     "a": {
-     "DEC": 0.31,
-     "KO": 0.155,
-     "SUB": 0.125
+     "DEC": 0.308,
+     "KO": 0.154,
+     "SUB": 0.124
     },
     "b": {
-     "DEC": 0.146,
-     "KO": 0.227,
-     "SUB": 0.037
+     "DEC": 0.147,
+     "KO": 0.229,
+     "SUB": 0.038
     }
    },
    "sample": true
@@ -529,11 +535,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T03:57Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-03T04:46Z",
      "a": -162.0,
@@ -728,6 +729,11 @@
      "t": "2026-12-05T17:59Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-05T18:02Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": true,
@@ -857,11 +863,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T03:57Z",
-     "a": -125.0,
-     "b": 105.0
-    },
     {
      "t": "2026-12-03T04:46Z",
      "a": -125.0,
@@ -1056,6 +1057,11 @@
      "t": "2026-12-05T17:59Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-05T18:02Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "locked": true,
@@ -1185,11 +1191,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T03:57Z",
-     "a": 136.0,
-     "b": -162.0
-    },
     {
      "t": "2026-12-03T04:46Z",
      "a": 136.0,
@@ -1382,6 +1383,11 @@
     },
     {
      "t": "2026-12-05T17:59Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T18:02Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1514,11 +1520,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-03T03:57Z",
-     "a": 260.0,
-     "b": -325.0
-    },
-    {
      "t": "2026-12-03T04:46Z",
      "a": 260.0,
      "b": -325.0
@@ -1712,6 +1713,11 @@
      "t": "2026-12-05T17:59Z",
      "a": 220.0,
      "b": -270.0
+    },
+    {
+     "t": "2026-12-05T18:02Z",
+     "a": 220.0,
+     "b": -270.0
     }
    ],
    "locked": true,
@@ -1816,8 +1822,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 1:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1546,
    "rating_b": 1544,
@@ -1826,20 +1832,14 @@
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
-   "best_a": -218.0,
-   "best_b": 180.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -192.0,
    "open_b": 160.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -218.0,
-     "b": 180.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-03T03:57Z",
@@ -2145,7 +2145,7 @@
    "segment": "",
    "start": "2026-12-05T14:50Z",
    "state": "in",
-   "status": "R2, 4:50",
+   "status": "R2, 2:16",
    "result": null,
    "rating_a": 1509,
    "rating_b": 1500,
