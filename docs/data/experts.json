@@ -1,69 +1,69 @@
 {
  "first": "2026-04-04",
- "last": "2026-11-21",
+ "last": "2026-12-05",
  "consensus": {
-  "bets": 346,
-  "won": 231,
-  "units": -4.76,
-  "roi_pct": -1.4,
-  "win_pct": 66.8
+  "bets": 359,
+  "won": 236,
+  "units": -9.21,
+  "roi_pct": -2.6,
+  "win_pct": 65.7
  },
  "favorites": {
-  "bouts": 351,
-  "won_pct": 68.4
+  "bouts": 364,
+  "won_pct": 68.1
  },
  "against_the_line": {
-  "bets": 41,
+  "bets": 44,
   "won": 17,
-  "units": -4.23,
-  "roi_pct": -10.3,
+  "units": -7.23,
+  "roi_pct": -16.4,
   "note": "consensus pick was the betting underdog"
  },
  "by_strength": [
   {
    "consensus": "Split (50-65%)",
-   "bets": 80,
+   "bets": 83,
    "won": 41,
-   "units": -6.78,
-   "roi_pct": -8.5,
-   "line_expected_pct": 52.9
+   "units": -9.78,
+   "roi_pct": -11.8,
+   "line_expected_pct": 52.5
   },
   {
    "consensus": "Lean (65-80%)",
-   "bets": 71,
-   "won": 48,
-   "units": 8.13,
-   "roi_pct": 11.5,
+   "bets": 78,
+   "won": 52,
+   "units": 7.88,
+   "roi_pct": 10.1,
    "line_expected_pct": 58.4
   },
   {
    "consensus": "Strong (80%+)",
-   "bets": 195,
-   "won": 142,
-   "units": -6.11,
-   "roi_pct": -3.1,
-   "line_expected_pct": 72.5
+   "bets": 198,
+   "won": 143,
+   "units": -7.31,
+   "roi_pct": -3.7,
+   "line_expected_pct": 72.4
   }
  ],
  "test": {
-  "bouts": 351,
-  "cards": 32,
-  "log_loss_line": 0.6247,
-  "log_loss_line_refit": 0.6279,
-  "log_loss_line_plus_experts": 0.6318,
-  "expert_weight": 0.013,
+  "bouts": 364,
+  "cards": 33,
+  "log_loss_line": 0.6282,
+  "log_loss_line_refit": 0.6323,
+  "log_loss_line_plus_experts": 0.6359,
+  "expert_weight": 0.026,
   "helps": false
  },
  "analysts": [
   {
    "analyst": "SplitAces_",
-   "bets": 351,
-   "won": 228,
-   "units": 18.8,
-   "roi_pct": 5.4,
-   "win_pct": 65.0,
-   "underdog_picks": 100,
-   "underdogs_won": 44,
+   "bets": 364,
+   "won": 234,
+   "units": 16.9,
+   "roi_pct": 4.6,
+   "win_pct": 64.3,
+   "underdog_picks": 104,
+   "underdogs_won": 45,
    "high_confidence": {
     "bets": 55,
     "won": 48,
@@ -72,51 +72,51 @@
    }
   },
   {
-   "analyst": "Bedtime MMA",
-   "bets": 347,
-   "won": 218,
-   "units": 0.57,
-   "roi_pct": 0.2,
-   "win_pct": 62.8,
-   "underdog_picks": 90,
-   "underdogs_won": 36,
+   "analyst": "Lucrative James",
+   "bets": 345,
+   "won": 224,
+   "units": 3.8,
+   "roi_pct": 1.1,
+   "win_pct": 64.9,
+   "underdog_picks": 67,
+   "underdogs_won": 28,
    "high_confidence": {
-    "bets": 102,
-    "won": 75,
-    "units": 5.46,
-    "roi_pct": 5.4
+    "bets": 105,
+    "won": 70,
+    "units": -10.2,
+    "roi_pct": -9.7
    }
   },
   {
-   "analyst": "Lucrative James",
-   "bets": 333,
-   "won": 216,
-   "units": 0.14,
-   "roi_pct": 0.0,
-   "win_pct": 64.9,
-   "underdog_picks": 61,
-   "underdogs_won": 25,
+   "analyst": "Bedtime MMA",
+   "bets": 360,
+   "won": 227,
+   "units": 3.6,
+   "roi_pct": 1.0,
+   "win_pct": 63.1,
+   "underdog_picks": 91,
+   "underdogs_won": 37,
    "high_confidence": {
-    "bets": 104,
-    "won": 70,
-    "units": -9.2,
-    "roi_pct": -8.8
+    "bets": 105,
+    "won": 78,
+    "units": 7.7,
+    "roi_pct": 7.3
    }
   },
   {
    "analyst": "TheWeasle",
-   "bets": 174,
-   "won": 115,
-   "units": -2.88,
-   "roi_pct": -1.7,
-   "win_pct": 66.1,
-   "underdog_picks": 26,
-   "underdogs_won": 8,
+   "bets": 187,
+   "won": 122,
+   "units": -3.07,
+   "roi_pct": -1.6,
+   "win_pct": 65.2,
+   "underdog_picks": 29,
+   "underdogs_won": 9,
    "high_confidence": {
-    "bets": 103,
-    "won": 70,
-    "units": -3.03,
-    "roi_pct": -2.9
+    "bets": 107,
+    "won": 71,
+    "units": -5.33,
+    "roi_pct": -5.0
    }
   },
   {
@@ -133,22 +133,6 @@
     "won": 24,
     "units": 1.6,
     "roi_pct": 5.0
-   }
-  },
-  {
-   "analyst": "We Want Picks",
-   "bets": 343,
-   "won": 217,
-   "units": -8.21,
-   "roi_pct": -2.4,
-   "win_pct": 63.3,
-   "underdog_picks": 74,
-   "underdogs_won": 29,
-   "high_confidence": {
-    "bets": 114,
-    "won": 79,
-    "units": -5.38,
-    "roi_pct": -4.7
    }
   },
   {
@@ -169,13 +153,13 @@
   },
   {
    "analyst": "138 MMA",
-   "bets": 342,
-   "won": 206,
-   "units": -9.08,
-   "roi_pct": -2.7,
-   "win_pct": 60.2,
-   "underdog_picks": 93,
-   "underdogs_won": 33,
+   "bets": 355,
+   "won": 212,
+   "units": -10.5,
+   "roi_pct": -3.0,
+   "win_pct": 59.7,
+   "underdog_picks": 99,
+   "underdogs_won": 35,
    "high_confidence": {
     "bets": 52,
     "won": 35,
@@ -184,35 +168,19 @@
    }
   },
   {
-   "analyst": "Artem MMA",
-   "bets": 343,
-   "won": 221,
-   "units": -9.31,
-   "roi_pct": -2.7,
-   "win_pct": 64.4,
-   "underdog_picks": 53,
-   "underdogs_won": 21,
+   "analyst": "Slayers Picks",
+   "bets": 346,
+   "won": 223,
+   "units": -10.36,
+   "roi_pct": -3.0,
+   "win_pct": 64.5,
+   "underdog_picks": 51,
+   "underdogs_won": 20,
    "high_confidence": {
-    "bets": 90,
-    "won": 59,
-    "units": -12.56,
-    "roi_pct": -14.0
-   }
-  },
-  {
-   "analyst": "FALSE PROFIT",
-   "bets": 169,
-   "won": 105,
-   "units": -5.33,
-   "roi_pct": -3.2,
-   "win_pct": 62.1,
-   "underdog_picks": 38,
-   "underdogs_won": 15,
-   "high_confidence": {
-    "bets": 24,
-    "won": 19,
-    "units": 0.23,
-    "roi_pct": 0.9
+    "bets": 17,
+    "won": 14,
+    "units": 0.34,
+    "roi_pct": 2.0
    }
   },
   {
@@ -233,114 +201,146 @@
   },
   {
    "analyst": "Kunath",
-   "bets": 318,
-   "won": 195,
-   "units": -10.17,
-   "roi_pct": -3.2,
-   "win_pct": 61.3,
-   "underdog_picks": 84,
-   "underdogs_won": 29,
+   "bets": 331,
+   "won": 202,
+   "units": -10.83,
+   "roi_pct": -3.3,
+   "win_pct": 61.0,
+   "underdog_picks": 87,
+   "underdogs_won": 30,
    "high_confidence": {
-    "bets": 214,
-    "won": 140,
-    "units": -7.16,
-    "roi_pct": -3.3
+    "bets": 219,
+    "won": 143,
+    "units": -7.01,
+    "roi_pct": -3.2
    }
   },
   {
-   "analyst": "Slayers Picks",
-   "bets": 333,
-   "won": 215,
-   "units": -12.77,
-   "roi_pct": -3.8,
-   "win_pct": 64.6,
-   "underdog_picks": 49,
-   "underdogs_won": 19,
+   "analyst": "Artem MMA",
+   "bets": 356,
+   "won": 227,
+   "units": -12.05,
+   "roi_pct": -3.4,
+   "win_pct": 63.8,
+   "underdog_picks": 55,
+   "underdogs_won": 21,
    "high_confidence": {
-    "bets": 17,
-    "won": 14,
-    "units": 0.34,
-    "roi_pct": 2.0
+    "bets": 95,
+    "won": 60,
+    "units": -15.81,
+    "roi_pct": -16.6
+   }
+  },
+  {
+   "analyst": "We Want Picks",
+   "bets": 356,
+   "won": 222,
+   "units": -12.13,
+   "roi_pct": -3.4,
+   "win_pct": 62.4,
+   "underdog_picks": 79,
+   "underdogs_won": 30,
+   "high_confidence": {
+    "bets": 114,
+    "won": 79,
+    "units": -5.38,
+    "roi_pct": -4.7
    }
   },
   {
    "analyst": "JakeGerberMMA",
-   "bets": 342,
-   "won": 217,
-   "units": -17.09,
-   "roi_pct": -5.0,
-   "win_pct": 63.5,
-   "underdog_picks": 53,
+   "bets": 355,
+   "won": 224,
+   "units": -18.36,
+   "roi_pct": -5.2,
+   "win_pct": 63.1,
+   "underdog_picks": 54,
    "underdogs_won": 19,
    "high_confidence": {
-    "bets": 94,
-    "won": 67,
-    "units": -4.16,
-    "roi_pct": -4.4
+    "bets": 96,
+    "won": 69,
+    "units": -2.66,
+    "roi_pct": -2.8
    }
   },
   {
-   "analyst": "HopperoMMA",
-   "bets": 314,
-   "won": 195,
-   "units": -18.46,
-   "roi_pct": -5.9,
-   "win_pct": 62.1,
-   "underdog_picks": 69,
-   "underdogs_won": 24,
+   "analyst": "FALSE PROFIT",
+   "bets": 182,
+   "won": 108,
+   "units": -12.41,
+   "roi_pct": -6.8,
+   "win_pct": 59.3,
+   "underdog_picks": 45,
+   "underdogs_won": 16,
    "high_confidence": {
-    "bets": 128,
-    "won": 84,
-    "units": -7.52,
-    "roi_pct": -5.9
+    "bets": 24,
+    "won": 19,
+    "units": 0.23,
+    "roi_pct": 0.9
    }
   },
   {
    "analyst": "DFS By The Numbers",
-   "bets": 339,
-   "won": 213,
-   "units": -22.32,
-   "roi_pct": -6.6,
-   "win_pct": 62.8,
-   "underdog_picks": 58,
+   "bets": 351,
+   "won": 219,
+   "units": -24.25,
+   "roi_pct": -6.9,
+   "win_pct": 62.4,
+   "underdog_picks": 60,
    "underdogs_won": 20,
    "high_confidence": {
-    "bets": 142,
-    "won": 97,
-    "units": -12.8,
-    "roi_pct": -9.0
+    "bets": 146,
+    "won": 99,
+    "units": -13.26,
+    "roi_pct": -9.1
+   }
+  },
+  {
+   "analyst": "HopperoMMA",
+   "bets": 327,
+   "won": 200,
+   "units": -22.91,
+   "roi_pct": -7.0,
+   "win_pct": 61.2,
+   "underdog_picks": 72,
+   "underdogs_won": 24,
+   "high_confidence": {
+    "bets": 131,
+    "won": 85,
+    "units": -8.72,
+    "roi_pct": -6.7
    }
   },
   {
    "analyst": "MMA Experts",
-   "bets": 342,
-   "won": 201,
-   "units": -33.07,
-   "roi_pct": -9.7,
-   "win_pct": 58.8,
-   "underdog_picks": 83,
-   "underdogs_won": 26,
+   "bets": 355,
+   "won": 207,
+   "units": -34.66,
+   "roi_pct": -9.8,
+   "win_pct": 58.3,
+   "underdog_picks": 89,
+   "underdogs_won": 28,
    "high_confidence": {
-    "bets": 229,
-    "won": 135,
-    "units": -37.47,
-    "roi_pct": -16.4
+    "bets": 239,
+    "won": 140,
+    "units": -37.58,
+    "roi_pct": -15.7
    }
   },
   {
    "analyst": "Broke by Decision",
-   "bets": 83,
-   "won": 49,
-   "units": -9.35,
-   "roi_pct": -11.3,
-   "win_pct": 59.0,
-   "underdog_picks": 8,
+   "bets": 96,
+   "won": 54,
+   "units": -13.81,
+   "roi_pct": -14.4,
+   "win_pct": 56.2,
+   "underdog_picks": 11,
    "underdogs_won": 2,
    "high_confidence": {
-    "bets": 22,
-    "won": 12,
-    "units": -4.9,
-    "roi_pct": -22.3
+    "bets": 27,
+    "won": 13,
+    "units": -8.11,
+    "roi_pct": -30.0
    }
   },
   {

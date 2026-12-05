@@ -3622,8 +3622,8 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
+      "clock": 300.0,
+      "displayClock": "5:00",
       "period": 5,
       "type": {
        "id": "3",

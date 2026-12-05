@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:45Z",
+ "updated": "2026-12-05T21:51Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -39,7 +39,7 @@
    "record_a": "24-6-0",
    "record_b": "16-5-0",
    "experts": {
-    "picks_a": 9,
+    "picks_a": 10,
     "picks_b": 3,
     "high_a": 1,
     "high_b": 1,
@@ -54,6 +54,15 @@
       "method": "KO/TKO",
       "record": "218-129",
       "units": 0.57,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "228-123",
+      "units": 18.8,
       "winning": true
      },
      {
@@ -157,15 +166,9 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.36,
-    "handle_b": 0.64,
-    "bets_a": 0.62,
-    "bets_b": 0.38,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
-    "Close fight and 9 of 12 analysts pick Adesanya",
+    "Close fight and 10 of 13 analysts pick Adesanya",
     "Our chance 58% vs the line's 58%",
     "Rated 118 points higher"
    ],
@@ -174,11 +177,11 @@
    "segment": "",
    "start": "2026-12-05T18:00Z",
    "state": "post",
-   "status": "Unanimous decision, round 5 -",
+   "status": "Unanimous decision, round 5 5:00",
    "result": {
     "winner": "Roman Kopylov",
     "draw": false,
-    "detail": "Unanimous decision, round 5 -",
+    "detail": "Unanimous decision, round 5 5:00",
     "pick_won": false
    },
    "rating_a": 1764,
@@ -316,13 +319,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.52,
-    "handle_b": 0.48,
-    "bets_a": 0.69,
-    "bets_b": 0.31,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 6 of 7 analysts pick Garry",
     "Our chance 56% vs the line's 55% (1 point of value)"
@@ -474,13 +471,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.96,
-    "handle_b": 0.04,
-    "bets_a": 0.83,
-    "bets_b": 0.17,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 6 of 7 analysts pick Riley",
     "Our chance 61% vs the line's 53% (8 points of value)",
@@ -634,13 +625,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.17,
-    "handle_b": 0.83,
-    "bets_a": 0.15,
-    "bets_b": 0.85,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [],
    "weight_class": "Welterweight",
    "rounds": 3,
@@ -786,13 +771,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.17,
-    "handle_b": 0.83,
-    "bets_a": 0.11,
-    "bets_b": 0.89,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [],
    "weight_class": "Lightweight",
    "rounds": 3,
@@ -938,13 +917,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.57,
-    "handle_b": 0.43,
-    "bets_a": 0.65,
-    "bets_b": 0.35,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Our chance 69% vs the line's 66% (3 points of value)",
     "5 of 7 analysts agree"
@@ -1096,13 +1069,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.75,
-    "handle_b": 0.25,
-    "bets_a": 0.79,
-    "bets_b": 0.21,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 5 of 7 analysts pick Gnizditskiy",
     "Our chance 44% vs the line's 42% (2 points of value)",
@@ -1255,13 +1222,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.46,
-    "handle_b": 0.54,
-    "bets_a": 0.76,
-    "bets_b": 0.24,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [],
    "weight_class": "Bantamweight",
    "rounds": 3,
@@ -1407,13 +1368,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.38,
-    "handle_b": 0.62,
-    "bets_a": 0.6,
-    "bets_b": 0.4,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 5 of 7 analysts pick Rebecki",
     "Our chance 58% vs the line's 57% (1 point of value)"
@@ -1565,13 +1520,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.37,
-    "handle_b": 0.63,
-    "bets_a": 0.35,
-    "bets_b": 0.65,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 5 of 7 analysts pick Duclos",
     "Our chance 50% vs the line's 50%",
@@ -1725,13 +1674,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.52,
-    "handle_b": 0.48,
-    "bets_a": 0.55,
-    "bets_b": 0.45,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [],
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -1877,13 +1820,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.4,
-    "handle_b": 0.6,
-    "bets_a": 0.51,
-    "bets_b": 0.49,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [
     "Close fight and 5 of 7 analysts pick Andrusca",
     "Our chance 58% vs the line's 54% (4 points of value)",
@@ -2109,7 +2046,7 @@
    "record_a": "15-1-0",
    "record_b": "18-9-0",
    "experts": {
-    "picks_a": 10,
+    "picks_a": 11,
     "picks_b": 1,
     "high_a": 2,
     "high_b": 0,
@@ -2124,6 +2061,15 @@
       "method": "Decision",
       "record": "218-129",
       "units": 0.57,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "228-123",
+      "units": 18.8,
       "winning": true
      },
      {
@@ -2218,13 +2164,7 @@
      }
     ]
    },
-   "splits": {
-    "handle_a": 0.75,
-    "handle_b": 0.25,
-    "bets_a": 0.89,
-    "bets_b": 0.11,
-    "at": "2026-12-05T04:21Z"
-   },
+   "splits": null,
    "why": [],
    "weight_class": "Middleweight",
    "rounds": 3,
