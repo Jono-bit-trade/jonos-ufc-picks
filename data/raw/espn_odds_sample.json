@@ -6,7 +6,7 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "I. Adesanya -175",
+ "details": "I. Adesanya -166",
  "overUnder": 3.5,
  "spread": -5.5,
  "overOdds": -130.0,
@@ -14,7 +14,7 @@
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 145,
+  "moneyLine": 140,
   "spreadOdds": -130.0,
   "open": {
    "favorite": false,
@@ -79,21 +79,21 @@
     "american": "-130"
    },
    "moneyLine": {
-    "value": 2.45,
-    "displayValue": "29/20",
-    "alternateDisplayValue": "+145",
-    "decimal": 2.45,
-    "fraction": "29/20",
-    "american": "+145"
+    "value": 2.4,
+    "displayValue": "7/5",
+    "alternateDisplayValue": "+140",
+    "decimal": 2.4,
+    "fraction": "7/5",
+    "american": "+140"
    },
    "victoryMethod": {
     "koTkoDq": {
-     "value": 3.4,
-     "displayValue": "12/5",
-     "alternateDisplayValue": "+240",
-     "decimal": 3.4,
-     "fraction": "12/5",
-     "american": "+240"
+     "value": 3.25,
+     "displayValue": "9/4",
+     "alternateDisplayValue": "+225",
+     "decimal": 3.25,
+     "fraction": "9/4",
+     "american": "+225"
     },
     "submission": {
      "value": 19.0,
@@ -120,7 +120,7 @@
  "homeAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -175,
+  "moneyLine": -166,
   "spreadOdds": -105.0,
   "open": {
    "favorite": true,
@@ -185,12 +185,12 @@
     "american": "-105"
    },
    "moneyLine": {
-    "value": 1.57,
-    "displayValue": "4/7",
-    "alternateDisplayValue": "-175",
-    "decimal": 1.57,
-    "fraction": "4/7",
-    "american": "-175"
+    "value": 1.6,
+    "displayValue": "50/83",
+    "alternateDisplayValue": "-166",
+    "decimal": 1.6,
+    "fraction": "50/83",
+    "american": "-166"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -210,12 +210,12 @@
      "american": "+3000"
     },
     "points": {
-     "value": 2.5,
-     "displayValue": "6/4",
-     "alternateDisplayValue": "+150",
-     "decimal": 2.5,
-     "fraction": "6/4",
-     "american": "+150"
+     "value": 2.65,
+     "displayValue": "33/20",
+     "alternateDisplayValue": "+165",
+     "decimal": 2.65,
+     "fraction": "33/20",
+     "american": "+165"
     }
    }
   },

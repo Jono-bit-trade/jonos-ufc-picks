@@ -499,16 +499,16 @@
     {
      "id": "401937586",
      "uid": "s:3301~l:3321~e:600062700~c:401937586",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "972",
       "abbreviation": "Middleweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
+     "playByPlayAvailable": true,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -537,12 +537,37 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 80.0,
+         "displayValue": "80.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 27.0,
+           "displayValue": "27",
+           "period": 0
+          },
+          {
+           "value": 26.0,
+           "displayValue": "26",
+           "period": 0
+          },
+          {
+           "value": 27.0,
+           "displayValue": "27",
+           "period": 0
+          }
+         ]
+        }
+       ],
+       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "18-8-0"
+         "summary": "18-9-0"
         }
        ]
       },
@@ -551,7 +576,7 @@
        "uid": "s:3301~a:5212599",
        "type": "athlete",
        "order": 1,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "Anvarbek Daniyalbekov",
         "displayName": "Anvarbek Daniyalbekov",
@@ -564,29 +589,55 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 90.0,
+         "displayValue": "90.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 30.0,
+           "displayValue": "30",
+           "period": 0
+          },
+          {
+           "value": 30.0,
+           "displayValue": "30",
+           "period": 0
+          },
+          {
+           "value": 30.0,
+           "displayValue": "30",
+           "period": 0
+          }
+         ]
+        }
+       ],
+       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "14-1-0"
+         "summary": "15-1-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 300.0,
+      "displayClock": "5:00",
+      "period": 3,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -596,12 +647,84 @@
        ]
       }
      ],
+     "details": [
+      {
+       "id": "27317",
+       "type": {
+        "id": "22",
+        "text": "Unofficial Winner Decision"
+       }
+      },
+      {
+       "id": "27316",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
+      {
+       "id": "27315",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27314",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27313",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27312",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27311",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27310",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27309",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27308",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      }
+     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -625,16 +748,16 @@
     {
      "id": "401933603",
      "uid": "s:3301~l:3321~e:600062700~c:401933603",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "972",
       "abbreviation": "Middleweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
+     "playByPlayAvailable": true,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -650,7 +773,7 @@
        "uid": "s:3301~a:4275043",
        "type": "athlete",
        "order": 2,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "JunYong Park",
         "displayName": "JunYong Park",
@@ -663,12 +786,37 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 86.0,
+         "displayValue": "86.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 29.0,
+           "displayValue": "29",
+           "period": 0
+          },
+          {
+           "value": 29.0,
+           "displayValue": "29",
+           "period": 0
+          },
+          {
+           "value": 28.0,
+           "displayValue": "28",
+           "period": 0
+          }
+         ]
+        }
+       ],
+       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "19-7-0"
+         "summary": "20-7-0"
         }
        ]
       },
@@ -690,29 +838,55 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 85.0,
+         "displayValue": "85.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 28.0,
+           "displayValue": "28",
+           "period": 0
+          },
+          {
+           "value": 28.0,
+           "displayValue": "28",
+           "period": 0
+          },
+          {
+           "value": 29.0,
+           "displayValue": "29",
+           "period": 0
+          }
+         ]
+        }
+       ],
+       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "14-3-0"
+         "summary": "14-4-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 300.0,
+      "displayClock": "5:00",
+      "period": 3,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
-       "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -722,12 +896,84 @@
        ]
       }
      ],
+     "details": [
+      {
+       "id": "27358",
+       "type": {
+        "id": "22",
+        "text": "Unofficial Winner Decision"
+       }
+      },
+      {
+       "id": "27357",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
+      {
+       "id": "27356",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27355",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27354",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27353",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27352",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27351",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27350",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27349",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      }
+     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -751,16 +997,16 @@
     {
      "id": "401933604",
      "uid": "s:3301~l:3321~e:600062700~c:401933604",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "970",
       "abbreviation": "Bantamweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
+     "playByPlayAvailable": true,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -789,6 +1035,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -816,6 +1063,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -827,17 +1075,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 236.0,
+      "displayClock": "3:56",
+      "period": 2,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
+       "state": "in",
        "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "description": "In Progress",
+       "detail": "R2, 3:56",
+       "shortDetail": "R2, 3:56"
       }
      },
      "broadcasts": [
@@ -848,12 +1096,84 @@
        ]
       }
      ],
+     "details": [
+      {
+       "id": "27368",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27367",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27366",
+       "type": {
+        "id": "16",
+        "text": "Submission Attempt"
+       }
+      },
+      {
+       "id": "27365",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27364",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27363",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
+      {
+       "id": "27362",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27328",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27327",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27326",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      }
+     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -877,8 +1197,8 @@
     {
      "id": "401933601",
      "uid": "s:3301~l:3321~e:600062700~c:401933601",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "956",
       "abbreviation": "Flyweight"
@@ -886,7 +1206,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -962,8 +1282,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "detail": "Sat, December 5th at 9:50 AM EST",
+       "shortDetail": "12/5 - 9:50 AM EST"
       }
      },
      "broadcasts": [
@@ -979,7 +1299,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1003,8 +1323,8 @@
     {
      "id": "401933605",
      "uid": "s:3301~l:3321~e:600062700~c:401933605",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "972",
       "abbreviation": "Middleweight"
@@ -1012,7 +1332,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1088,8 +1408,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "detail": "Sat, December 5th at 9:50 AM EST",
+       "shortDetail": "12/5 - 9:50 AM EST"
       }
      },
      "broadcasts": [
@@ -1105,7 +1425,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1129,8 +1449,8 @@
     {
      "id": "401936473",
      "uid": "s:3301~l:3321~e:600062700~c:401936473",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "986",
       "abbreviation": "Lightweight"
@@ -1138,7 +1458,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1214,8 +1534,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "detail": "Sat, December 5th at 9:50 AM EST",
+       "shortDetail": "12/5 - 9:50 AM EST"
       }
      },
      "broadcasts": [
@@ -1231,7 +1551,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1255,8 +1575,8 @@
     {
      "id": "401933606",
      "uid": "s:3301~l:3321~e:600062700~c:401933606",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "970",
       "abbreviation": "Bantamweight"
@@ -1264,7 +1584,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1340,8 +1660,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "detail": "Sat, December 5th at 9:50 AM EST",
+       "shortDetail": "12/5 - 9:50 AM EST"
       }
      },
      "broadcasts": [
@@ -1357,7 +1677,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1381,8 +1701,8 @@
     {
      "id": "401933602",
      "uid": "s:3301~l:3321~e:600062700~c:401933602",
-     "date": "2026-12-05T15:00Z",
-     "endDate": "2026-12-05T15:00Z",
+     "date": "2026-12-05T14:50Z",
+     "endDate": "2026-12-05T14:50Z",
      "type": {
       "id": "990",
       "abbreviation": "Light Heavyweight"
@@ -1390,7 +1710,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1466,8 +1786,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 5th at 10:00 AM EST",
-       "shortDetail": "12/5 - 10:00 AM EST"
+       "detail": "Sat, December 5th at 9:50 AM EST",
+       "shortDetail": "12/5 - 9:50 AM EST"
       }
      },
      "broadcasts": [
@@ -1483,7 +1803,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-05T15:00Z",
+     "startDate": "2026-12-05T14:50Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1516,7 +1836,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1642,7 +1962,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1768,7 +2088,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -1894,7 +2214,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -2020,7 +2340,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -2146,7 +2466,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "11170",
       "fullName": "ANB Arena",
@@ -2265,13 +2585,26 @@
     {
      "language": "en-US",
      "rel": [
+      "live",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mma/fightcenter/_/id/600062700",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
       "summary",
       "desktop",
       "event"
      ],
      "href": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc",
-     "text": "Gamecast",
-     "shortText": "Gamecast",
+     "text": "FightCenter",
+     "shortText": "FightCenter",
      "isExternal": false,
      "isPremium": false
     }
@@ -2288,13 +2621,13 @@
    ],
    "status": {
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
+     "state": "in",
      "completed": false,
-     "description": "Scheduled",
-     "detail": "Scheduled",
-     "shortDetail": "Scheduled"
+     "description": "In Progress",
+     "detail": "In Progress",
+     "shortDetail": "In Progress"
     }
    }
   }

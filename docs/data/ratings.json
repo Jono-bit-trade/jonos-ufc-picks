@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:21Z",
+ "updated": "2026-12-05T15:54Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -250,20 +250,20 @@
    "record": "10-2"
   },
   {
-   "fighter": "Diego Lopes",
-   "rating": 1807,
-   "rd": 109,
-   "last_fight": "2026-06-14",
-   "division": "Featherweight",
-   "record": "7-3"
-  },
-  {
    "fighter": "Paddy Pimblett",
    "rating": 1807,
    "rd": 114,
    "last_fight": "2026-07-11",
    "division": "Lightweight",
    "record": "8-1"
+  },
+  {
+   "fighter": "Diego Lopes",
+   "rating": 1807,
+   "rd": 109,
+   "last_fight": "2026-06-14",
+   "division": "Featherweight",
+   "record": "7-3"
   },
   {
    "fighter": "Song Yadong",
@@ -306,14 +306,6 @@
    "record": "7-1"
   },
   {
-   "fighter": "Leon Edwards",
-   "rating": 1795,
-   "rd": 98,
-   "last_fight": "2025-11-15",
-   "division": "Welterweight",
-   "record": "14-5"
-  },
-  {
    "fighter": "Joe Pyfer",
    "rating": 1795,
    "rd": 117,
@@ -346,6 +338,14 @@
    "record": "10-3"
   },
   {
+   "fighter": "Leon Edwards",
+   "rating": 1795,
+   "rd": 98,
+   "last_fight": "2025-11-15",
+   "division": "Welterweight",
+   "record": "14-5"
+  },
+  {
    "fighter": "Lerone Murphy",
    "rating": 1793,
    "rd": 111,
@@ -362,12 +362,12 @@
    "record": "8-2"
   },
   {
-   "fighter": "Sean Strickland",
+   "fighter": "Amanda Nunes",
    "rating": 1791,
-   "rd": 89,
-   "last_fight": "2026-05-09",
-   "division": "Middleweight",
-   "record": "18-7"
+   "rd": 104,
+   "last_fight": "2026-11-14",
+   "division": "Women's Bantamweight",
+   "record": "16-3"
   },
   {
    "fighter": "Mike Malott",
@@ -378,12 +378,12 @@
    "record": "8-1"
   },
   {
-   "fighter": "Amanda Nunes",
+   "fighter": "Sean Strickland",
    "rating": 1791,
-   "rd": 104,
-   "last_fight": "2026-11-14",
-   "division": "Women's Bantamweight",
-   "record": "16-3"
+   "rd": 89,
+   "last_fight": "2026-05-09",
+   "division": "Middleweight",
+   "record": "18-7"
   },
   {
    "fighter": "Grant Dawson",
@@ -620,20 +620,20 @@
      "record": "4-0"
     },
     {
-     "fighter": "Volkan Oezdemir",
-     "rating": 1680,
-     "rd": 101,
-     "last_fight": "2025-11-22",
-     "division": "Light Heavyweight",
-     "record": "9-7"
-    },
-    {
      "fighter": "Jamahal Hill",
      "rating": 1680,
      "rd": 109,
      "last_fight": "2025-06-21",
      "division": "Light Heavyweight",
      "record": "7-4"
+    },
+    {
+     "fighter": "Volkan Oezdemir",
+     "rating": 1680,
+     "rd": 101,
+     "last_fight": "2025-11-22",
+     "division": "Light Heavyweight",
+     "record": "9-7"
     },
     {
      "fighter": "Bogdan Guskov",
@@ -1745,20 +1745,20 @@
      "record": "17-13"
     },
     {
-     "fighter": "Amanda Lemos",
-     "rating": 1627,
-     "rd": 97,
-     "last_fight": "2026-08-08",
-     "division": "Women's Strawweight",
-     "record": "9-7"
-    },
-    {
      "fighter": "Tecia Pennington",
      "rating": 1627,
      "rd": 99,
      "last_fight": "2025-11-08",
      "division": "Women's Strawweight",
      "record": "11-8"
+    },
+    {
+     "fighter": "Amanda Lemos",
+     "rating": 1627,
+     "rd": 97,
+     "last_fight": "2026-08-08",
+     "division": "Women's Strawweight",
+     "record": "9-7"
     },
     {
      "fighter": "Tabatha Ricci",
