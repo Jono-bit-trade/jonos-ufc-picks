@@ -1965,7 +1965,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "16-2-0"
+         "summary": "17-2-0"
         }
        ]
       },
@@ -2017,7 +2017,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "15-1-0"
+         "summary": "15-2-0"
         }
        ]
       }
@@ -2224,17 +2224,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 200.0,
+      "displayClock": "3:20",
+      "period": 1,
       "type": {
-       "id": "139",
-       "name": "STATUS_FIGHTERS_WALKING",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
-       "description": "Walkouts",
-       "detail": "Walkouts",
-       "shortDetail": "Walkouts"
+       "description": "In Progress",
+       "detail": "R1, 3:20",
+       "shortDetail": "R1, 3:20"
       }
      },
      "broadcasts": [
@@ -2246,6 +2246,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27460",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27459",
+       "type": {
+        "id": "4",
+        "text": "Staredown"
+       }
+      },
       {
        "id": "27458",
        "type": {
