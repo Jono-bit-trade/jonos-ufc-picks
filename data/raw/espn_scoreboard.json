@@ -1768,7 +1768,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "17-6-0"
+         "summary": "18-6-0"
         }
        ]
       }
@@ -1975,8 +1975,8 @@
       }
      ],
      "status": {
-      "clock": 178.0,
-      "displayClock": "2:58",
+      "clock": 24.0,
+      "displayClock": "0:24",
       "period": 1,
       "type": {
        "id": "31",
@@ -1984,8 +1984,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 2:58",
-       "shortDetail": "R1, 2:58"
+       "detail": "R1, 0:24",
+       "shortDetail": "R1, 0:24"
       }
      },
      "broadcasts": [
@@ -1997,6 +1997,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27485",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27484",
        "type": {
