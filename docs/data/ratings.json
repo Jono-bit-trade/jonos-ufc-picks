@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:13Z",
+ "updated": "2026-12-05T16:18Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -226,20 +226,20 @@
    "record": "6-0"
   },
   {
-   "fighter": "Movsar Evloev",
-   "rating": 1810,
-   "rd": 110,
-   "last_fight": "2026-10-24",
-   "division": "Featherweight",
-   "record": "10-1"
-  },
-  {
    "fighter": "Sean O'Malley",
    "rating": 1810,
    "rd": 100,
    "last_fight": "2026-06-14",
    "division": "Bantamweight",
    "record": "12-3"
+  },
+  {
+   "fighter": "Movsar Evloev",
+   "rating": 1810,
+   "rd": 110,
+   "last_fight": "2026-10-24",
+   "division": "Featherweight",
+   "record": "10-1"
   },
   {
    "fighter": "Ian Machado Garry",
@@ -306,12 +306,12 @@
    "record": "7-1"
   },
   {
-   "fighter": "Joe Pyfer",
+   "fighter": "Zhang Weili",
    "rating": 1795,
-   "rd": 117,
-   "last_fight": "2026-03-28",
-   "division": "Middleweight",
-   "record": "7-1"
+   "rd": 104,
+   "last_fight": "2025-11-15",
+   "division": "Women's Flyweight",
+   "record": "10-3"
   },
   {
    "fighter": "Kevin Vallejos",
@@ -322,6 +322,14 @@
    "record": "5-0"
   },
   {
+   "fighter": "Leon Edwards",
+   "rating": 1795,
+   "rd": 98,
+   "last_fight": "2025-11-15",
+   "division": "Welterweight",
+   "record": "14-5"
+  },
+  {
    "fighter": "Dustin Poirier",
    "rating": 1795,
    "rd": 91,
@@ -330,20 +338,12 @@
    "record": "22-9"
   },
   {
-   "fighter": "Zhang Weili",
+   "fighter": "Joe Pyfer",
    "rating": 1795,
-   "rd": 104,
-   "last_fight": "2025-11-15",
-   "division": "Women's Flyweight",
-   "record": "10-3"
-  },
-  {
-   "fighter": "Leon Edwards",
-   "rating": 1795,
-   "rd": 98,
-   "last_fight": "2025-11-15",
-   "division": "Welterweight",
-   "record": "14-5"
+   "rd": 117,
+   "last_fight": "2026-03-28",
+   "division": "Middleweight",
+   "record": "7-1"
   },
   {
    "fighter": "Lerone Murphy",
@@ -362,20 +362,20 @@
    "record": "8-2"
   },
   {
-   "fighter": "Amanda Nunes",
-   "rating": 1791,
-   "rd": 104,
-   "last_fight": "2026-11-14",
-   "division": "Women's Bantamweight",
-   "record": "16-3"
-  },
-  {
    "fighter": "Mike Malott",
    "rating": 1791,
    "rd": 113,
    "last_fight": "2026-10-17",
    "division": "Welterweight",
    "record": "8-1"
+  },
+  {
+   "fighter": "Amanda Nunes",
+   "rating": 1791,
+   "rd": 104,
+   "last_fight": "2026-11-14",
+   "division": "Women's Bantamweight",
+   "record": "16-3"
   },
   {
    "fighter": "Sean Strickland",
@@ -620,20 +620,20 @@
      "record": "4-0"
     },
     {
-     "fighter": "Jamahal Hill",
-     "rating": 1680,
-     "rd": 109,
-     "last_fight": "2025-06-21",
-     "division": "Light Heavyweight",
-     "record": "7-4"
-    },
-    {
      "fighter": "Volkan Oezdemir",
      "rating": 1680,
      "rd": 101,
      "last_fight": "2025-11-22",
      "division": "Light Heavyweight",
      "record": "9-7"
+    },
+    {
+     "fighter": "Jamahal Hill",
+     "rating": 1680,
+     "rd": 109,
+     "last_fight": "2025-06-21",
+     "division": "Light Heavyweight",
+     "record": "7-4"
     },
     {
      "fighter": "Bogdan Guskov",

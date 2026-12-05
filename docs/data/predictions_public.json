@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:13Z",
+ "updated": "2026-12-05T16:18Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -257,6 +257,11 @@
      "t": "2026-12-05T16:13Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.01,
@@ -409,11 +414,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-26T23:04Z",
-     "a": -170.0,
-     "b": 142.0
-    },
     {
      "t": "2026-11-27T02:32Z",
      "a": -170.0,
@@ -608,6 +608,11 @@
      "t": "2026-12-05T16:13Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": true,
@@ -737,11 +742,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-26T23:04Z",
-     "a": -135.0,
-     "b": 114.0
-    },
     {
      "t": "2026-11-27T02:32Z",
      "a": -135.0,
@@ -936,6 +936,11 @@
      "t": "2026-12-05T16:13Z",
      "a": -122.0,
      "b": 102.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "locked": true,
@@ -1065,11 +1070,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-26T23:04Z",
-     "a": 154.0,
-     "b": -185.0
-    },
     {
      "t": "2026-11-27T02:32Z",
      "a": 154.0,
@@ -1262,6 +1262,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1394,11 +1399,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-26T23:04Z",
-     "a": 235.0,
-     "b": -290.0
-    },
-    {
      "t": "2026-11-27T02:32Z",
      "a": 235.0,
      "b": -290.0
@@ -1590,6 +1590,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": 230.0,
+     "b": -285.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": 230.0,
      "b": -285.0
     }
@@ -1722,11 +1727,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-26T23:04Z",
-     "a": -185.0,
-     "b": 154.0
-    },
-    {
      "t": "2026-11-27T02:32Z",
      "a": -185.0,
      "b": 154.0
@@ -1918,6 +1918,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": -198.0,
+     "b": 164.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": -198.0,
      "b": 164.0
     }
@@ -2050,11 +2055,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-26T23:04Z",
-     "a": -125.0,
-     "b": 102.0
-    },
-    {
      "t": "2026-11-27T02:32Z",
      "a": -125.0,
      "b": 102.0
@@ -2246,6 +2246,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": -155.0,
+     "b": 130.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": -155.0,
      "b": 130.0
     }
@@ -2378,11 +2383,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-26T23:04Z",
-     "a": -180.0,
-     "b": 150.0
-    },
-    {
      "t": "2026-11-27T02:32Z",
      "a": -180.0,
      "b": 150.0
@@ -2574,6 +2574,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": -205.0,
+     "b": 170.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": -205.0,
      "b": 170.0
     }
@@ -2706,11 +2711,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-26T23:04Z",
-     "a": -130.0,
-     "b": 110.0
-    },
-    {
      "t": "2026-11-27T02:32Z",
      "a": -130.0,
      "b": 110.0
@@ -2902,6 +2902,11 @@
     },
     {
      "t": "2026-12-05T16:13Z",
+     "a": -148.0,
+     "b": 124.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
      "a": -148.0,
      "b": 124.0
     }
@@ -3015,11 +3020,11 @@
    "rating_b": 1596,
    "debut_a": true,
    "debut_b": false,
-   "market_p_a": 0.496,
-   "odds_a": -108.0,
-   "odds_b": -112.0,
-   "best_a": -108.0,
-   "best_b": -112.0,
+   "market_p_a": 0.5,
+   "odds_a": -110.0,
+   "odds_b": -110.0,
+   "best_a": -110.0,
+   "best_b": -110.0,
    "open_a": 120.0,
    "open_b": -142.0,
    "books": 1.0,
@@ -3028,16 +3033,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -108.0,
-     "b": -112.0
+     "a": -110.0,
+     "b": -110.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-26T23:04Z",
-     "a": 120.0,
-     "b": -142.0
-    },
     {
      "t": "2026-11-27T02:32Z",
      "a": 120.0,
@@ -3232,6 +3232,11 @@
      "t": "2026-12-05T16:13Z",
      "a": -108.0,
      "b": -112.0
+    },
+    {
+     "t": "2026-12-05T16:18Z",
+     "a": -110.0,
+     "b": -110.0
     }
    ],
    "locked": true,
@@ -3336,8 +3341,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1499,
    "rating_b": 1535,
@@ -3379,7 +3384,7 @@
     "high_b": 1,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -3388,7 +3393,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Artem MMA",
@@ -3453,17 +3458,33 @@
     "bets_b": 0.49,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [
+    "Close fight and 5 of 7 analysts pick Andrusca",
+    "Our chance 58% vs the line's 54% (4 points of value)",
+    "Rated 196 points higher"
+   ],
    "weight_class": "Bantamweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "End R3",
-   "result": null,
+   "state": "post",
+   "status": "Final",
+   "result": {
+    "winner": "Pavel Andrusca",
+    "draw": false,
+    "detail": "Final",
+    "pick_won": true
+   },
    "rating_a": 1617,
    "rating_b": 1421,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.697,
+   "p_a": 0.58,
+   "model_pick": "Pavel Andrusca",
+   "tier": "Low",
+   "fair_odds_a": -138,
+   "fair_odds_b": 138,
    "market_p_a": 0.537,
    "odds_a": -130.0,
    "odds_b": 105.0,
@@ -3677,13 +3698,36 @@
      "b": 105.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
-   "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "edge_a": 0.043,
+   "pick": "Pavel Andrusca",
+   "our_pick": "Pavel Andrusca",
+   "bet_to": -135,
+   "stake": 0.75,
+   "expert_lean": "Pavel Andrusca",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-11-24T14:48Z",
+    "odds": -135.0
+   },
+   "method": {
+    "DEC": 0.414,
+    "KO": 0.39,
+    "SUB": 0.196
+   },
+   "how": {
+    "a": {
+     "DEC": 0.296,
+     "KO": 0.249,
+     "SUB": 0.155
+    },
+    "b": {
+     "DEC": 0.118,
+     "KO": 0.142,
+     "SUB": 0.041
+    }
+   },
+   "sample": false
   },
   {
    "a": "Marco Tulio",
@@ -3790,8 +3834,8 @@
    "p_a": 0.464,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
-   "fair_odds_a": 115,
-   "fair_odds_b": -115,
+   "fair_odds_a": 116,
+   "fair_odds_b": -116,
    "market_p_a": null,
    "odds_a": null,
    "odds_b": null,
@@ -3816,7 +3860,7 @@
    "method": {
     "DEC": 0.468,
     "KO": 0.33,
-    "SUB": 0.202
+    "SUB": 0.203
    },
    "how": {
     "a": {
@@ -3825,7 +3869,7 @@
      "SUB": 0.038
     },
     "b": {
-     "DEC": 0.25,
+     "DEC": 0.251,
      "KO": 0.121,
      "SUB": 0.165
     }
@@ -4111,5 +4155,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 9
+ "locked_count": 8
 }

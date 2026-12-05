@@ -1,10 +1,20 @@
 {
- "bets": 20,
- "wins": 14,
- "units": 0.82,
- "roi_pct": 4.1,
- "moved_toward_pct": 94.4,
+ "bets": 21,
+ "wins": 15,
+ "units": 1.59,
+ "roi_pct": 7.6,
+ "moved_toward_pct": 89.5,
  "recent": [
+  {
+   "date": "2026-12-05",
+   "fight": "Pavel Andrusca vs Mehemmedeli Osmanli",
+   "pick": "Pavel Andrusca",
+   "odds": -130,
+   "won": true,
+   "method": NaN,
+   "units": 0.77,
+   "moved_toward": false
+  },
   {
    "date": "2026-11-21",
    "fight": "Nikolas Motta vs Dom Mar Fan",
@@ -207,12 +217,22 @@
   }
  ],
  "ours": {
-  "bets": 20,
-  "wins": 15,
-  "units": 0.97,
-  "roi_pct": 4.9,
-  "moved_toward_pct": 94.7,
+  "bets": 21,
+  "wins": 16,
+  "units": 1.74,
+  "roi_pct": 8.3,
+  "moved_toward_pct": 90.0,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Pavel Andrusca vs Mehemmedeli Osmanli",
+    "pick": "Pavel Andrusca",
+    "odds": -130,
+    "won": true,
+    "method": NaN,
+    "units": 0.77,
+    "moved_toward": false
+   },
    {
     "date": "2026-11-21",
     "fight": "Nikolas Motta vs Dom Mar Fan",
