@@ -2171,7 +2171,7 @@
        "uid": "s:3301~a:5206516",
        "type": "athlete",
        "order": 1,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "Uran Satybaldiev",
         "displayName": "Uran Satybaldiev",
@@ -2224,18 +2224,19 @@
       }
      ],
      "status": {
-      "clock": 136.0,
-      "displayClock": "2:16",
+      "clock": 74.0,
+      "displayClock": "1:14",
       "period": 2,
       "type": {
-       "id": "2",
-       "name": "STATUS_IN_PROGRESS",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "R2, 2:16",
-       "shortDetail": "R2, 2:16"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -2246,6 +2247,34 @@
       }
      ],
      "details": [
+      {
+       "id": "27522",
+       "type": {
+        "id": "21",
+        "text": "Unofficial Winner Kotko"
+       }
+      },
+      {
+       "id": "27521",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27520",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27519",
+       "type": {
+        "id": "15",
+        "text": "Reversal"
+       }
+      },
       {
        "id": "27518",
        "type": {
@@ -2283,34 +2312,6 @@
       },
       {
        "id": "27513",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27512",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27465",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27464",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27463",
        "type": {
         "id": "12",
         "text": "Takedown Attempt"

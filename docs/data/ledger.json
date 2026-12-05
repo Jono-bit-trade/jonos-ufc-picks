@@ -1,16 +1,44 @@
 {
  "from": "2026-10-31",
- "fights": 58,
+ "fights": 59,
  "model_right": 40,
- "our_bets": 23,
+ "our_bets": 24,
  "our_won": 17,
- "our_units": 1.65,
- "our_risked": 21.75,
- "our_staked_units": 1.77,
+ "our_units": 0.65,
+ "our_risked": 23.25,
+ "our_staked_units": 0.27,
  "value_bets": 21,
  "value_won": 15,
  "value_units": 1.59,
  "rows": [
+  {
+   "fight_id": "2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy",
+   "date": "2026-12-05",
+   "a": "Uran Satybaldiev",
+   "b": "Ivan Gnizditskiy",
+   "winner": "Uran Satybaldiev",
+   "result": "a",
+   "model_pick": "Ivan Gnizditskiy",
+   "model_odds": 130.0,
+   "our_pick": "Ivan Gnizditskiy",
+   "our_odds": 130.0,
+   "expert_lean": "Ivan Gnizditskiy",
+   "logged_at": "2026-12-05T17:42Z",
+   "model_units": -1.0,
+   "our_units": -1.0,
+   "stake": 1.5,
+   "our_staked_units": -1.5,
+   "value_pick": null,
+   "value_odds": null,
+   "value_units": null,
+   "our_source": "experts",
+   "model_rule": 2,
+   "our_first_odds": 114.0,
+   "value_first_odds": null,
+   "our_clv": -3.25,
+   "value_clv": null,
+   "tier": "Low"
+  },
   {
    "fight_id": "2026-12-05|Abdul Hussein|Hecher Sosa",
    "date": "2026-12-05",
@@ -208,14 +236,14 @@
    "tier": "Low"
   },
   {
-   "fight_id": "2026-11-21|Shamil Gaziev|Tallison Teixeira",
+   "fight_id": "2026-11-21|Aleksandre Topuria|Santiago Luna",
    "date": "2026-11-21",
-   "a": "Shamil Gaziev",
-   "b": "Tallison Teixeira",
-   "winner": "Tallison Teixeira",
+   "a": "Aleksandre Topuria",
+   "b": "Santiago Luna",
+   "winner": "Santiago Luna",
    "result": "b",
-   "model_pick": "Shamil Gaziev",
-   "model_odds": -192.0,
+   "model_pick": "Aleksandre Topuria",
+   "model_odds": -278.0,
    "our_pick": null,
    "our_odds": null,
    "expert_lean": null,
@@ -233,7 +261,7 @@
    "value_first_odds": null,
    "our_clv": null,
    "value_clv": null,
-   "tier": "Medium"
+   "tier": "High"
   },
   {
    "fight_id": "2026-11-21|Aljamain Sterling|Kevin Vallejos",
@@ -376,14 +404,14 @@
    "tier": "High"
   },
   {
-   "fight_id": "2026-11-21|Aleksandre Topuria|Santiago Luna",
+   "fight_id": "2026-11-21|Shamil Gaziev|Tallison Teixeira",
    "date": "2026-11-21",
-   "a": "Aleksandre Topuria",
-   "b": "Santiago Luna",
-   "winner": "Santiago Luna",
+   "a": "Shamil Gaziev",
+   "b": "Tallison Teixeira",
+   "winner": "Tallison Teixeira",
    "result": "b",
-   "model_pick": "Aleksandre Topuria",
-   "model_odds": -278.0,
+   "model_pick": "Shamil Gaziev",
+   "model_odds": -192.0,
    "our_pick": null,
    "our_odds": null,
    "expert_lean": null,
@@ -401,7 +429,7 @@
    "value_first_odds": null,
    "our_clv": null,
    "value_clv": null,
-   "tier": "High"
+   "tier": "Medium"
   },
   {
    "fight_id": "2026-11-21|Amir Albazi|Alessandro Costa",
@@ -1640,14 +1668,14 @@
  "model_bets": 16,
  "model_won": 13,
  "model_staked_units": 1.39,
- "experts_bets": 7,
+ "experts_bets": 8,
  "experts_won": 4,
- "experts_staked_units": 0.38,
+ "experts_staked_units": -1.12,
  "our_clv": {
-  "bets": 12,
+  "bets": 13,
   "beat": 8,
   "even": 2,
-  "avg": 1.31
+  "avg": 0.96
  },
  "value_clv": {
   "bets": 10,
@@ -1665,7 +1693,7 @@
    "right": 13
   },
   "Low": {
-   "picks": 15,
+   "picks": 16,
    "right": 9
   }
  }

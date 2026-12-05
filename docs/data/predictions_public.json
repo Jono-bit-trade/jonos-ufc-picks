@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:02Z",
+ "updated": "2026-12-05T18:04Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -180,7 +180,7 @@
    "rating_b": 1646,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.57,
+   "p_model_a": 0.569,
    "p_a": 0.586,
    "model_pick": "Israel Adesanya",
    "tier": "Medium",
@@ -383,6 +383,11 @@
      "t": "2026-12-05T18:02Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-05T18:04Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": -0.008,
@@ -399,7 +404,7 @@
    },
    "method": {
     "DEC": 0.455,
-    "KO": 0.384,
+    "KO": 0.383,
     "SUB": 0.161
    },
    "how": {
@@ -535,11 +540,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T04:46Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-03T04:51Z",
      "a": -162.0,
@@ -734,6 +734,11 @@
      "t": "2026-12-05T18:02Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-05T18:04Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": true,
@@ -863,11 +868,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T04:46Z",
-     "a": -125.0,
-     "b": 105.0
-    },
     {
      "t": "2026-12-03T04:51Z",
      "a": -125.0,
@@ -1062,6 +1062,11 @@
      "t": "2026-12-05T18:02Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-05T18:04Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "locked": true,
@@ -1191,11 +1196,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-03T04:46Z",
-     "a": 136.0,
-     "b": -162.0
-    },
     {
      "t": "2026-12-03T04:51Z",
      "a": 136.0,
@@ -1388,6 +1388,11 @@
     },
     {
      "t": "2026-12-05T18:02Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T18:04Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1520,11 +1525,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-03T04:46Z",
-     "a": 260.0,
-     "b": -325.0
-    },
-    {
      "t": "2026-12-03T04:51Z",
      "a": 260.0,
      "b": -325.0
@@ -1716,6 +1716,11 @@
     },
     {
      "t": "2026-12-05T18:02Z",
+     "a": 220.0,
+     "b": -270.0
+    },
+    {
+     "t": "2026-12-05T18:04Z",
      "a": 220.0,
      "b": -270.0
     }
@@ -2065,7 +2070,7 @@
     "high_a": 0,
     "high_b": 3,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -2075,7 +2080,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Artem MMA",
@@ -2140,17 +2145,33 @@
     "bets_b": 0.21,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [
+    "Close fight and 5 of 7 analysts pick Gnizditskiy",
+    "Our chance 44% vs the line's 42% (2 points of value)",
+    "Opponent is back from a 15+ month layoff (those fighters win less than priced)"
+   ],
    "weight_class": "Light Heavyweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R2, 2:16",
-   "result": null,
+   "state": "post",
+   "status": "KO/TKO, round 2 1:14",
+   "result": {
+    "winner": "Uran Satybaldiev",
+    "draw": false,
+    "detail": "KO/TKO, round 2 1:14",
+    "pick_won": false
+   },
    "rating_a": 1509,
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
+   "p_model_a": 0.541,
+   "p_a": 0.558,
+   "model_pick": "Ivan Gnizditskiy",
+   "tier": "Low",
+   "fair_odds_a": -126,
+   "fair_odds_b": 126,
    "market_p_a": 0.583,
    "odds_a": -155.0,
    "odds_b": 130.0,
@@ -2364,13 +2385,36 @@
      "b": 130.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": -0.025,
    "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "our_pick": "Ivan Gnizditskiy",
+   "bet_to": -165,
+   "stake": 1.5,
+   "expert_lean": "Ivan Gnizditskiy",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-12-01T04:38Z",
+    "odds": 114.0
+   },
+   "method": {
+    "DEC": 0.387,
+    "KO": 0.451,
+    "SUB": 0.161
+   },
+   "how": {
+    "a": {
+     "DEC": 0.207,
+     "KO": 0.219,
+     "SUB": 0.119
+    },
+    "b": {
+     "DEC": 0.18,
+     "KO": 0.233,
+     "SUB": 0.042
+    }
+   },
+   "sample": false
   },
   {
    "a": "Abdul Hussein",
@@ -3441,8 +3485,8 @@
      "SUB": 0.087
     },
     "b": {
-     "DEC": 0.244,
-     "KO": 0.283,
+     "DEC": 0.245,
+     "KO": 0.284,
      "SUB": 0.116
     }
    },
@@ -3584,7 +3628,7 @@
    "posted": null,
    "method": {
     "DEC": 0.427,
-    "KO": 0.305,
+    "KO": 0.304,
     "SUB": 0.269
    },
    "how": {
@@ -3596,7 +3640,7 @@
     "b": {
      "DEC": 0.275,
      "KO": 0.182,
-     "SUB": 0.243
+     "SUB": 0.244
     }
    },
    "sample": false
@@ -3955,8 +3999,8 @@
      "SUB": 0.154
     },
     "b": {
-     "DEC": 0.118,
-     "KO": 0.141,
+     "DEC": 0.119,
+     "KO": 0.142,
      "SUB": 0.041
     }
    },
@@ -4063,8 +4107,8 @@
    "rating_b": 1621,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.464,
-   "p_a": 0.464,
+   "p_model_a": 0.463,
+   "p_a": 0.463,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
    "fair_odds_a": 116,
@@ -4098,7 +4142,7 @@
    "how": {
     "a": {
      "DEC": 0.217,
-     "KO": 0.209,
+     "KO": 0.208,
      "SUB": 0.038
     },
     "b": {
@@ -4372,13 +4416,13 @@
    },
    "how": {
     "a": {
-     "DEC": 0.285,
-     "KO": 0.173,
-     "SUB": 0.149
+     "DEC": 0.283,
+     "KO": 0.172,
+     "SUB": 0.148
     },
     "b": {
-     "DEC": 0.192,
-     "KO": 0.148,
+     "DEC": 0.195,
+     "KO": 0.149,
      "SUB": 0.053
     }
    },
@@ -4388,5 +4432,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 6
+ "locked_count": 5
 }

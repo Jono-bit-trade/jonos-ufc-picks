@@ -217,12 +217,22 @@
   }
  ],
  "ours": {
-  "bets": 23,
+  "bets": 24,
   "wins": 17,
-  "units": 1.65,
-  "roi_pct": 7.2,
-  "moved_toward_pct": 85.7,
+  "units": 0.65,
+  "roi_pct": 2.7,
+  "moved_toward_pct": 81.8,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Uran Satybaldiev vs Ivan Gnizditskiy",
+    "pick": "Ivan Gnizditskiy",
+    "odds": 130,
+    "won": false,
+    "method": "KO",
+    "units": -1.0,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-05",
     "fight": "Mateusz Rebecki vs Elves Brener",
@@ -295,12 +305,12 @@
    },
    {
     "date": "2026-11-14",
-    "fight": "Alatengheili vs Juan Diaz",
-    "pick": "Juan Diaz",
-    "odds": -485,
+    "fight": "Jared Gordon vs Melquizael Costa",
+    "pick": "Melquizael Costa",
+    "odds": -395,
     "won": true,
     "method": "DEC",
-    "units": 0.21,
+    "units": 0.25,
     "moved_toward": true
    },
    {
@@ -325,12 +335,12 @@
    },
    {
     "date": "2026-11-14",
-    "fight": "Jared Gordon vs Melquizael Costa",
-    "pick": "Melquizael Costa",
-    "odds": -395,
+    "fight": "Alatengheili vs Juan Diaz",
+    "pick": "Juan Diaz",
+    "odds": -485,
     "won": true,
     "method": "DEC",
-    "units": 0.25,
+    "units": 0.21,
     "moved_toward": true
    },
    {
