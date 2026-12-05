@@ -3373,8 +3373,8 @@
       }
      ],
      "status": {
-      "clock": 76.0,
-      "displayClock": "1:16",
+      "clock": 72.0,
+      "displayClock": "1:12",
       "period": 4,
       "type": {
        "id": "3",
@@ -3396,6 +3396,41 @@
       }
      ],
      "details": [
+      {
+       "id": "27673",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
+      {
+       "id": "27672",
+       "type": {
+        "id": "20",
+        "text": "Unofficial Winner Submission"
+       }
+      },
+      {
+       "id": "27671",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27670",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27669",
+       "type": {
+        "id": "16",
+        "text": "Submission Attempt"
+       }
+      },
       {
        "id": "27668",
        "type": {
@@ -3429,41 +3464,6 @@
        "type": {
         "id": "18",
         "text": "Round End"
-       }
-      },
-      {
-       "id": "27663",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27662",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27661",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27660",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27659",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
        }
       }
      ],

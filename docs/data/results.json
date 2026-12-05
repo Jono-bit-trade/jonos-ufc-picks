@@ -269,7 +269,7 @@
     "pick": "Ian Machado Garry",
     "odds": -135,
     "won": true,
-    "method": NaN,
+    "method": "SUB",
     "units": 0.74,
     "moved_toward": false
    },
