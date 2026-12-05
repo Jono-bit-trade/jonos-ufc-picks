@@ -3574,17 +3574,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 2,
+      "clock": 137.0,
+      "displayClock": "2:17",
+      "period": 3,
       "type": {
-       "id": "142",
-       "name": "STATUS_END_OF_ROUND",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
-       "description": "End of Round",
-       "detail": "End R2",
-       "shortDetail": "End R2"
+       "description": "In Progress",
+       "detail": "R3, 2:17",
+       "shortDetail": "R3, 2:17"
       }
      },
      "broadcasts": [
@@ -3596,6 +3596,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27695",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
       {
        "id": "27694",
        "type": {
@@ -3654,13 +3661,6 @@
       },
       {
        "id": "27626",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27625",
        "type": {
         "id": "2",
         "text": "Walkout"
