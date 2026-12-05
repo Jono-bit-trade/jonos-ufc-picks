@@ -3534,6 +3534,30 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 140.0,
+         "displayValue": "140.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 47.0,
+           "displayValue": "47",
+           "period": 0
+          },
+          {
+           "value": 47.0,
+           "displayValue": "47",
+           "period": 0
+          },
+          {
+           "value": 46.0,
+           "displayValue": "46",
+           "period": 0
+          }
+         ]
+        }
+       ],
        "statistics": [],
        "records": [
         {
@@ -3549,7 +3573,7 @@
        "uid": "s:3301~a:4300149",
        "type": "athlete",
        "order": 2,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "Roman Kopylov",
         "displayName": "Roman Kopylov",
@@ -3562,6 +3586,30 @@
          ]
         }
        },
+       "linescores": [
+        {
+         "value": 145.0,
+         "displayValue": "145.0",
+         "period": 0,
+         "linescores": [
+          {
+           "value": 48.0,
+           "displayValue": "48",
+           "period": 0
+          },
+          {
+           "value": 48.0,
+           "displayValue": "48",
+           "period": 0
+          },
+          {
+           "value": 49.0,
+           "displayValue": "49",
+           "period": 0
+          }
+         ]
+        }
+       ],
        "statistics": [],
        "records": [
         {
@@ -3574,18 +3622,19 @@
       }
      ],
      "status": {
-      "clock": 247.0,
-      "displayClock": "4:07",
+      "clock": 0.0,
+      "displayClock": "-",
       "period": 5,
       "type": {
-       "id": "31",
-       "name": "STATUS_IN_PROGRESS_2",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "R5, 4:07",
-       "shortDetail": "R5, 4:07"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -3597,70 +3646,70 @@
      ],
      "details": [
       {
-       "id": "27699",
+       "id": "27710",
+       "type": {
+        "id": "22",
+        "text": "Unofficial Winner Decision"
+       }
+      },
+      {
+       "id": "27709",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
+      {
+       "id": "27708",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27707",
        "type": {
         "id": "18",
         "text": "Round End"
        }
       },
       {
-       "id": "27698",
+       "id": "27706",
        "type": {
         "id": "13",
         "text": "Takedown"
        }
       },
       {
-       "id": "27697",
+       "id": "27705",
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27676",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27675",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27696",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27695",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27694",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27693",
+       "id": "27704",
        "type": {
         "id": "13",
         "text": "Takedown"
        }
       },
       {
-       "id": "27692",
+       "id": "27703",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27702",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27701",
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
@@ -3698,26 +3747,13 @@
     {
      "language": "en-US",
      "rel": [
-      "live",
-      "desktop",
-      "event"
-     ],
-     "href": "https://www.espn.com/mma/fightcenter/_/id/600062700",
-     "text": "Gamecast",
-     "shortText": "Gamecast",
-     "isExternal": false,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
       "summary",
       "desktop",
       "event"
      ],
      "href": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc",
-     "text": "FightCenter",
-     "shortText": "FightCenter",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
     }
@@ -3734,13 +3770,13 @@
    ],
    "status": {
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "In Progress",
-     "shortDetail": "In Progress"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   }

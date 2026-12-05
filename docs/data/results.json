@@ -257,12 +257,22 @@
   }
  ],
  "ours": {
-  "bets": 27,
+  "bets": 28,
   "wins": 20,
-  "units": 2.67,
-  "roi_pct": 9.9,
+  "units": 1.67,
+  "roi_pct": 6.0,
   "moved_toward_pct": 76.0,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Israel Adesanya vs Roman Kopylov",
+    "pick": "Israel Adesanya",
+    "odds": -155,
+    "won": false,
+    "method": "DEC",
+    "units": -1.0,
+    "moved_toward": null
+   },
    {
     "date": "2026-12-05",
     "fight": "Ian Machado Garry vs Yaroslav Amosov",
@@ -375,21 +385,21 @@
    },
    {
     "date": "2026-11-14",
-    "fight": "Donte Johnson vs Cesar Almeida",
-    "pick": "Donte Johnson",
-    "odds": -218,
-    "won": false,
-    "method": "KO",
-    "units": -1.0,
-    "moved_toward": true
-   },
-   {
-    "date": "2026-11-14",
     "fight": "Bilal Hasan vs Luis Gurule",
     "pick": "Bilal Hasan",
     "odds": -1050,
     "won": false,
     "method": "DEC",
+    "units": -1.0,
+    "moved_toward": true
+   },
+   {
+    "date": "2026-11-14",
+    "fight": "Donte Johnson vs Cesar Almeida",
+    "pick": "Donte Johnson",
+    "odds": -218,
+    "won": false,
+    "method": "KO",
     "units": -1.0,
     "moved_toward": true
    },

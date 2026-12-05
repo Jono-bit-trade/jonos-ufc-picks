@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:38Z",
+ "updated": "2026-12-05T21:45Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -173,9 +173,14 @@
    "rounds": 5,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "in",
-   "status": "R5, 4:07",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 5 -",
+   "result": {
+    "winner": "Roman Kopylov",
+    "draw": false,
+    "detail": "Unanimous decision, round 5 -",
+    "pick_won": false
+   },
    "rating_a": 1764,
    "rating_b": 1646,
    "debut_a": false,
@@ -213,18 +218,18 @@
    "method": {
     "DEC": 0.451,
     "KO": 0.388,
-    "SUB": 0.161
+    "SUB": 0.16
    },
    "how": {
     "a": {
-     "DEC": 0.298,
-     "KO": 0.15,
-     "SUB": 0.122
+     "DEC": 0.295,
+     "KO": 0.148,
+     "SUB": 0.12
     },
     "b": {
-     "DEC": 0.153,
-     "KO": 0.238,
-     "SUB": 0.039
+     "DEC": 0.156,
+     "KO": 0.24,
+     "SUB": 0.04
     }
    }
   },
@@ -369,20 +374,20 @@
     "odds": -170.0
    },
    "method": {
-    "DEC": 0.353,
-    "KO": 0.464,
-    "SUB": 0.183
+    "DEC": 0.354,
+    "KO": 0.463,
+    "SUB": 0.184
    },
    "how": {
     "a": {
-     "DEC": 0.245,
-     "KO": 0.357,
+     "DEC": 0.244,
+     "KO": 0.355,
      "SUB": 0.026
     },
     "b": {
-     "DEC": 0.108,
-     "KO": 0.107,
-     "SUB": 0.157
+     "DEC": 0.109,
+     "KO": 0.108,
+     "SUB": 0.158
     }
    }
   },
@@ -535,12 +540,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.261,
-     "KO": 0.301,
+     "DEC": 0.262,
+     "KO": 0.302,
      "SUB": 0.066
     },
     "b": {
-     "DEC": 0.194,
+     "DEC": 0.193,
      "KO": 0.07,
      "SUB": 0.107
     }
@@ -681,13 +686,13 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.351,
+    "DEC": 0.35,
     "KO": 0.432,
     "SUB": 0.218
    },
    "how": {
     "a": {
-     "DEC": 0.152,
+     "DEC": 0.153,
      "KO": 0.184,
      "SUB": 0.096
     },
@@ -833,13 +838,13 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.5,
+    "DEC": 0.499,
     "KO": 0.328,
     "SUB": 0.173
    },
    "how": {
     "a": {
-     "DEC": 0.401,
+     "DEC": 0.4,
      "KO": 0.273,
      "SUB": 0.131
     },
@@ -997,12 +1002,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.235,
+     "DEC": 0.234,
      "KO": 0.34,
      "SUB": 0.07
     },
     "b": {
-     "DEC": 0.146,
+     "DEC": 0.147,
      "KO": 0.165,
      "SUB": 0.044
     }
@@ -1157,7 +1162,7 @@
    "how": {
     "a": {
      "DEC": 0.207,
-     "KO": 0.218,
+     "KO": 0.219,
      "SUB": 0.118
     },
     "b": {
@@ -1308,7 +1313,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.203,
+     "DEC": 0.204,
      "KO": 0.152,
      "SUB": 0.177
     },
@@ -1466,7 +1471,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.205,
+     "DEC": 0.206,
      "KO": 0.105,
      "SUB": 0.084
     },
@@ -1772,18 +1777,18 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.427,
+    "DEC": 0.428,
     "KO": 0.305,
-    "SUB": 0.268
+    "SUB": 0.267
    },
    "how": {
     "a": {
-     "DEC": 0.152,
-     "KO": 0.122,
+     "DEC": 0.153,
+     "KO": 0.123,
      "SUB": 0.025
     },
     "b": {
-     "DEC": 0.276,
+     "DEC": 0.275,
      "KO": 0.182,
      "SUB": 0.242
     }
@@ -1931,19 +1936,19 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.419,
-    "KO": 0.385,
+    "DEC": 0.418,
+    "KO": 0.386,
     "SUB": 0.196
    },
    "how": {
     "a": {
-     "DEC": 0.3,
+     "DEC": 0.298,
      "KO": 0.246,
-     "SUB": 0.156
+     "SUB": 0.155
     },
     "b": {
-     "DEC": 0.119,
-     "KO": 0.139,
+     "DEC": 0.12,
+     "KO": 0.14,
      "SUB": 0.041
     }
    }
@@ -2049,8 +2054,8 @@
    "rating_b": 1621,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.464,
-   "p_a": 0.464,
+   "p_model_a": 0.465,
+   "p_a": 0.465,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
    "fair_odds_a": 115,
@@ -2083,7 +2088,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.218,
+     "DEC": 0.219,
      "KO": 0.208,
      "SUB": 0.038
     },
@@ -2266,19 +2271,19 @@
    "posted": null,
    "method": {
     "DEC": 0.478,
-    "KO": 0.32,
-    "SUB": 0.202
+    "KO": 0.321,
+    "SUB": 0.201
    },
    "how": {
     "a": {
-     "DEC": 0.284,
-     "KO": 0.172,
+     "DEC": 0.283,
+     "KO": 0.171,
      "SUB": 0.148
     },
     "b": {
-     "DEC": 0.194,
+     "DEC": 0.195,
      "KO": 0.149,
-     "SUB": 0.053
+     "SUB": 0.054
     }
    }
   }
