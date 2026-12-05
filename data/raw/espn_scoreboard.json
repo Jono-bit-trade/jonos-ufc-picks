@@ -3574,8 +3574,8 @@
       }
      ],
      "status": {
-      "clock": 218.0,
-      "displayClock": "3:38",
+      "clock": 31.0,
+      "displayClock": "0:31",
       "period": 4,
       "type": {
        "id": "31",
@@ -3583,8 +3583,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R4, 3:38",
-       "shortDetail": "R4, 3:38"
+       "detail": "R4, 0:31",
+       "shortDetail": "R4, 0:31"
       }
      },
      "broadcasts": [
