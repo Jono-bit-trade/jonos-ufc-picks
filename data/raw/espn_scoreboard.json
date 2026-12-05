@@ -1065,7 +1065,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "13-2-0"
+         "summary": "13-3-0"
         }
        ]
       },
@@ -1324,17 +1324,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 185.0,
+      "displayClock": "3:05",
+      "period": 1,
       "type": {
-       "id": "139",
-       "name": "STATUS_FIGHTERS_WALKING",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
-       "description": "Walkouts",
-       "detail": "Walkouts",
-       "shortDetail": "Walkouts"
+       "description": "In Progress",
+       "detail": "R1, 3:05",
+       "shortDetail": "R1, 3:05"
       }
      },
      "broadcasts": [
@@ -1346,6 +1346,41 @@
       }
      ],
      "details": [
+      {
+       "id": "27406",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27405",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27404",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27403",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27402",
+       "type": {
+        "id": "4",
+        "text": "Staredown"
+       }
+      },
       {
        "id": "27401",
        "type": {
