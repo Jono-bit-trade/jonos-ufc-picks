@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:42Z",
+ "updated": "2026-12-05T17:46Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -357,6 +357,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.01,
@@ -380,7 +385,7 @@
     "a": {
      "DEC": 0.31,
      "KO": 0.155,
-     "SUB": 0.124
+     "SUB": 0.125
     },
     "b": {
      "DEC": 0.146,
@@ -481,7 +486,7 @@
    },
    "why": [
     "Close fight and 6 of 7 analysts pick Garry",
-    "Our chance 57% vs the line's 55% (2 points of value)"
+    "Our chance 57% vs the line's 56% (1 point of value)"
    ],
    "weight_class": "Welterweight",
    "rounds": 5,
@@ -494,17 +499,17 @@
    "rating_b": 1741,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.625,
-   "p_a": 0.566,
+   "p_model_a": 0.623,
+   "p_a": 0.573,
    "model_pick": "Ian Machado Garry",
    "tier": "Low",
-   "fair_odds_a": -130,
-   "fair_odds_b": 130,
-   "market_p_a": 0.551,
-   "odds_a": -135.0,
-   "odds_b": 114.0,
-   "best_a": -135.0,
-   "best_b": 114.0,
+   "fair_odds_a": -134,
+   "fair_odds_b": 134,
+   "market_p_a": 0.563,
+   "odds_a": -142.0,
+   "odds_b": 120.0,
+   "best_a": -142.0,
+   "best_b": 120.0,
    "open_a": -170.0,
    "open_b": 142.0,
    "books": 1.0,
@@ -513,16 +518,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -135.0,
-     "b": 114.0
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -166.0,
-     "b": 140.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -166.0,
@@ -717,9 +717,14 @@
      "t": "2026-12-05T17:42Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
-   "edge_a": 0.014,
+   "edge_a": 0.01,
    "pick": null,
    "our_pick": "Ian Machado Garry",
    "bet_to": -165,
@@ -732,20 +737,20 @@
     "odds": -170.0
    },
    "method": {
-    "DEC": 0.345,
-    "KO": 0.448,
-    "SUB": 0.207
+    "DEC": 0.346,
+    "KO": 0.45,
+    "SUB": 0.204
    },
    "how": {
     "a": {
-     "DEC": 0.22,
-     "KO": 0.323,
+     "DEC": 0.222,
+     "KO": 0.327,
      "SUB": 0.023
     },
     "b": {
-     "DEC": 0.125,
-     "KO": 0.125,
-     "SUB": 0.184
+     "DEC": 0.124,
+     "KO": 0.123,
+     "SUB": 0.18
     }
    }
   },
@@ -880,11 +885,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -125.0,
-     "b": 105.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -125.0,
@@ -1079,6 +1079,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "edge_a": 0.082,
@@ -1213,8 +1218,8 @@
    "rating_b": 1580,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.432,
-   "p_a": 0.464,
+   "p_model_a": 0.431,
+   "p_a": 0.463,
    "model_pick": "Levan Chokheli",
    "tier": "Low",
    "fair_odds_a": 116,
@@ -1237,11 +1242,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": 140.0,
-     "b": -166.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": 136.0,
@@ -1434,6 +1434,11 @@
     },
     {
      "t": "2026-12-05T17:42Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1592,11 +1597,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-02T04:41Z",
-     "a": 275.0,
-     "b": -345.0
-    },
-    {
      "t": "2026-12-02T12:24Z",
      "a": 275.0,
      "b": -345.0
@@ -1788,6 +1788,11 @@
     },
     {
      "t": "2026-12-05T17:42Z",
+     "a": 220.0,
+     "b": -270.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
      "a": 220.0,
      "b": -270.0
     }
@@ -1910,7 +1915,7 @@
     "at": "2026-12-05T04:21Z"
    },
    "why": [
-    "Our chance 68% vs the line's 65% (3 points of value)",
+    "Our chance 69% vs the line's 66% (3 points of value)",
     "5 of 7 analysts agree"
    ],
    "weight_class": "Light Heavyweight",
@@ -1925,16 +1930,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.643,
-   "p_a": 0.679,
+   "p_a": 0.692,
    "model_pick": "Magomed Tuchalov",
    "tier": "Medium",
-   "fair_odds_a": -212,
-   "fair_odds_b": 212,
-   "market_p_a": 0.645,
-   "odds_a": -205.0,
-   "odds_b": 170.0,
-   "best_a": -205.0,
-   "best_b": 170.0,
+   "fair_odds_a": -224,
+   "fair_odds_b": 224,
+   "market_p_a": 0.657,
+   "odds_a": -218.0,
+   "odds_b": 180.0,
+   "best_a": -218.0,
+   "best_b": 180.0,
    "open_a": -192.0,
    "open_b": 160.0,
    "books": 1.0,
@@ -1943,16 +1948,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -205.0,
-     "b": 170.0
+     "a": -218.0,
+     "b": 180.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -175.0,
-     "b": 145.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -175.0,
@@ -2147,12 +2147,17 @@
      "t": "2026-12-05T17:42Z",
      "a": -205.0,
      "b": 170.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -218.0,
+     "b": 180.0
     }
    ],
-   "edge_a": 0.035,
+   "edge_a": 0.034,
    "pick": "Magomed Tuchalov",
    "our_pick": "Magomed Tuchalov",
-   "bet_to": -205,
+   "bet_to": -220,
    "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
@@ -2168,14 +2173,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.245,
-     "KO": 0.361,
-     "SUB": 0.074
+     "DEC": 0.249,
+     "KO": 0.367,
+     "SUB": 0.075
     },
     "b": {
-     "DEC": 0.132,
-     "KO": 0.149,
-     "SUB": 0.04
+     "DEC": 0.127,
+     "KO": 0.143,
+     "SUB": 0.038
     }
    }
   },
@@ -2278,8 +2283,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Walkouts",
    "result": null,
    "rating_a": 1509,
    "rating_b": 1500,
@@ -2294,20 +2299,14 @@
    "market_p_a": 0.583,
    "odds_a": -155.0,
    "odds_b": 130.0,
-   "best_a": -155.0,
-   "best_b": 130.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -110.0,
    "open_b": -110.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -155.0,
-     "b": 130.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-02T04:41Z",
@@ -2523,20 +2522,20 @@
     "odds": 114.0
    },
    "method": {
-    "DEC": 0.387,
-    "KO": 0.449,
-    "SUB": 0.163
+    "DEC": 0.388,
+    "KO": 0.451,
+    "SUB": 0.161
    },
    "how": {
     "a": {
-     "DEC": 0.212,
-     "KO": 0.223,
-     "SUB": 0.122
+     "DEC": 0.206,
+     "KO": 0.217,
+     "SUB": 0.118
     },
     "b": {
-     "DEC": 0.175,
-     "KO": 0.226,
-     "SUB": 0.041
+     "DEC": 0.181,
+     "KO": 0.234,
+     "SUB": 0.043
     }
    }
   },
@@ -2635,9 +2634,14 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R3, 1:57",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Abdul Hussein",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1564,
    "rating_b": 1553,
    "debut_a": false,
@@ -2877,14 +2881,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.202,
-     "KO": 0.151,
+     "DEC": 0.204,
+     "KO": 0.152,
      "SUB": 0.178
     },
     "b": {
-     "DEC": 0.249,
-     "KO": 0.175,
-     "SUB": 0.045
+     "DEC": 0.248,
+     "KO": 0.174,
+     "SUB": 0.044
     }
    }
   },
@@ -3236,7 +3240,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.205,
+     "DEC": 0.206,
      "KO": 0.105,
      "SUB": 0.084
     },
@@ -3745,16 +3749,16 @@
    "method": {
     "DEC": 0.427,
     "KO": 0.305,
-    "SUB": 0.268
+    "SUB": 0.269
    },
    "how": {
     "a": {
      "DEC": 0.152,
-     "KO": 0.123,
+     "KO": 0.122,
      "SUB": 0.025
     },
     "b": {
-     "DEC": 0.274,
+     "DEC": 0.275,
      "KO": 0.182,
      "SUB": 0.243
     }
@@ -4103,15 +4107,15 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.415,
+    "DEC": 0.416,
     "KO": 0.389,
-    "SUB": 0.196
+    "SUB": 0.195
    },
    "how": {
     "a": {
      "DEC": 0.297,
      "KO": 0.248,
-     "SUB": 0.155
+     "SUB": 0.154
     },
     "b": {
      "DEC": 0.118,
@@ -4250,7 +4254,7 @@
    "posted": null,
    "method": {
     "DEC": 0.468,
-    "KO": 0.33,
+    "KO": 0.329,
     "SUB": 0.203
    },
    "how": {
@@ -4529,12 +4533,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.284,
+     "DEC": 0.285,
      "KO": 0.173,
      "SUB": 0.149
     },
     "b": {
-     "DEC": 0.193,
+     "DEC": 0.192,
      "KO": 0.148,
      "SUB": 0.053
     }

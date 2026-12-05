@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:42Z",
+ "updated": "2026-12-05T17:46Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -357,6 +357,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.01,
@@ -380,7 +385,7 @@
     "a": {
      "DEC": 0.31,
      "KO": 0.155,
-     "SUB": 0.124
+     "SUB": 0.125
     },
     "b": {
      "DEC": 0.146,
@@ -491,11 +496,11 @@
    "rating_b": 1741,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.551,
-   "odds_a": -135.0,
-   "odds_b": 114.0,
-   "best_a": -135.0,
-   "best_b": 114.0,
+   "market_p_a": 0.563,
+   "odds_a": -142.0,
+   "odds_b": 120.0,
+   "best_a": -142.0,
+   "best_b": 120.0,
    "open_a": -170.0,
    "open_b": 142.0,
    "books": 1.0,
@@ -504,16 +509,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -135.0,
-     "b": 114.0
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -166.0,
-     "b": 140.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -166.0,
@@ -708,6 +708,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "locked": true,
@@ -837,11 +842,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -125.0,
-     "b": 105.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -125.0,
@@ -1036,6 +1036,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -130.0,
      "b": 110.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -130.0,
+     "b": 110.0
     }
    ],
    "locked": true,
@@ -1165,11 +1170,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": 140.0,
-     "b": -166.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": 136.0,
@@ -1362,6 +1362,11 @@
     },
     {
      "t": "2026-12-05T17:42Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1494,11 +1499,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-02T04:41Z",
-     "a": 275.0,
-     "b": -345.0
-    },
-    {
      "t": "2026-12-02T12:24Z",
      "a": 275.0,
      "b": -345.0
@@ -1690,6 +1690,11 @@
     },
     {
      "t": "2026-12-05T17:42Z",
+     "a": 220.0,
+     "b": -270.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
      "a": 220.0,
      "b": -270.0
     }
@@ -1803,11 +1808,11 @@
    "rating_b": 1544,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.645,
-   "odds_a": -205.0,
-   "odds_b": 170.0,
-   "best_a": -205.0,
-   "best_b": 170.0,
+   "market_p_a": 0.657,
+   "odds_a": -218.0,
+   "odds_b": 180.0,
+   "best_a": -218.0,
+   "best_b": 180.0,
    "open_a": -192.0,
    "open_b": 160.0,
    "books": 1.0,
@@ -1816,16 +1821,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -205.0,
-     "b": 170.0
+     "a": -218.0,
+     "b": 180.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-02T04:41Z",
-     "a": -175.0,
-     "b": 145.0
-    },
     {
      "t": "2026-12-02T12:24Z",
      "a": -175.0,
@@ -2020,6 +2020,11 @@
      "t": "2026-12-05T17:42Z",
      "a": -205.0,
      "b": 170.0
+    },
+    {
+     "t": "2026-12-05T17:46Z",
+     "a": -218.0,
+     "b": 180.0
     }
    ],
    "locked": true,
@@ -2124,8 +2129,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Walkouts",
    "result": null,
    "rating_a": 1509,
    "rating_b": 1500,
@@ -2134,20 +2139,14 @@
    "market_p_a": 0.583,
    "odds_a": -155.0,
    "odds_b": 130.0,
-   "best_a": -155.0,
-   "best_b": 130.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -110.0,
    "open_b": -110.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -155.0,
-     "b": 130.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-02T04:41Z",
@@ -2373,7 +2372,7 @@
     "high_a": 1,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -2383,7 +2382,7 @@
       "method": "KO/TKO",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "MMA Experts",
@@ -2448,17 +2447,29 @@
     "bets_b": 0.24,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [],
    "weight_class": "Bantamweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R3, 1:57",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Abdul Hussein",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1564,
    "rating_b": 1553,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.532,
+   "p_a": 0.667,
+   "model_pick": "Abdul Hussein",
+   "tier": "Medium",
+   "fair_odds_a": -201,
+   "fair_odds_b": 201,
    "market_p_a": 0.645,
    "odds_a": -205.0,
    "odds_b": 170.0,
@@ -2672,13 +2683,33 @@
      "b": 170.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.022,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.451,
+    "KO": 0.326,
+    "SUB": 0.223
+   },
+   "how": {
+    "a": {
+     "DEC": 0.204,
+     "KO": 0.152,
+     "SUB": 0.178
+    },
+    "b": {
+     "DEC": 0.248,
+     "KO": 0.174,
+     "SUB": 0.044
+    }
+   },
+   "sample": false
   },
   {
    "a": "Mateusz Rebecki",
@@ -3028,7 +3059,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.205,
+     "DEC": 0.206,
      "KO": 0.105,
      "SUB": 0.084
     },
@@ -3539,16 +3570,16 @@
    "method": {
     "DEC": 0.427,
     "KO": 0.305,
-    "SUB": 0.268
+    "SUB": 0.269
    },
    "how": {
     "a": {
      "DEC": 0.152,
-     "KO": 0.123,
+     "KO": 0.122,
      "SUB": 0.025
     },
     "b": {
-     "DEC": 0.274,
+     "DEC": 0.275,
      "KO": 0.182,
      "SUB": 0.243
     }
@@ -3898,15 +3929,15 @@
     "odds": -135.0
    },
    "method": {
-    "DEC": 0.415,
+    "DEC": 0.416,
     "KO": 0.389,
-    "SUB": 0.196
+    "SUB": 0.195
    },
    "how": {
     "a": {
      "DEC": 0.297,
      "KO": 0.248,
-     "SUB": 0.155
+     "SUB": 0.154
     },
     "b": {
      "DEC": 0.118,
@@ -4046,7 +4077,7 @@
    "posted": null,
    "method": {
     "DEC": 0.468,
-    "KO": 0.33,
+    "KO": 0.329,
     "SUB": 0.203
    },
    "how": {
@@ -4326,12 +4357,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.284,
+     "DEC": 0.285,
      "KO": 0.173,
      "SUB": 0.149
     },
     "b": {
-     "DEC": 0.193,
+     "DEC": 0.192,
      "KO": 0.148,
      "SUB": 0.053
     }

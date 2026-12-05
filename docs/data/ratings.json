@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:42Z",
+ "updated": "2026-12-05T17:46Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -226,20 +226,20 @@
    "record": "6-0"
   },
   {
-   "fighter": "Sean O'Malley",
-   "rating": 1810,
-   "rd": 100,
-   "last_fight": "2026-06-14",
-   "division": "Bantamweight",
-   "record": "12-3"
-  },
-  {
    "fighter": "Movsar Evloev",
    "rating": 1810,
    "rd": 110,
    "last_fight": "2026-10-24",
    "division": "Featherweight",
    "record": "10-1"
+  },
+  {
+   "fighter": "Sean O'Malley",
+   "rating": 1810,
+   "rd": 100,
+   "last_fight": "2026-06-14",
+   "division": "Bantamweight",
+   "record": "12-3"
   },
   {
    "fighter": "Ian Machado Garry",
@@ -306,20 +306,20 @@
    "record": "7-1"
   },
   {
-   "fighter": "Joe Pyfer",
-   "rating": 1795,
-   "rd": 117,
-   "last_fight": "2026-03-28",
-   "division": "Middleweight",
-   "record": "7-1"
-  },
-  {
    "fighter": "Kevin Vallejos",
    "rating": 1795,
    "rd": 131,
    "last_fight": "2026-11-21",
    "division": "Featherweight",
    "record": "5-0"
+  },
+  {
+   "fighter": "Joe Pyfer",
+   "rating": 1795,
+   "rd": 117,
+   "last_fight": "2026-03-28",
+   "division": "Middleweight",
+   "record": "7-1"
   },
   {
    "fighter": "Dustin Poirier",
