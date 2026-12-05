@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:08Z",
+ "updated": "2026-12-05T19:11Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -205,11 +205,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-05T16:04Z",
-     "a": -166.0,
-     "b": 140.0
-    },
-    {
      "t": "2026-12-05T16:13Z",
      "a": -166.0,
      "b": 140.0
@@ -403,6 +398,11 @@
      "t": "2026-12-05T19:08Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T19:11Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": -0.004,
@@ -418,7 +418,7 @@
     "odds": -166.0
    },
    "method": {
-    "DEC": 0.454,
+    "DEC": 0.453,
     "KO": 0.386,
     "SUB": 0.161
    },
@@ -556,11 +556,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-05T16:04Z",
-     "a": -142.0,
-     "b": 120.0
-    },
-    {
      "t": "2026-12-05T16:13Z",
      "a": -142.0,
      "b": 120.0
@@ -752,6 +747,11 @@
     },
     {
      "t": "2026-12-05T19:08Z",
+     "a": -135.0,
+     "b": 114.0
+    },
+    {
+     "t": "2026-12-05T19:11Z",
      "a": -135.0,
      "b": 114.0
     }
@@ -884,11 +884,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-05T16:04Z",
-     "a": -122.0,
-     "b": 102.0
-    },
-    {
      "t": "2026-12-05T16:13Z",
      "a": -122.0,
      "b": 102.0
@@ -1082,6 +1077,11 @@
      "t": "2026-12-05T19:08Z",
      "a": -122.0,
      "b": 102.0
+    },
+    {
+     "t": "2026-12-05T19:11Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "locked": true,
@@ -1186,8 +1186,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 1:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1579,
    "rating_b": 1580,
@@ -1196,20 +1196,14 @@
    "market_p_a": 0.417,
    "odds_a": 130.0,
    "odds_b": -155.0,
-   "best_a": 130.0,
-   "best_b": -155.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": 180.0,
    "open_b": -218.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 130.0,
-     "b": -155.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-05T16:04Z",
@@ -1436,7 +1430,7 @@
     "high_b": 4,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -1445,7 +1439,7 @@
       "method": "Submission",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Artem MMA",
@@ -1510,17 +1504,29 @@
     "bets_b": 0.89,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [],
    "weight_class": "Lightweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T18:00Z",
-   "state": "in",
-   "status": "End R2",
-   "result": null,
+   "state": "post",
+   "status": "KO/TKO, round 2 0:44",
+   "result": {
+    "winner": "Mairon Santos",
+    "draw": false,
+    "detail": "KO/TKO, round 2 0:44",
+    "pick_won": true
+   },
    "rating_a": 1700,
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
+   "p_model_a": 0.802,
+   "p_a": 0.342,
+   "model_pick": "Akbar Abdullaev",
+   "tier": "Medium",
+   "fair_odds_a": 192,
+   "fair_odds_b": -192,
    "market_p_a": 0.295,
    "odds_a": 225.0,
    "odds_b": -278.0,
@@ -1734,13 +1740,33 @@
      "b": -278.0
     }
    ],
-   "locked": true,
-   "hidden": true,
+   "edge_a": 0.047,
+   "pick": "Mairon Santos",
    "our_pick": null,
-   "pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.5,
+    "KO": 0.328,
+    "SUB": 0.172
+   },
+   "how": {
+    "a": {
+     "DEC": 0.401,
+     "KO": 0.274,
+     "SUB": 0.13
+    },
+    "b": {
+     "DEC": 0.098,
+     "KO": 0.054,
+     "SUB": 0.042
+    }
+   },
+   "sample": false
   },
   {
    "a": "Magomed Tuchalov",
@@ -2090,12 +2116,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.234,
-     "KO": 0.341,
+     "DEC": 0.235,
+     "KO": 0.342,
      "SUB": 0.07
     },
     "b": {
-     "DEC": 0.146,
+     "DEC": 0.145,
      "KO": 0.164,
      "SUB": 0.044
     }
@@ -2453,12 +2479,12 @@
     "a": {
      "DEC": 0.207,
      "KO": 0.218,
-     "SUB": 0.119
+     "SUB": 0.118
     },
     "b": {
      "DEC": 0.181,
      "KO": 0.233,
-     "SUB": 0.042
+     "SUB": 0.043
     }
    },
    "sample": false
@@ -2801,7 +2827,7 @@
    "method": {
     "DEC": 0.452,
     "KO": 0.326,
-    "SUB": 0.222
+    "SUB": 0.223
    },
    "how": {
     "a": {
@@ -2810,7 +2836,7 @@
      "SUB": 0.178
     },
     "b": {
-     "DEC": 0.248,
+     "DEC": 0.247,
      "KO": 0.174,
      "SUB": 0.044
     }
@@ -3521,15 +3547,15 @@
     "odds": -130.0
    },
    "method": {
-    "DEC": 0.393,
+    "DEC": 0.392,
     "KO": 0.405,
-    "SUB": 0.203
+    "SUB": 0.202
    },
    "how": {
     "a": {
-     "DEC": 0.148,
+     "DEC": 0.147,
      "KO": 0.121,
-     "SUB": 0.087
+     "SUB": 0.086
     },
     "b": {
      "DEC": 0.245,
@@ -3686,7 +3712,7 @@
     },
     "b": {
      "DEC": 0.276,
-     "KO": 0.183,
+     "KO": 0.182,
      "SUB": 0.244
     }
    },
@@ -4047,7 +4073,7 @@
     },
     "b": {
      "DEC": 0.119,
-     "KO": 0.141,
+     "KO": 0.14,
      "SUB": 0.041
     }
    },
@@ -4458,19 +4484,19 @@
    "posted": null,
    "method": {
     "DEC": 0.478,
-    "KO": 0.321,
+    "KO": 0.32,
     "SUB": 0.202
    },
    "how": {
     "a": {
-     "DEC": 0.285,
-     "KO": 0.172,
-     "SUB": 0.149
+     "DEC": 0.286,
+     "KO": 0.173,
+     "SUB": 0.15
     },
     "b": {
-     "DEC": 0.193,
-     "KO": 0.148,
-     "SUB": 0.053
+     "DEC": 0.191,
+     "KO": 0.147,
+     "SUB": 0.052
     }
    },
    "sample": false
@@ -4479,5 +4505,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 4
+ "locked_count": 3
 }

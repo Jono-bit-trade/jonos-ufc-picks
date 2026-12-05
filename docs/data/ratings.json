@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:08Z",
+ "updated": "2026-12-05T19:11Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -226,20 +226,20 @@
    "record": "6-0"
   },
   {
-   "fighter": "Movsar Evloev",
-   "rating": 1810,
-   "rd": 110,
-   "last_fight": "2026-10-24",
-   "division": "Featherweight",
-   "record": "10-1"
-  },
-  {
    "fighter": "Sean O'Malley",
    "rating": 1810,
    "rd": 100,
    "last_fight": "2026-06-14",
    "division": "Bantamweight",
    "record": "12-3"
+  },
+  {
+   "fighter": "Movsar Evloev",
+   "rating": 1810,
+   "rd": 110,
+   "last_fight": "2026-10-24",
+   "division": "Featherweight",
+   "record": "10-1"
   },
   {
    "fighter": "Ian Machado Garry",
@@ -250,20 +250,20 @@
    "record": "10-2"
   },
   {
-   "fighter": "Paddy Pimblett",
-   "rating": 1807,
-   "rd": 114,
-   "last_fight": "2026-07-11",
-   "division": "Lightweight",
-   "record": "8-1"
-  },
-  {
    "fighter": "Diego Lopes",
    "rating": 1807,
    "rd": 109,
    "last_fight": "2026-06-14",
    "division": "Featherweight",
    "record": "7-3"
+  },
+  {
+   "fighter": "Paddy Pimblett",
+   "rating": 1807,
+   "rd": 114,
+   "last_fight": "2026-07-11",
+   "division": "Lightweight",
+   "record": "8-1"
   },
   {
    "fighter": "Song Yadong",
@@ -306,12 +306,12 @@
    "record": "7-1"
   },
   {
-   "fighter": "Dustin Poirier",
+   "fighter": "Zhang Weili",
    "rating": 1795,
-   "rd": 91,
-   "last_fight": "2025-07-19",
-   "division": "Lightweight",
-   "record": "22-9"
+   "rd": 104,
+   "last_fight": "2025-11-15",
+   "division": "Women's Flyweight",
+   "record": "10-3"
   },
   {
    "fighter": "Kevin Vallejos",
@@ -320,6 +320,14 @@
    "last_fight": "2026-11-21",
    "division": "Featherweight",
    "record": "5-0"
+  },
+  {
+   "fighter": "Dustin Poirier",
+   "rating": 1795,
+   "rd": 91,
+   "last_fight": "2025-07-19",
+   "division": "Lightweight",
+   "record": "22-9"
   },
   {
    "fighter": "Leon Edwards",
@@ -336,14 +344,6 @@
    "last_fight": "2026-03-28",
    "division": "Middleweight",
    "record": "7-1"
-  },
-  {
-   "fighter": "Zhang Weili",
-   "rating": 1795,
-   "rd": 104,
-   "last_fight": "2025-11-15",
-   "division": "Women's Flyweight",
-   "record": "10-3"
   },
   {
    "fighter": "Lerone Murphy",
@@ -987,6 +987,14 @@
      "record": "9-4"
     },
     {
+     "fighter": "Mairon Santos",
+     "rating": 1725,
+     "rd": 137,
+     "last_fight": "2026-12-05",
+     "division": "Lightweight",
+     "record": "5-0"
+    },
+    {
      "fighter": "Brian Ortega",
      "rating": 1714,
      "rd": 104,
@@ -1017,14 +1025,6 @@
      "last_fight": "2026-10-31",
      "division": "Lightweight",
      "record": "6-1"
-    },
-    {
-     "fighter": "Chris Padilla",
-     "rating": 1699,
-     "rd": 129,
-     "last_fight": "2026-08-22",
-     "division": "Lightweight",
-     "record": "5-0"
     }
    ]
   },
@@ -1136,20 +1136,20 @@
      "record": "8-3"
     },
     {
-     "fighter": "Mairon Santos",
-     "rating": 1700,
-     "rd": 143,
-     "last_fight": "2025-12-06",
-     "division": "Featherweight",
-     "record": "4-0"
-    },
-    {
      "fighter": "Youssef Zalal",
      "rating": 1689,
      "rd": 106,
      "last_fight": "2026-04-25",
      "division": "Featherweight",
      "record": "8-4"
+    },
+    {
+     "fighter": "Cub Swanson",
+     "rating": 1684,
+     "rd": 93,
+     "last_fight": "2026-04-11",
+     "division": "Featherweight",
+     "record": "16-10"
     }
    ]
   },

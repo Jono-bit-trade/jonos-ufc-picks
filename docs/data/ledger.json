@@ -1,16 +1,44 @@
 {
  "from": "2026-10-31",
- "fights": 60,
+ "fights": 61,
  "model_right": 41,
  "our_bets": 25,
  "our_won": 18,
  "our_units": 1.1,
  "our_risked": 23.75,
  "our_staked_units": 0.5,
- "value_bets": 22,
- "value_won": 16,
- "value_units": 2.05,
+ "value_bets": 23,
+ "value_won": 17,
+ "value_units": 4.3,
  "rows": [
+  {
+   "fight_id": "2026-12-05|Mairon Santos|Akbar Abdullaev",
+   "date": "2026-12-05",
+   "a": "Mairon Santos",
+   "b": "Akbar Abdullaev",
+   "winner": "Mairon Santos",
+   "result": "a",
+   "model_pick": "Akbar Abdullaev",
+   "model_odds": -278.0,
+   "our_pick": null,
+   "our_odds": null,
+   "expert_lean": null,
+   "logged_at": "2026-12-05T18:39Z",
+   "model_units": -1.0,
+   "our_units": null,
+   "stake": null,
+   "our_staked_units": null,
+   "value_pick": "Mairon Santos",
+   "value_odds": 225.0,
+   "value_units": 2.25,
+   "our_source": null,
+   "model_rule": 2,
+   "our_first_odds": null,
+   "value_first_odds": 245.0,
+   "our_clv": null,
+   "value_clv": 1.78,
+   "tier": "Medium"
+  },
   {
    "fight_id": "2026-12-05|Magomed Tuchalov|Ion Cutelaba",
    "date": "2026-12-05",
@@ -1706,10 +1734,10 @@
   "avg": 1.09
  },
  "value_clv": {
-  "bets": 11,
-  "beat": 7,
+  "bets": 12,
+  "beat": 8,
   "even": 1,
-  "avg": 1.08
+  "avg": 1.14
  },
  "tiers": {
   "High": {
@@ -1717,7 +1745,7 @@
    "right": 18
   },
   "Medium": {
-   "picks": 20,
+   "picks": 21,
    "right": 14
   },
   "Low": {

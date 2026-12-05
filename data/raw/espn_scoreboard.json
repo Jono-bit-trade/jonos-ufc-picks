@@ -2621,7 +2621,7 @@
        "uid": "s:3301~a:4914573",
        "type": "athlete",
        "order": 1,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "Mairon Santos",
         "displayName": "Mairon Santos",
@@ -2674,18 +2674,19 @@
       }
      ],
      "status": {
-      "clock": 255.0,
-      "displayClock": "4:15",
+      "clock": 44.0,
+      "displayClock": "0:44",
       "period": 2,
       "type": {
-       "id": "142",
-       "name": "STATUS_END_OF_ROUND",
-       "state": "in",
-       "completed": false,
-       "description": "End of Round",
-       "detail": "End R2",
-       "shortDetail": "End R2"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -2696,6 +2697,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27581",
+       "type": {
+        "id": "21",
+        "text": "Unofficial Winner Kotko"
+       }
+      },
+      {
+       "id": "27580",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
       {
        "id": "27579",
        "type": {
@@ -2750,20 +2765,6 @@
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27571",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27570",
-       "type": {
-        "id": "4",
-        "text": "Staredown"
        }
       }
      ],
@@ -2834,6 +2835,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -2861,6 +2863,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -2876,13 +2879,13 @@
       "displayClock": "-",
       "period": 0,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
+       "id": "145",
+       "name": "STATUS_PRE_FIGHT",
+       "state": "in",
        "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 5th at 1:00 PM EST",
-       "shortDetail": "12/5 - 1:00 PM EST"
+       "description": "Pre-fight",
+       "detail": "Pre-fight",
+       "shortDetail": "Pre-fight"
       }
      },
      "broadcasts": [
