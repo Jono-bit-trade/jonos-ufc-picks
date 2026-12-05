@@ -6,15 +6,15 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "I. Adesanya -180",
+ "details": "I. Adesanya -175",
  "overUnder": 3.5,
  "spread": -5.5,
- "overOdds": -125.0,
- "underOdds": -105.0,
+ "overOdds": -130.0,
+ "underOdds": 100.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 150,
+  "moneyLine": 145,
   "spreadOdds": -130.0,
   "open": {
    "favorite": false,
@@ -79,12 +79,12 @@
     "american": "-130"
    },
    "moneyLine": {
-    "value": 2.5,
-    "displayValue": "6/4",
-    "alternateDisplayValue": "+150",
-    "decimal": 2.5,
-    "fraction": "6/4",
-    "american": "+150"
+    "value": 2.45,
+    "displayValue": "29/20",
+    "alternateDisplayValue": "+145",
+    "decimal": 2.45,
+    "fraction": "29/20",
+    "american": "+145"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -120,7 +120,7 @@
  "homeAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -180,
+  "moneyLine": -175,
   "spreadOdds": -105.0,
   "open": {
    "favorite": true,
@@ -185,12 +185,12 @@
     "american": "-105"
    },
    "moneyLine": {
-    "value": 1.55,
-    "displayValue": "5/9",
-    "alternateDisplayValue": "-180",
-    "decimal": 1.55,
-    "fraction": "5/9",
-    "american": "-180"
+    "value": 1.57,
+    "displayValue": "4/7",
+    "alternateDisplayValue": "-175",
+    "decimal": 1.57,
+    "fraction": "4/7",
+    "american": "-175"
    },
    "victoryMethod": {
     "koTkoDq": {
@@ -379,20 +379,20 @@
  },
  "current": {
   "over": {
-   "value": 1.8,
-   "displayValue": "4/5",
-   "alternateDisplayValue": "-125",
-   "decimal": 1.8,
-   "fraction": "4/5",
-   "american": "-125"
+   "value": 1.76,
+   "displayValue": "10/13",
+   "alternateDisplayValue": "-130",
+   "decimal": 1.76,
+   "fraction": "10/13",
+   "american": "-130"
   },
   "under": {
-   "value": 1.95,
-   "displayValue": "20/21",
-   "alternateDisplayValue": "-105",
-   "decimal": 1.95,
-   "fraction": "20/21",
-   "american": "-105"
+   "value": 2.0,
+   "displayValue": "1/1",
+   "alternateDisplayValue": "+100",
+   "decimal": 2.0,
+   "fraction": "1/1",
+   "american": "+100"
   },
   "total": {
    "alternateDisplayValue": "3.5",
