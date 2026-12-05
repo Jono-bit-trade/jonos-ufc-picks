@@ -2640,7 +2640,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "18-1-0"
+         "summary": "19-1-0"
         }
        ]
       },
@@ -2668,7 +2668,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "14-0-0"
+         "summary": "14-1-0"
         }
        ]
       }
@@ -2875,17 +2875,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 276.0,
+      "displayClock": "4:36",
+      "period": 1,
       "type": {
-       "id": "139",
-       "name": "STATUS_FIGHTERS_WALKING",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
-       "description": "Walkouts",
-       "detail": "Walkouts",
-       "shortDetail": "Walkouts"
+       "description": "In Progress",
+       "detail": "R1, 4:36",
+       "shortDetail": "R1, 4:36"
       }
      },
      "broadcasts": [
@@ -2897,6 +2897,41 @@
       }
      ],
      "details": [
+      {
+       "id": "27585",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27584",
+       "type": {
+        "id": "4",
+        "text": "Staredown"
+       }
+      },
+      {
+       "id": "27583",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27554",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27553",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
       {
        "id": "27582",
        "type": {
