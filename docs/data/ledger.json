@@ -1,16 +1,44 @@
 {
  "from": "2026-10-31",
- "fights": 56,
+ "fights": 57,
  "model_right": 39,
- "our_bets": 22,
+ "our_bets": 23,
  "our_won": 17,
- "our_units": 2.65,
- "our_risked": 20.25,
- "our_staked_units": 3.27,
+ "our_units": 1.65,
+ "our_risked": 21.75,
+ "our_staked_units": 1.77,
  "value_bets": 21,
  "value_won": 15,
  "value_units": 1.59,
  "rows": [
+  {
+   "fight_id": "2026-12-05|Mateusz Rebecki|Elves Brener",
+   "date": "2026-12-05",
+   "a": "Mateusz Rebecki",
+   "b": "Elves Brener",
+   "winner": "Elves Brener",
+   "result": "b",
+   "model_pick": "Mateusz Rebecki",
+   "model_odds": -148.0,
+   "our_pick": "Mateusz Rebecki",
+   "our_odds": -148.0,
+   "expert_lean": "Mateusz Rebecki",
+   "logged_at": "2026-12-05T16:52Z",
+   "model_units": -1.0,
+   "our_units": -1.0,
+   "stake": 1.5,
+   "our_staked_units": -1.5,
+   "value_pick": null,
+   "value_odds": null,
+   "value_units": null,
+   "our_source": "experts",
+   "model_rule": 2,
+   "our_first_odds": -130.0,
+   "value_first_odds": null,
+   "our_clv": 3.16,
+   "value_clv": null,
+   "tier": "Low"
+  },
   {
    "fight_id": "2026-12-05|Modestino Rodrigues|Matthieu Letho Duclos",
    "date": "2026-12-05",
@@ -1584,14 +1612,14 @@
  "model_bets": 16,
  "model_won": 13,
  "model_staked_units": 1.39,
- "experts_bets": 6,
+ "experts_bets": 7,
  "experts_won": 4,
- "experts_staked_units": 1.88,
+ "experts_staked_units": 0.38,
  "our_clv": {
-  "bets": 11,
-  "beat": 7,
+  "bets": 12,
+  "beat": 8,
   "even": 2,
-  "avg": 1.15
+  "avg": 1.31
  },
  "value_clv": {
   "bets": 10,
@@ -1609,7 +1637,7 @@
    "right": 12
   },
   "Low": {
-   "picks": 14,
+   "picks": 15,
    "right": 9
   }
  }

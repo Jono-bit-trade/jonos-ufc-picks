@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:12Z",
+ "updated": "2026-12-05T17:17Z",
  "event": "UFC Fight Night: Adesanya vs Kopylov",
  "date": "2026-12-05",
  "location": "Riyadh, Saudi Arabia",
@@ -322,6 +322,11 @@
      "t": "2026-12-05T17:12Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.01,
@@ -474,11 +479,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-29T21:40Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-11-30T01:38Z",
      "a": -162.0,
@@ -673,6 +673,11 @@
      "t": "2026-12-05T17:12Z",
      "a": -135.0,
      "b": 114.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": -135.0,
+     "b": 114.0
     }
    ],
    "locked": true,
@@ -802,11 +807,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-29T21:40Z",
-     "a": -135.0,
-     "b": 114.0
-    },
     {
      "t": "2026-11-30T01:38Z",
      "a": -130.0,
@@ -1001,6 +1001,11 @@
      "t": "2026-12-05T17:12Z",
      "a": -122.0,
      "b": 102.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": -122.0,
+     "b": 102.0
     }
    ],
    "locked": true,
@@ -1130,11 +1135,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-29T21:40Z",
-     "a": 154.0,
-     "b": -185.0
-    },
     {
      "t": "2026-11-30T01:38Z",
      "a": 154.0,
@@ -1327,6 +1327,11 @@
     },
     {
      "t": "2026-12-05T17:12Z",
+     "a": 136.0,
+     "b": -162.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
      "a": 136.0,
      "b": -162.0
     }
@@ -1459,11 +1464,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-11-29T21:40Z",
-     "a": 260.0,
-     "b": -325.0
-    },
-    {
      "t": "2026-11-30T01:38Z",
      "a": 260.0,
      "b": -325.0
@@ -1657,6 +1657,11 @@
      "t": "2026-12-05T17:12Z",
      "a": 220.0,
      "b": -270.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": 220.0,
+     "b": -270.0
     }
    ],
    "locked": true,
@@ -1786,11 +1791,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-29T21:40Z",
-     "a": -185.0,
-     "b": 154.0
-    },
     {
      "t": "2026-11-30T01:38Z",
      "a": -185.0,
@@ -1985,6 +1985,11 @@
      "t": "2026-12-05T17:12Z",
      "a": -205.0,
      "b": 170.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": -205.0,
+     "b": 170.0
     }
    ],
    "locked": true,
@@ -2114,11 +2119,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-11-29T21:40Z",
-     "a": -142.0,
-     "b": 120.0
-    },
     {
      "t": "2026-11-30T01:38Z",
      "a": -142.0,
@@ -2313,6 +2313,11 @@
      "t": "2026-12-05T17:12Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-05T17:17Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "locked": true,
@@ -2417,8 +2422,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "pre",
-   "status": "Sat, December 5th at 9:50 AM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1564,
    "rating_b": 1553,
@@ -2427,20 +2432,14 @@
    "market_p_a": 0.645,
    "odds_a": -205.0,
    "odds_b": 170.0,
-   "best_a": -205.0,
-   "best_b": 170.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -148.0,
    "open_b": 124.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -205.0,
-     "b": 170.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-11-29T21:40Z",
@@ -2667,7 +2666,7 @@
     "high_b": 0,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -2676,7 +2675,7 @@
       "method": "Decision",
       "record": "216-117",
       "units": 0.14,
-      "winning": false
+      "winning": true
      },
      {
       "name": "We Want Picks",
@@ -2741,17 +2740,32 @@
     "bets_b": 0.4,
     "at": "2026-12-05T04:21Z"
    },
+   "why": [
+    "Close fight and 5 of 7 analysts pick Rebecki",
+    "Our chance 58% vs the line's 57% (1 point of value)"
+   ],
    "weight_class": "Lightweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-05T14:50Z",
-   "state": "in",
-   "status": "R2, 2:58",
-   "result": null,
+   "state": "post",
+   "status": "KO/TKO, round 2 4:01",
+   "result": {
+    "winner": "Elves Brener",
+    "draw": false,
+    "detail": "KO/TKO, round 2 4:01",
+    "pick_won": false
+   },
    "rating_a": 1582,
    "rating_b": 1569,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.395,
+   "p_a": 0.579,
+   "model_pick": "Mateusz Rebecki",
+   "tier": "Low",
+   "fair_odds_a": -137,
+   "fair_odds_b": 137,
    "market_p_a": 0.572,
    "odds_a": -148.0,
    "odds_b": 124.0,
@@ -2965,13 +2979,36 @@
      "b": 124.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.007,
    "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "our_pick": "Mateusz Rebecki",
+   "bet_to": -165,
+   "stake": 1.5,
+   "expert_lean": "Mateusz Rebecki",
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-12-01T04:38Z",
+    "odds": -130.0
+   },
+   "method": {
+    "DEC": 0.527,
+    "KO": 0.311,
+    "SUB": 0.162
+   },
+   "how": {
+    "a": {
+     "DEC": 0.205,
+     "KO": 0.105,
+     "SUB": 0.084
+    },
+    "b": {
+     "DEC": 0.322,
+     "KO": 0.206,
+     "SUB": 0.078
+    }
+   },
+   "sample": false
   },
   {
    "a": "Modestino Rodrigues",
@@ -3477,7 +3514,7 @@
    "how": {
     "a": {
      "DEC": 0.152,
-     "KO": 0.122,
+     "KO": 0.123,
      "SUB": 0.025
     },
     "b": {
@@ -3833,7 +3870,7 @@
    "method": {
     "DEC": 0.415,
     "KO": 0.389,
-    "SUB": 0.195
+    "SUB": 0.196
    },
    "how": {
     "a": {
@@ -3950,8 +3987,8 @@
    "rating_b": 1621,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.463,
-   "p_a": 0.463,
+   "p_model_a": 0.464,
+   "p_a": 0.464,
    "model_pick": "Jun Yong Park",
    "tier": "Low",
    "fair_odds_a": 116,
@@ -3979,13 +4016,13 @@
    "posted": null,
    "method": {
     "DEC": 0.468,
-    "KO": 0.329,
+    "KO": 0.33,
     "SUB": 0.203
    },
    "how": {
     "a": {
      "DEC": 0.217,
-     "KO": 0.208,
+     "KO": 0.209,
      "SUB": 0.038
     },
     "b": {
@@ -4275,5 +4312,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 7
+ "locked_count": 6
 }

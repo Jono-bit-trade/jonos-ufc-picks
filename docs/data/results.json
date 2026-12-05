@@ -217,12 +217,22 @@
   }
  ],
  "ours": {
-  "bets": 22,
+  "bets": 23,
   "wins": 17,
-  "units": 2.65,
-  "roi_pct": 12.0,
+  "units": 1.65,
+  "roi_pct": 7.2,
   "moved_toward_pct": 85.7,
   "recent": [
+   {
+    "date": "2026-12-05",
+    "fight": "Mateusz Rebecki vs Elves Brener",
+    "pick": "Mateusz Rebecki",
+    "odds": -148,
+    "won": false,
+    "method": "KO",
+    "units": -1.0,
+    "moved_toward": null
+   },
    {
     "date": "2026-12-05",
     "fight": "Modestino Rodrigues vs Matthieu Letho Duclos",
