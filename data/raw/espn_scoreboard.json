@@ -2425,8 +2425,8 @@
       }
      ],
      "status": {
-      "clock": 189.0,
-      "displayClock": "3:09",
+      "clock": 4.0,
+      "displayClock": "0:04",
       "period": 1,
       "type": {
        "id": "31",
@@ -2434,8 +2434,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 3:09",
-       "shortDetail": "R1, 3:09"
+       "detail": "R1, 0:04",
+       "shortDetail": "R1, 0:04"
       }
      },
      "broadcasts": [
@@ -2447,6 +2447,27 @@
       }
      ],
      "details": [
+      {
+       "id": "27530",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27469",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27468",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27527",
        "type": {
