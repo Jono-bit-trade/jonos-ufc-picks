@@ -2875,17 +2875,17 @@
       }
      ],
      "status": {
-      "clock": 276.0,
-      "displayClock": "4:36",
+      "clock": 89.0,
+      "displayClock": "1:29",
       "period": 1,
       "type": {
-       "id": "31",
-       "name": "STATUS_IN_PROGRESS_2",
+       "id": "2",
+       "name": "STATUS_IN_PROGRESS",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 4:36",
-       "shortDetail": "R1, 4:36"
+       "detail": "R1, 1:29",
+       "shortDetail": "R1, 1:29"
       }
      },
      "broadcasts": [
@@ -2897,6 +2897,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27586",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
       {
        "id": "27585",
        "type": {
