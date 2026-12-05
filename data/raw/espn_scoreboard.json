@@ -1525,17 +1525,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 0,
+      "clock": 234.0,
+      "displayClock": "3:54",
+      "period": 1,
       "type": {
-       "id": "139",
-       "name": "STATUS_FIGHTERS_WALKING",
+       "id": "31",
+       "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
-       "description": "Walkouts",
-       "detail": "Walkouts",
-       "shortDetail": "Walkouts"
+       "description": "In Progress",
+       "detail": "R1, 3:54",
+       "shortDetail": "R1, 3:54"
       }
      },
      "broadcasts": [
@@ -1547,6 +1547,62 @@
       }
      ],
      "details": [
+      {
+       "id": "27420",
+       "type": {
+        "id": "11",
+        "text": "Round Unpause"
+       }
+      },
+      {
+       "id": "27419",
+       "type": {
+        "id": "8",
+        "text": "Pause Reason Low Blow"
+       }
+      },
+      {
+       "id": "27418",
+       "type": {
+        "id": "6",
+        "text": "Round Pause"
+       }
+      },
+      {
+       "id": "27417",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27329",
+       "type": {
+        "id": "4",
+        "text": "Staredown"
+       }
+      },
+      {
+       "id": "27416",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27415",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27414",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
       {
        "id": "27413",
        "type": {
