@@ -66,7 +66,7 @@ LINE_MOVE_AGAINST = None
 # 2023-26: more units in both (+27.9 vs +27.0, +43.0 vs +36.8) with less risked, return per unit
 # risked +11.4% vs +9.4% and +7.8% vs +5.6%. Staking by edge or Kelly risked more for the same return.
 STAKES = [(-199, 1.5), (-399, 1.0), (-100000, 0.5)]   # odds at or above the first number -> stake
-# Model picks whose edge over the line is under this get half the stake above (analyst picks keep it).
+# Model picks whose edge over the line is under this get half the stake above.
 # Tested Nov 2026: return per unit risked rose in every split (2020-22 7.4->8.5%, 2023-26 5.0->6.6%,
 # 2020-23 8.5->9.9%, 2024-26 3.3->5.0%); fewer units in total (+63.8 -> +56.4u since 2020) on 30% less risked.
 FULL_STAKE_EDGE = 0.05
@@ -94,3 +94,8 @@ EXPERT_LEAN_LINE = (0.40, 0.60)
 
 # ---- Odds -------------------------------------------------------------------
 ODDS_REGIONS = "us"           # The Odds API: 1 credit per region per call
+
+# Analyst picks (the analysts' side where the model has no pick) get this share of the stake above.
+# From Dec 6, 2026: live they were 4-4, -1.1u at full stakes while model picks were 14-3, +1.6u; halved
+# rather than dropped, since 8 picks is too few to say the historical edge is gone.
+ANALYST_STAKE = 0.5

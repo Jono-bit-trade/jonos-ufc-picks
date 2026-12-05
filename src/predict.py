@@ -14,7 +14,7 @@ import json, os, datetime as dt
 import numpy as np
 import pandas as pd
 from common import path, SITE, no_vig, payout, to_american
-from config import EDGE, BIG_EDGE, TRAIN_FROM, MARKET_BLEND, FEATURE_GROUPS, LEARNER, OUR_PICKS_MAX_FAVORITE
+from config import EDGE, BIG_EDGE, TRAIN_FROM, MARKET_BLEND, FEATURE_GROUPS, LEARNER, OUR_PICKS_MAX_FAVORITE, ANALYST_STAKE
 from features import build, CORE, FORM, CONTEXT, STYLE
 from model import GROUPS, WinModel, MethodModel, MethodByWinner
 from get_odds import attach, lines, norm, snapshot
@@ -619,7 +619,7 @@ def main():
         both_new = (up["debut_a"] == 1) & (up["debut_b"] == 1)
         up.loc[both_new, "our_pick"] = None
 
-    # the suggested stake for each our pick (halved on a 3-5 point model edge; analyst picks keep it)
+    # the suggested stake for each our pick (halved on a 3-5 point model edge; analyst picks get ANALYST_STAKE of it)
     from picks import stake as _stake
     def _st(r):
         o = r["our_pick"]
@@ -627,7 +627,8 @@ def main():
             return None
         isa = o == r["a"]
         e = r["edge_a"] if pd.notna(r.get("edge_a")) else None
-        return _stake(r["odds_a"] if isa else r["odds_b"], ((e if isa else -e) if (o == r.get("pick") and e is not None) else None))
+        st = _stake(r["odds_a"] if isa else r["odds_b"], ((e if isa else -e) if (o == r.get("pick") and e is not None) else None))
+        return st if o == r.get("pick") or st is None else round(st * ANALYST_STAKE, 2)   # analyst pick
     up["stake"] = up.apply(_st, axis=1)
 
     # freeze fights that have started: keep their last pre-fight prediction
