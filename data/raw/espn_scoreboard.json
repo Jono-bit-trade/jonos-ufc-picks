@@ -2190,7 +2190,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "9-1-0"
+         "summary": "10-1-0"
         }
        ]
       },
@@ -2224,8 +2224,8 @@
       }
      ],
      "status": {
-      "clock": 74.0,
-      "displayClock": "1:14",
+      "clock": 243.0,
+      "displayClock": "4:03",
       "period": 2,
       "type": {
        "id": "3",
@@ -2247,6 +2247,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27523",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
       {
        "id": "27522",
        "type": {
@@ -2308,13 +2315,6 @@
        "type": {
         "id": "13",
         "text": "Takedown"
-       }
-      },
-      {
-       "id": "27513",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
        }
       }
      ],
