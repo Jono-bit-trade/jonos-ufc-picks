@@ -2247,6 +2247,27 @@
      ],
      "details": [
       {
+       "id": "27458",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27457",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27456",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
        "id": "27455",
        "type": {
         "id": "1",
