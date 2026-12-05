@@ -126,6 +126,20 @@ def update_ledger(log, fights):
     if new:
         led = pd.concat([led, pd.DataFrame(new)], ignore_index=True) if not led.empty else pd.DataFrame(new)
         led.to_csv(f, index=False)
+    # a pick is graded at its final stake: the one saved before the first fight (data/precard_picks.csv)
+    sf = path("precard_picks.csv")
+    if not led.empty and os.path.exists(sf):
+        sn = pd.read_csv(sf)
+        sn = {pair(r.date, r.a, r.b): r for r in sn.itertuples() if isinstance(r.our_pick, str) and r.stake == r.stake}
+        fix = False
+        for i, r in led[led["our_pick"].notna()].iterrows():
+            q = sn.get(pair(r["date"], r["a"], r["b"]))
+            if q is not None and q.our_pick == r["our_pick"] and r["stake"] != q.stake and pd.notna(r.get("our_units")):
+                led.at[i, "stake"] = float(q.stake)
+                led.at[i, "our_staked_units"] = round(float(q.stake) * float(r["our_units"]), 3)
+                fix = True
+        if fix:
+            led.to_csv(f, index=False)
     if not led.empty and not log.empty:   # confidence tier, from the chance logged before each fight
         from picks import tier
         lp = log.drop_duplicates("fight_id", keep="last").set_index("fight_id")["p_final"]
