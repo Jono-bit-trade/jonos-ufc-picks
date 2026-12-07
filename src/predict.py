@@ -709,7 +709,7 @@ def main():
     if not card["state"].isin(["in", "post"]).any():
         snap = up[[c for c in ["date", "a", "b"] + _cols if c in up]].copy()
         snap["saved"] = NOW.strftime("%Y-%m-%dT%H:%MZ")
-        snap.reset_index().to_csv(snapf, index=False)
+        snap.rename_axis("fight_id").reset_index().to_csv(snapf, index=False)
     else:
         if not os.path.exists(snapf):
             # a run already under way when the snapshot was committed: read main's copy (the live loop fetches main)
@@ -721,7 +721,8 @@ def main():
             except Exception:
                 pass
     if card["state"].isin(["in", "post"]).any() and os.path.exists(snapf):
-        snap = pd.read_csv(snapf).set_index("fight_id")
+        snap = pd.read_csv(snapf)
+        snap = snap.rename(columns={"index": "fight_id"}).set_index("fight_id")   # files saved before Dec 7 named it "index"
         for fid in up.index[up.index.isin(snap.index)]:
             q = snap.loc[fid]
             up.at[fid, "our_pick"] = q["our_pick"] if isinstance(q.get("our_pick"), str) else None
