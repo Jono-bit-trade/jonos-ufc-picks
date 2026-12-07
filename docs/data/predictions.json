@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:26Z",
+ "updated": "2026-12-07T20:53Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -67,11 +67,11 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.33,
-   "p_a": 0.543,
-   "model_pick": "Charles Oliveira",
+   "p_a": 0.54,
+   "model_pick": "Diego Lopes",
    "tier": "Low",
-   "fair_odds_a": -119,
-   "fair_odds_b": 119,
+   "fair_odds_a": -117,
+   "fair_odds_b": 117,
    "market_p_a": 0.572,
    "odds_a": -148.0,
    "odds_b": 124.0,
@@ -109,10 +109,15 @@
      "t": "2026-12-07T05:26Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
-   "edge_a": -0.029,
-   "pick": null,
+   "edge_a": -0.032,
+   "pick": "Diego Lopes",
    "our_pick": null,
    "bet_to": null,
    "stake": null,
@@ -122,18 +127,18 @@
    "posted": null,
    "method": {
     "DEC": 0.308,
-    "KO": 0.43,
-    "SUB": 0.262
+    "KO": 0.431,
+    "SUB": 0.261
    },
    "how": {
     "a": {
-     "DEC": 0.185,
-     "KO": 0.114,
-     "SUB": 0.244
+     "DEC": 0.184,
+     "KO": 0.113,
+     "SUB": 0.243
     },
     "b": {
-     "DEC": 0.123,
-     "KO": 0.316,
+     "DEC": 0.124,
+     "KO": 0.318,
      "SUB": 0.018
     }
    }
@@ -168,11 +173,11 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.451,
-   "p_a": 0.409,
+   "p_a": 0.41,
    "model_pick": "Sergei Pavlovich",
    "tier": "Medium",
-   "fair_odds_a": 145,
-   "fair_odds_b": -145,
+   "fair_odds_a": 144,
+   "fair_odds_b": -144,
    "market_p_a": 0.343,
    "odds_a": 180.0,
    "odds_b": -218.0,
@@ -210,9 +215,14 @@
      "t": "2026-12-07T05:26Z",
      "a": 180.0,
      "b": -218.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": 180.0,
+     "b": -218.0
     }
    ],
-   "edge_a": 0.066,
+   "edge_a": 0.067,
    "pick": "Alex Pereira",
    "our_pick": null,
    "bet_to": null,
@@ -228,13 +238,13 @@
    },
    "how": {
     "a": {
-     "DEC": 0.097,
-     "KO": 0.26,
+     "DEC": 0.098,
+     "KO": 0.261,
      "SUB": 0.051
     },
     "b": {
-     "DEC": 0.144,
-     "KO": 0.38,
+     "DEC": 0.143,
+     "KO": 0.379,
      "SUB": 0.068
     }
    }
@@ -273,11 +283,11 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.747,
-   "p_a": 0.721,
+   "p_a": 0.723,
    "model_pick": "Brandon Moreno",
    "tier": "High",
-   "fair_odds_a": -258,
-   "fair_odds_b": 258,
+   "fair_odds_a": -261,
+   "fair_odds_b": 261,
    "market_p_a": 0.675,
    "odds_a": -238.0,
    "odds_b": 195.0,
@@ -315,12 +325,17 @@
      "t": "2026-12-07T05:26Z",
      "a": -238.0,
      "b": 195.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": -238.0,
+     "b": 195.0
     }
    ],
-   "edge_a": 0.046,
+   "edge_a": 0.048,
    "pick": "Brandon Moreno",
    "our_pick": "Brandon Moreno",
-   "bet_to": -255,
+   "bet_to": -260,
    "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
@@ -331,18 +346,18 @@
    },
    "method": {
     "DEC": 0.612,
-    "KO": 0.217,
+    "KO": 0.216,
     "SUB": 0.171
    },
    "how": {
     "a": {
-     "DEC": 0.438,
-     "KO": 0.131,
+     "DEC": 0.44,
+     "KO": 0.132,
      "SUB": 0.151
     },
     "b": {
-     "DEC": 0.174,
-     "KO": 0.086,
+     "DEC": 0.172,
+     "KO": 0.085,
      "SUB": 0.02
     }
    }
@@ -487,6 +502,11 @@
      "t": "2026-12-07T05:26Z",
      "a": 220.0,
      "b": -270.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": 220.0,
+     "b": -270.0
     }
    ],
    "edge_a": 0.004,
@@ -512,7 +532,7 @@
     "b": {
      "DEC": 0.402,
      "KO": 0.211,
-     "SUB": 0.084
+     "SUB": 0.083
     }
    }
   },
@@ -588,6 +608,11 @@
      "t": "2026-12-07T05:26Z",
      "a": 200.0,
      "b": -245.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": 200.0,
+     "b": -245.0
     }
    ],
    "edge_a": 0.001,
@@ -647,11 +672,11 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.381,
-   "p_a": 0.257,
+   "p_a": 0.258,
    "model_pick": "Cody Haddon",
    "tier": "High",
-   "fair_odds_a": 289,
-   "fair_odds_b": -289,
+   "fair_odds_a": 288,
+   "fair_odds_b": -288,
    "market_p_a": 0.259,
    "odds_a": 270.0,
    "odds_b": -340.0,
@@ -687,6 +712,11 @@
     },
     {
      "t": "2026-12-07T05:26Z",
+     "a": 270.0,
+     "b": -340.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
      "a": 270.0,
      "b": -340.0
     }
@@ -748,11 +778,11 @@
    "debut_a": true,
    "debut_b": false,
    "p_model_a": 0.601,
-   "p_a": 0.772,
+   "p_a": 0.771,
    "model_pick": "Quentin Pasley",
    "tier": "High",
-   "fair_odds_a": -338,
-   "fair_odds_b": 338,
+   "fair_odds_a": -337,
+   "fair_odds_b": 337,
    "market_p_a": 0.745,
    "odds_a": -355.0,
    "odds_b": 275.0,
@@ -790,6 +820,11 @@
      "t": "2026-12-07T05:26Z",
      "a": -355.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": -355.0,
+     "b": 275.0
     }
    ],
    "edge_a": 0.026,
@@ -803,7 +838,7 @@
    "posted": null,
    "method": {
     "DEC": 0.319,
-    "KO": 0.478,
+    "KO": 0.479,
     "SUB": 0.203
    },
    "how": {
@@ -849,11 +884,11 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.493,
-   "p_a": 0.443,
+   "p_a": 0.444,
    "model_pick": "Michelle Montague",
    "tier": "Low",
-   "fair_odds_a": 126,
-   "fair_odds_b": -126,
+   "fair_odds_a": 125,
+   "fair_odds_b": -125,
    "market_p_a": 0.428,
    "odds_a": 124.0,
    "odds_b": -148.0,
@@ -891,9 +926,14 @@
      "t": "2026-12-07T05:26Z",
      "a": 124.0,
      "b": -148.0
+    },
+    {
+     "t": "2026-12-07T20:53Z",
+     "a": 124.0,
+     "b": -148.0
     }
    ],
-   "edge_a": 0.015,
+   "edge_a": 0.016,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -905,16 +945,16 @@
    "method": {
     "DEC": 0.764,
     "KO": 0.123,
-    "SUB": 0.114
+    "SUB": 0.113
    },
    "how": {
     "a": {
-     "DEC": 0.342,
+     "DEC": 0.343,
      "KO": 0.055,
      "SUB": 0.046
     },
     "b": {
-     "DEC": 0.422,
+     "DEC": 0.421,
      "KO": 0.067,
      "SUB": 0.068
     }

@@ -6,10 +6,10 @@
   "model"
  ],
  "coef": [
-  0.4828,
-  0.347
+  0.4536,
+  0.4871
  ],
- "intercept": 0.2694,
+ "intercept": 0.2097,
  "min_picks": 20,
- "trained_on_bouts": 346
+ "trained_on_bouts": 359
 }

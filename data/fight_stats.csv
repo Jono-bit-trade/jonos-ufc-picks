@@ -12601,6 +12601,26 @@ fight_id,date,fighter,opponent,won,kd,sig_landed,sig_att,sig_absorbed,td_landed,
 2026-11-07|Gabriel Lorenço|Thomas Petersen,2026-11-07,Thomas Petersen,Gabriel Lorenço,1,1.0,57.0,80.0,53.0,2.0,2.0,0.0,0.0,1.0,418,887
 2026-11-07|Austin Bashi|Carlos Calderon,2026-11-07,Austin Bashi,Carlos Calderon,1,0.0,2.0,6.0,1.0,1.0,1.0,0.0,0.0,1.0,40,67
 2026-11-07|Austin Bashi|Carlos Calderon,2026-11-07,Carlos Calderon,Austin Bashi,0,0.0,1.0,6.0,2.0,0.0,0.0,1.0,1.0,0.0,0,67
+2026-12-05|Ian Machado Garry|Yaroslav Amosov,2026-12-05,Ian Machado Garry,Yaroslav Amosov,1,0.0,50.0,91.0,16.0,0.0,0.0,8.0,19.0,2.0,20,1128
+2026-12-05|Ian Machado Garry|Yaroslav Amosov,2026-12-05,Yaroslav Amosov,Ian Machado Garry,0,0.0,16.0,70.0,50.0,8.0,19.0,0.0,0.0,0.0,441,1128
+2026-12-05|Levan Chokheli|Islam Dulatov,2026-12-05,Islam Dulatov,Levan Chokheli,0,0.0,40.0,105.0,64.0,0.0,0.0,3.0,3.0,1.0,17,900
+2026-12-05|Levan Chokheli|Islam Dulatov,2026-12-05,Levan Chokheli,Islam Dulatov,1,1.0,64.0,126.0,40.0,3.0,3.0,0.0,0.0,0.0,210,900
+2026-12-05|Mairon Santos|Akbar Abdullaev,2026-12-05,Akbar Abdullaev,Mairon Santos,0,0.0,43.0,73.0,12.0,1.0,2.0,0.0,0.0,0.0,45,344
+2026-12-05|Mairon Santos|Akbar Abdullaev,2026-12-05,Mairon Santos,Akbar Abdullaev,1,1.0,12.0,43.0,43.0,0.0,0.0,1.0,2.0,0.0,10,344
+2026-12-05|Magomed Tuchalov|Ion Cutelaba,2026-12-05,Ion Cutelaba,Magomed Tuchalov,0,0.0,45.0,157.0,34.0,0.0,5.0,3.0,6.0,0.0,114,900
+2026-12-05|Magomed Tuchalov|Ion Cutelaba,2026-12-05,Magomed Tuchalov,Ion Cutelaba,1,0.0,34.0,75.0,45.0,3.0,6.0,0.0,5.0,0.0,109,900
+2026-12-05|Bruno Silva|Jafel Filho,2026-12-05,Bruno Silva,Jafel Filho,0,0.0,5.0,12.0,7.0,1.0,1.0,0.0,1.0,0.0,101,203
+2026-12-05|Bruno Silva|Jafel Filho,2026-12-05,Jafel Filho,Bruno Silva,1,0.0,7.0,18.0,5.0,0.0,1.0,1.0,1.0,2.0,0,203
+2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0,0.0,22.0,41.0,34.0,0.0,0.0,4.0,4.0,1.0,116,543
+2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy,2026-12-05,Uran Satybaldiev,Ivan Gnizditskiy,1,0.0,34.0,73.0,22.0,4.0,4.0,0.0,0.0,0.0,258,543
+2026-12-05|Marco Tulio|JunYong Park,2026-12-05,JunYong Park,Marco Tulio,1,0.0,31.0,69.0,27.0,6.0,8.0,0.0,0.0,1.0,621,900
+2026-12-05|Marco Tulio|JunYong Park,2026-12-05,Marco Tulio,JunYong Park,0,0.0,27.0,66.0,31.0,0.0,0.0,6.0,8.0,0.0,41,900
+2026-12-05|Pavel Andrusca|Mehemmedeli Osmanli,2026-12-05,Mehemmedeli Osmanli,Pavel Andrusca,0,1.0,41.0,101.0,34.0,0.0,3.0,8.0,25.0,1.0,9,900
+2026-12-05|Pavel Andrusca|Mehemmedeli Osmanli,2026-12-05,Pavel Andrusca,Mehemmedeli Osmanli,1,0.0,34.0,78.0,41.0,8.0,25.0,0.0,3.0,0.0,587,900
+2026-12-05|Modestino Rodrigues|Matthieu Letho Duclos,2026-12-05,Matthieu Letho Duclos,Modestino Rodrigues,1,0.0,59.0,119.0,38.0,0.0,3.0,1.0,4.0,0.0,362,900
+2026-12-05|Modestino Rodrigues|Matthieu Letho Duclos,2026-12-05,Modestino Rodrigues,Matthieu Letho Duclos,0,1.0,38.0,122.0,59.0,1.0,4.0,0.0,3.0,3.0,46,900
+2026-12-05|Abdul Hussein|Hecher Sosa,2026-12-05,Abdul Hussein,Hecher Sosa,1,0.0,93.0,183.0,65.0,6.0,13.0,0.0,0.0,0.0,246,900
+2026-12-05|Abdul Hussein|Hecher Sosa,2026-12-05,Hecher Sosa,Abdul Hussein,0,0.0,65.0,192.0,93.0,0.0,0.0,6.0,13.0,0.0,17,900
 2026-11-14|Alatengheili|Juan Diaz,2026-11-14,Alatengheili,Juan Diaz,0,0.0,48.0,160.0,108.0,0.0,2.0,0.0,1.0,0.0,0,900
 2026-11-14|Alatengheili|Juan Diaz,2026-11-14,Juan Diaz,Alatengheili,1,0.0,108.0,240.0,48.0,0.0,1.0,0.0,2.0,0.0,57,900
 2026-11-21|Nikolas Motta|Dom Mar Fan,2026-11-21,Dom Mar Fan,Nikolas Motta,1,0.0,59.0,110.0,14.0,4.0,9.0,0.0,0.0,0.0,361,900
@@ -12609,3 +12629,11 @@ fight_id,date,fighter,opponent,won,kd,sig_landed,sig_att,sig_absorbed,td_landed,
 2026-11-21|Diyar Nurgozhay|Alik Lorenz,2026-11-21,Diyar Nurgozhay,Alik Lorenz,1,1.0,37.0,56.0,18.0,2.0,5.0,0.0,0.0,0.0,171,324
 2026-11-21|Shoaib Yousaf|John Mitchell,2026-11-21,John Mitchell,Shoaib Yousaf,1,1.0,26.0,35.0,16.0,0.0,1.0,0.0,1.0,0.0,46,230
 2026-11-21|Shoaib Yousaf|John Mitchell,2026-11-21,Shoaib Yousaf,John Mitchell,0,0.0,16.0,38.0,26.0,0.0,1.0,0.0,1.0,0.0,13,230
+2026-12-05|Luke Riley|Gabriel Santos,2026-12-05,Gabriel Santos,Luke Riley,0,0.0,52.0,97.0,87.0,4.0,9.0,0.0,0.0,0.0,262,900
+2026-12-05|Luke Riley|Gabriel Santos,2026-12-05,Luke Riley,Gabriel Santos,1,0.0,87.0,167.0,52.0,0.0,0.0,4.0,9.0,0.0,0,900
+2026-12-05|Mateusz Rębecki|Elves Brener,2026-12-05,Elves Brener,Mateusz Rębecki,1,0.0,49.0,79.0,13.0,2.0,2.0,2.0,5.0,1.0,115,541
+2026-12-05|Mateusz Rębecki|Elves Brener,2026-12-05,Mateusz Rębecki,Elves Brener,0,0.0,13.0,28.0,49.0,2.0,5.0,2.0,2.0,0.0,272,541
+2026-12-05|Anvarbek Daniyalbekov|Robert Bryczek,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,1,0.0,83.0,143.0,15.0,3.0,7.0,1.0,3.0,0.0,591,900
+2026-12-05|Anvarbek Daniyalbekov|Robert Bryczek,2026-12-05,Robert Bryczek,Anvarbek Daniyalbekov,0,0.0,15.0,52.0,83.0,1.0,3.0,3.0,7.0,0.0,24,900
+2026-12-05|Israel Adesanya|Roman Kopylov,2026-12-05,Israel Adesanya,Roman Kopylov,0,0.0,114.0,202.0,76.0,0.0,0.0,5.0,6.0,0.0,0,1500
+2026-12-05|Israel Adesanya|Roman Kopylov,2026-12-05,Roman Kopylov,Israel Adesanya,1,0.0,76.0,159.0,114.0,5.0,6.0,0.0,0.0,0.0,112,1500
