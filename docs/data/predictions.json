@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:47Z",
+ "updated": "2026-12-07T01:29Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -48,11 +48,11 @@
    "record_b": "28-8-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.25,
-    "handle_b": 0.75,
+    "handle_a": 0.23,
+    "handle_b": 0.77,
     "bets_a": 0.52,
     "bets_b": 0.48,
-    "at": "2026-12-06T21:46Z"
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -99,6 +99,11 @@
      "t": "2026-12-06T21:47Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": -148.0,
+     "b": 124.0
     }
    ],
    "edge_a": -0.029,
@@ -143,7 +148,7 @@
     "handle_b": 0.79,
     "bets_a": 0.5,
     "bets_b": 0.5,
-    "at": "2026-12-06T21:46Z"
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Heavyweight",
@@ -190,6 +195,11 @@
      "t": "2026-12-06T21:47Z",
      "a": 180.0,
      "b": -218.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": 180.0,
+     "b": -218.0
     }
    ],
    "edge_a": 0.066,
@@ -232,14 +242,14 @@
    "splits": {
     "handle_a": 0.95,
     "handle_b": 0.05,
-    "bets_a": 0.54,
-    "bets_b": 0.46,
-    "at": "2026-12-06T21:46Z"
+    "bets_a": 0.56,
+    "bets_b": 0.44,
+    "at": "2026-12-07T01:28Z"
    },
    "why": [
     "Our chance 72% vs the line's 68% (4 points of value)",
     "Rated 151 points higher",
-    "Bigger bettors on him: 95% of DraftKings money from 54% of bets"
+    "Bigger bettors on him: 95% of DraftKings money from 56% of bets"
    ],
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -283,6 +293,11 @@
     },
     {
      "t": "2026-12-06T21:47Z",
+     "a": -238.0,
+     "b": 195.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
      "a": -238.0,
      "b": 195.0
     }
@@ -398,9 +413,9 @@
    "splits": {
     "handle_a": 0.01,
     "handle_b": 0.99,
-    "bets_a": 0.17,
-    "bets_b": 0.83,
-    "at": "2026-12-06T21:46Z"
+    "bets_a": 0.13,
+    "bets_b": 0.87,
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -447,6 +462,11 @@
      "t": "2026-12-06T21:47Z",
      "a": 225.0,
      "b": -278.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": 225.0,
+     "b": -278.0
     }
    ],
    "edge_a": 0.004,
@@ -489,9 +509,9 @@
    "splits": {
     "handle_a": 0.72,
     "handle_b": 0.28,
-    "bets_a": 0.5,
-    "bets_b": 0.5,
-    "at": "2026-12-06T21:46Z"
+    "bets_a": 0.4,
+    "bets_b": 0.6,
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -506,16 +526,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.4,
-   "p_a": 0.333,
+   "p_a": 0.326,
    "model_pick": "Chris Padilla",
    "tier": "Medium",
-   "fair_odds_a": 201,
-   "fair_odds_b": -201,
-   "market_p_a": 0.331,
-   "odds_a": 190.0,
-   "odds_b": -230.0,
-   "best_a": 190.0,
-   "best_b": -230.0,
+   "fair_odds_a": 206,
+   "fair_odds_b": -206,
+   "market_p_a": 0.325,
+   "odds_a": 195.0,
+   "odds_b": -238.0,
+   "best_a": 195.0,
+   "best_b": -238.0,
    "open_a": 185.0,
    "open_b": -225.0,
    "books": 1.0,
@@ -524,8 +544,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 190.0,
-     "b": -230.0
+     "a": 195.0,
+     "b": -238.0
     }
    ],
    "line_history": [
@@ -538,6 +558,11 @@
      "t": "2026-12-06T21:47Z",
      "a": 190.0,
      "b": -230.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": 195.0,
+     "b": -238.0
     }
    ],
    "edge_a": 0.002,
@@ -551,19 +576,19 @@
    "posted": null,
    "method": {
     "DEC": 0.44,
-    "KO": 0.384,
-    "SUB": 0.176
+    "KO": 0.385,
+    "SUB": 0.175
    },
    "how": {
     "a": {
-     "DEC": 0.167,
-     "KO": 0.096,
-     "SUB": 0.07
+     "DEC": 0.164,
+     "KO": 0.094,
+     "SUB": 0.069
     },
     "b": {
-     "DEC": 0.274,
-     "KO": 0.288,
-     "SUB": 0.106
+     "DEC": 0.276,
+     "KO": 0.291,
+     "SUB": 0.107
     }
    }
   },
@@ -582,7 +607,7 @@
     "handle_b": 1.0,
     "bets_a": 0.0,
     "bets_b": 1.0,
-    "at": "2026-12-06T21:46Z"
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -629,6 +654,11 @@
      "t": "2026-12-06T21:47Z",
      "a": 270.0,
      "b": -340.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": 270.0,
+     "b": -340.0
     }
    ],
    "edge_a": -0.002,
@@ -673,7 +703,7 @@
     "handle_b": 0.0,
     "bets_a": 1.0,
     "bets_b": 0.0,
-    "at": "2026-12-06T21:46Z"
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -720,6 +750,11 @@
      "t": "2026-12-06T21:47Z",
      "a": -355.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": -355.0,
+     "b": 275.0
     }
    ],
    "edge_a": 0.026,
@@ -760,11 +795,11 @@
    "record_b": "8-0-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.0,
-    "handle_b": 1.0,
-    "bets_a": 0.0,
-    "bets_b": 1.0,
-    "at": "2026-12-06T21:46Z"
+    "handle_a": 0.01,
+    "handle_b": 0.99,
+    "bets_a": 0.33,
+    "bets_b": 0.67,
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Women's Bantamweight",
@@ -811,6 +846,11 @@
      "t": "2026-12-06T21:47Z",
      "a": 130.0,
      "b": -155.0
+    },
+    {
+     "t": "2026-12-07T01:29Z",
+     "a": 130.0,
+     "b": -155.0
     }
    ],
    "edge_a": 0.015,
@@ -851,11 +891,11 @@
    "record_b": "9-1-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.63,
-    "handle_b": 0.37,
-    "bets_a": 0.6,
-    "bets_b": 0.4,
-    "at": "2026-12-06T21:46Z"
+    "handle_a": 0.27,
+    "handle_b": 0.73,
+    "bets_a": 0.56,
+    "bets_b": 0.44,
+    "at": "2026-12-07T01:28Z"
    },
    "why": [],
    "weight_class": "Flyweight",

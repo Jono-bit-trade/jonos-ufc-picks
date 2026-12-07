@@ -8,8 +8,8 @@
  },
  "details": "C. Oliveira -148",
  "overUnder": 2.5,
- "overOdds": 110.0,
- "underOdds": -140.0,
+ "overOdds": -110.0,
+ "underOdds": -120.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
@@ -163,20 +163,20 @@
  },
  "current": {
   "over": {
-   "value": 2.1,
-   "displayValue": "11/10",
-   "alternateDisplayValue": "+110",
-   "decimal": 2.1,
-   "fraction": "11/10",
-   "american": "+110"
+   "value": 1.9,
+   "displayValue": "10/11",
+   "alternateDisplayValue": "-110",
+   "decimal": 1.9,
+   "fraction": "10/11",
+   "american": "-110"
   },
   "under": {
-   "value": 1.71,
-   "displayValue": "5/7",
-   "alternateDisplayValue": "-140",
-   "decimal": 1.71,
-   "fraction": "5/7",
-   "american": "-140"
+   "value": 1.83,
+   "displayValue": "5/6",
+   "alternateDisplayValue": "-120",
+   "decimal": 1.83,
+   "fraction": "5/6",
+   "american": "-120"
   },
   "total": {
    "alternateDisplayValue": "2.5",
