@@ -8,14 +8,28 @@
  },
  "details": "C. Oliveira -142",
  "overUnder": 2.5,
+ "spread": -5.5,
  "overOdds": -110.0,
  "underOdds": -120.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
   "moneyLine": 120,
+  "spreadOdds": -115.0,
   "open": {
    "favorite": false,
+   "pointSpread": {
+    "alternateDisplayValue": "+5.5",
+    "american": "+5.5"
+   },
+   "spread": {
+    "value": 1.86,
+    "displayValue": "20/23",
+    "alternateDisplayValue": "-115",
+    "decimal": 1.86,
+    "fraction": "20/23",
+    "american": "-115"
+   },
    "moneyLine": {
     "value": 2.5,
     "displayValue": "6/4",
@@ -23,9 +37,47 @@
     "decimal": 2.5,
     "fraction": "6/4",
     "american": "+150"
+   },
+   "victoryMethod": {
+    "koTkoDq": {
+     "value": 3.75,
+     "displayValue": "11/4",
+     "alternateDisplayValue": "+275",
+     "decimal": 3.75,
+     "fraction": "11/4",
+     "american": "+275"
+    },
+    "submission": {
+     "value": 9.0,
+     "displayValue": "8/1",
+     "alternateDisplayValue": "+800",
+     "decimal": 9.0,
+     "fraction": "8/1",
+     "american": "+800"
+    },
+    "points": {
+     "value": 7.5,
+     "displayValue": "13/2",
+     "alternateDisplayValue": "+650",
+     "decimal": 7.5,
+     "fraction": "13/2",
+     "american": "+650"
+    }
    }
   },
   "current": {
+   "pointSpread": {
+    "alternateDisplayValue": "+5.5",
+    "american": "+5.5"
+   },
+   "spread": {
+    "value": 1.86,
+    "displayValue": "20/23",
+    "alternateDisplayValue": "-115",
+    "decimal": 1.86,
+    "fraction": "20/23",
+    "american": "-115"
+   },
    "moneyLine": {
     "value": 2.2,
     "displayValue": "6/5",
@@ -33,6 +85,32 @@
     "decimal": 2.2,
     "fraction": "6/5",
     "american": "+120"
+   },
+   "victoryMethod": {
+    "koTkoDq": {
+     "value": 3.75,
+     "displayValue": "11/4",
+     "alternateDisplayValue": "+275",
+     "decimal": 3.75,
+     "fraction": "11/4",
+     "american": "+275"
+    },
+    "submission": {
+     "value": 9.0,
+     "displayValue": "8/1",
+     "alternateDisplayValue": "+800",
+     "decimal": 9.0,
+     "fraction": "8/1",
+     "american": "+800"
+    },
+    "points": {
+     "value": 7.5,
+     "displayValue": "13/2",
+     "alternateDisplayValue": "+650",
+     "decimal": 7.5,
+     "fraction": "13/2",
+     "american": "+650"
+    }
    }
   },
   "athlete": {
@@ -43,8 +121,21 @@
   "favorite": true,
   "underdog": false,
   "moneyLine": -142,
+  "spreadOdds": -115.0,
   "open": {
-   "favorite": false,
+   "favorite": true,
+   "pointSpread": {
+    "alternateDisplayValue": "-5.5",
+    "american": "-5.5"
+   },
+   "spread": {
+    "value": 1.86,
+    "displayValue": "20/23",
+    "alternateDisplayValue": "-115",
+    "decimal": 1.86,
+    "fraction": "20/23",
+    "american": "-115"
+   },
    "moneyLine": {
     "value": 1.55,
     "displayValue": "5/9",
@@ -52,9 +143,47 @@
     "decimal": 1.55,
     "fraction": "5/9",
     "american": "-180"
+   },
+   "victoryMethod": {
+    "koTkoDq": {
+     "value": 4.3,
+     "displayValue": "33/10",
+     "alternateDisplayValue": "+330",
+     "decimal": 4.3,
+     "fraction": "33/10",
+     "american": "+330"
+    },
+    "submission": {
+     "value": 4.3,
+     "displayValue": "33/10",
+     "alternateDisplayValue": "+330",
+     "decimal": 4.3,
+     "fraction": "33/10",
+     "american": "+330"
+    },
+    "points": {
+     "value": 5.0,
+     "displayValue": "4/1",
+     "alternateDisplayValue": "+400",
+     "decimal": 5.0,
+     "fraction": "4/1",
+     "american": "+400"
+    }
    }
   },
   "current": {
+   "pointSpread": {
+    "alternateDisplayValue": "-5.5",
+    "american": "-5.5"
+   },
+   "spread": {
+    "value": 1.86,
+    "displayValue": "20/23",
+    "alternateDisplayValue": "-115",
+    "decimal": 1.86,
+    "fraction": "20/23",
+    "american": "-115"
+   },
    "moneyLine": {
     "value": 1.7,
     "displayValue": "50/71",
@@ -62,6 +191,32 @@
     "decimal": 1.7,
     "fraction": "50/71",
     "american": "-142"
+   },
+   "victoryMethod": {
+    "koTkoDq": {
+     "value": 4.3,
+     "displayValue": "33/10",
+     "alternateDisplayValue": "+330",
+     "decimal": 4.3,
+     "fraction": "33/10",
+     "american": "+330"
+    },
+    "submission": {
+     "value": 4.3,
+     "displayValue": "33/10",
+     "alternateDisplayValue": "+330",
+     "decimal": 4.3,
+     "fraction": "33/10",
+     "american": "+330"
+    },
+    "points": {
+     "value": 5.0,
+     "displayValue": "4/1",
+     "alternateDisplayValue": "+400",
+     "decimal": 5.0,
+     "fraction": "4/1",
+     "american": "+400"
+    }
    }
   },
   "athlete": {
@@ -135,6 +290,84 @@
    "shortText": "Game",
    "isExternal": true,
    "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "homeMovKoTkoDq",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284004%25232398410465_13L9034Q11Q22",
+   "text": "Home KOTKODQ Victory Method",
+   "shortText": "Home KOTKODQ Victory Method",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "awayMovKoTkoDq",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284004%25232398410477_13L9034Q13Q24",
+   "text": "Away KOTKODQ Victory Method",
+   "shortText": "Away KOTKODQ Victory Method",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "homeMovSubmission",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284005%25232398410467_13L9034Q11Q22",
+   "text": "Home Submission Victory Method",
+   "shortText": "Home Submission Victory Method",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "awayMovSubmission",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284005%25232398410473_13L9034Q13Q24",
+   "text": "Away Submission Victory Method",
+   "shortText": "Away Submission Victory Method",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "homeMovPoints",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284006%25232398410469_13L9034Q11Q22",
+   "text": "Home Points Victory Method",
+   "shortText": "Home Points Victory Method",
+   "isExternal": true,
+   "isPremium": false
+  },
+  {
+   "language": "en-US",
+   "rel": [
+    "awayMovPoints",
+    "desktop",
+    "bets"
+   ],
+   "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34773767%3Foutcomes%3D0QA396284006%25232398410471_13L9034Q13Q24",
+   "text": "Away Points Victory Method",
+   "shortText": "Away Points Victory Method",
+   "isExternal": true,
+   "isPremium": false
   }
  ],
  "moneylineWinner": false,
@@ -182,5 +415,8 @@
    "alternateDisplayValue": "2.5",
    "american": "2.5"
   }
+ },
+ "propBets": {
+  "$ref": "http://sports.core.api.espn.com/v2/sports/mma/leagues/ufc/events/600061401/competitions/401913649/odds/100/propBets?lang=en&region=us"
  }
 }

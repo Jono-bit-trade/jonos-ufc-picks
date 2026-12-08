@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:33Z",
+ "updated": "2026-12-08T15:27Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -52,7 +52,7 @@
     "handle_b": 0.72,
     "bets_a": 0.5,
     "bets_b": 0.5,
-    "at": "2026-12-08T06:33Z"
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -124,6 +124,11 @@
      "t": "2026-12-08T06:33Z",
      "a": -142.0,
      "b": 120.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -142.0,
+     "b": 120.0
     }
    ],
    "edge_a": -0.029,
@@ -166,9 +171,9 @@
    "splits": {
     "handle_a": 0.35,
     "handle_b": 0.65,
-    "bets_a": 0.53,
-    "bets_b": 0.47,
-    "at": "2026-12-08T06:33Z"
+    "bets_a": 0.52,
+    "bets_b": 0.48,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Heavyweight",
@@ -183,16 +188,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.451,
-   "p_a": 0.41,
+   "p_a": 0.424,
    "model_pick": "Sergei Pavlovich",
-   "tier": "Medium",
-   "fair_odds_a": 144,
-   "fair_odds_b": -144,
-   "market_p_a": 0.343,
-   "odds_a": 180.0,
-   "odds_b": -218.0,
-   "best_a": 180.0,
-   "best_b": -218.0,
+   "tier": "Low",
+   "fair_odds_a": 136,
+   "fair_odds_b": -136,
+   "market_p_a": 0.363,
+   "odds_a": 164.0,
+   "odds_b": -198.0,
+   "best_a": 164.0,
+   "best_b": -198.0,
    "open_a": 114.0,
    "open_b": -135.0,
    "books": 1.0,
@@ -201,8 +206,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 180.0,
-     "b": -218.0
+     "a": 164.0,
+     "b": -198.0
     }
    ],
    "line_history": [
@@ -240,9 +245,14 @@
      "t": "2026-12-08T06:33Z",
      "a": 180.0,
      "b": -218.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 164.0,
+     "b": -198.0
     }
    ],
-   "edge_a": 0.067,
+   "edge_a": 0.061,
    "pick": "Alex Pereira",
    "our_pick": null,
    "bet_to": null,
@@ -258,14 +268,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.098,
-     "KO": 0.261,
-     "SUB": 0.051
+     "DEC": 0.101,
+     "KO": 0.27,
+     "SUB": 0.053
     },
     "b": {
-     "DEC": 0.143,
-     "KO": 0.379,
-     "SUB": 0.068
+     "DEC": 0.14,
+     "KO": 0.37,
+     "SUB": 0.066
     }
    }
   },
@@ -284,7 +294,7 @@
     "handle_b": 0.1,
     "bets_a": 0.55,
     "bets_b": 0.45,
-    "at": "2026-12-08T06:33Z"
+    "at": "2026-12-08T15:26Z"
    },
    "why": [
     "Our chance 72% vs the line's 68% (4 points of value)",
@@ -360,6 +370,11 @@
      "t": "2026-12-08T06:33Z",
      "a": -238.0,
      "b": 195.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -238.0,
+     "b": 195.0
     }
    ],
    "edge_a": 0.048,
@@ -403,11 +418,11 @@
    "record_b": "21-10-0",
    "experts": null,
    "splits": {
-    "handle_a": 1.0,
-    "handle_b": 0.0,
-    "bets_a": 0.83,
-    "bets_b": 0.17,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.99,
+    "handle_b": 0.01,
+    "bets_a": 0.86,
+    "bets_b": 0.14,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Catch Weight",
@@ -454,6 +469,11 @@
      "t": "2026-12-08T06:33Z",
      "a": -245.0,
      "b": 200.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -245.0,
+     "b": 200.0
     }
    ],
    "edge_a": 0.029,
@@ -494,11 +514,11 @@
    "record_b": "9-2-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.76,
-    "handle_b": 0.24,
-    "bets_a": 0.88,
-    "bets_b": 0.13,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.77,
+    "handle_b": 0.23,
+    "bets_a": 0.92,
+    "bets_b": 0.08,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -513,16 +533,16 @@
    "debut_a": false,
    "debut_b": true,
    "p_model_a": 0.795,
-   "p_a": 0.915,
+   "p_a": 0.918,
    "model_pick": "Damian Pinas",
    "tier": "High",
-   "fair_odds_a": -1074,
-   "fair_odds_b": 1074,
-   "market_p_a": 0.852,
-   "odds_a": -800.0,
-   "odds_b": 550.0,
-   "best_a": -800.0,
-   "best_b": 550.0,
+   "fair_odds_a": -1123,
+   "fair_odds_b": 1123,
+   "market_p_a": 0.858,
+   "odds_a": -850.0,
+   "odds_b": 575.0,
+   "best_a": -850.0,
+   "best_b": 575.0,
    "open_a": -800.0,
    "open_b": 550.0,
    "books": 1.0,
@@ -531,8 +551,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -800.0,
-     "b": 550.0
+     "a": -850.0,
+     "b": 575.0
     }
    ],
    "line_history": [
@@ -545,9 +565,14 @@
      "t": "2026-12-08T06:33Z",
      "a": -800.0,
      "b": 550.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -850.0,
+     "b": 575.0
     }
    ],
-   "edge_a": 0.062,
+   "edge_a": 0.06,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -557,20 +582,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.259,
-    "KO": 0.624,
-    "SUB": 0.118
+    "DEC": 0.258,
+    "KO": 0.625,
+    "SUB": 0.117
    },
    "how": {
     "a": {
-     "DEC": 0.229,
-     "KO": 0.587,
-     "SUB": 0.098
+     "DEC": 0.23,
+     "KO": 0.59,
+     "SUB": 0.099
     },
     "b": {
-     "DEC": 0.03,
-     "KO": 0.036,
-     "SUB": 0.019
+     "DEC": 0.029,
+     "KO": 0.035,
+     "SUB": 0.018
     }
    }
   },
@@ -585,11 +610,11 @@
    "record_b": "10-2-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.17,
-    "handle_b": 0.83,
+    "handle_a": 0.18,
+    "handle_b": 0.82,
     "bets_a": 0.11,
     "bets_b": 0.89,
-    "at": "2026-12-08T06:33Z"
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -604,16 +629,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.428,
-   "p_a": 0.304,
+   "p_a": 0.299,
    "model_pick": "Ethyn Ewing",
-   "tier": "Medium",
-   "fair_odds_a": 229,
-   "fair_odds_b": -229,
-   "market_p_a": 0.3,
-   "odds_a": 220.0,
-   "odds_b": -270.0,
-   "best_a": 220.0,
-   "best_b": -270.0,
+   "tier": "High",
+   "fair_odds_a": 234,
+   "fair_odds_b": -234,
+   "market_p_a": 0.295,
+   "odds_a": 225.0,
+   "odds_b": -278.0,
+   "best_a": 225.0,
+   "best_b": -278.0,
    "open_a": 225.0,
    "open_b": -278.0,
    "books": 1.0,
@@ -622,8 +647,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 220.0,
-     "b": -270.0
+     "a": 225.0,
+     "b": -278.0
     }
    ],
    "line_history": [
@@ -661,6 +686,11 @@
      "t": "2026-12-08T06:33Z",
      "a": 220.0,
      "b": -270.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 225.0,
+     "b": -278.0
     }
    ],
    "edge_a": 0.004,
@@ -679,14 +709,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.182,
-     "KO": 0.076,
-     "SUB": 0.046
+     "DEC": 0.179,
+     "KO": 0.075,
+     "SUB": 0.045
     },
     "b": {
-     "DEC": 0.402,
-     "KO": 0.211,
-     "SUB": 0.083
+     "DEC": 0.405,
+     "KO": 0.212,
+     "SUB": 0.084
     }
    }
   },
@@ -703,9 +733,9 @@
    "splits": {
     "handle_a": 0.13,
     "handle_b": 0.87,
-    "bets_a": 0.28,
-    "bets_b": 0.72,
-    "at": "2026-12-08T06:33Z"
+    "bets_a": 0.24,
+    "bets_b": 0.76,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -777,6 +807,11 @@
      "t": "2026-12-08T06:33Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
    "edge_a": 0.003,
@@ -817,11 +852,11 @@
    "record_b": "9-1-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.06,
-    "handle_b": 0.94,
-    "bets_a": 0.08,
-    "bets_b": 0.92,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.15,
+    "handle_b": 0.85,
+    "bets_a": 0.09,
+    "bets_b": 0.91,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -893,6 +928,11 @@
      "t": "2026-12-08T06:33Z",
      "a": 270.0,
      "b": -340.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 270.0,
+     "b": -340.0
     }
    ],
    "edge_a": -0.002,
@@ -935,9 +975,9 @@
    "splits": {
     "handle_a": 1.0,
     "handle_b": 0.0,
-    "bets_a": 0.96,
-    "bets_b": 0.04,
-    "at": "2026-12-08T06:33Z"
+    "bets_a": 0.97,
+    "bets_b": 0.03,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -1009,6 +1049,11 @@
      "t": "2026-12-08T06:33Z",
      "a": -345.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -345.0,
+     "b": 275.0
     }
    ],
    "edge_a": 0.026,
@@ -1049,11 +1094,11 @@
    "record_b": "8-0-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.02,
-    "handle_b": 0.98,
-    "bets_a": 0.22,
-    "bets_b": 0.78,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.16,
+    "handle_b": 0.84,
+    "bets_a": 0.29,
+    "bets_b": 0.71,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Women's Bantamweight",
@@ -1125,6 +1170,11 @@
      "t": "2026-12-08T06:33Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "edge_a": 0.015,
@@ -1165,11 +1215,11 @@
    "record_b": "10-5-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.11,
-    "handle_b": 0.89,
-    "bets_a": 0.56,
-    "bets_b": 0.44,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.21,
+    "handle_b": 0.79,
+    "bets_a": 0.6,
+    "bets_b": 0.4,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Featherweight",
@@ -1184,15 +1234,15 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.416,
-   "p_a": 0.617,
+   "p_a": 0.615,
    "model_pick": "Malcolm Wellmaker",
    "tier": "Medium",
-   "fair_odds_a": -161,
-   "fair_odds_b": 161,
-   "market_p_a": 0.609,
-   "odds_a": -175.0,
+   "fair_odds_a": -160,
+   "fair_odds_b": 160,
+   "market_p_a": 0.607,
+   "odds_a": -170.0,
    "odds_b": 145.0,
-   "best_a": -175.0,
+   "best_a": -170.0,
    "best_b": 145.0,
    "open_a": -175.0,
    "open_b": 145.0,
@@ -1202,7 +1252,7 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -175.0,
+     "a": -170.0,
      "b": 145.0
     }
    ],
@@ -1210,6 +1260,11 @@
     {
      "t": "2026-12-08T06:33Z",
      "a": -175.0,
+     "b": 145.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": -170.0,
      "b": 145.0
     }
    ],
@@ -1229,13 +1284,13 @@
    },
    "how": {
     "a": {
-     "DEC": 0.254,
-     "KO": 0.248,
-     "SUB": 0.115
+     "DEC": 0.253,
+     "KO": 0.247,
+     "SUB": 0.114
     },
     "b": {
-     "DEC": 0.143,
-     "KO": 0.16,
+     "DEC": 0.144,
+     "KO": 0.161,
      "SUB": 0.08
     }
    }
@@ -1251,15 +1306,14 @@
    "record_b": "8-1-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.01,
-    "handle_b": 0.99,
-    "bets_a": 0.25,
-    "bets_b": 0.75,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.0,
+    "handle_b": 1.0,
+    "bets_a": 0.13,
+    "bets_b": 0.88,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [
-    "Our chance 71% vs the line's 68% (3 points of value)",
-    "Bigger bettors on him: 99% of DraftKings money from 75% of bets"
+    "Our chance 71% vs the line's 68% (3 points of value)"
    ],
    "weight_class": "Women's Strawweight",
    "rounds": 3,
@@ -1305,6 +1359,11 @@
      "t": "2026-12-08T06:33Z",
      "a": 200.0,
      "b": -245.0
+    },
+    {
+     "t": "2026-12-08T15:27Z",
+     "a": 200.0,
+     "b": -245.0
     }
    ],
    "edge_a": -0.033,
@@ -1348,11 +1407,11 @@
    "record_b": "9-1-0",
    "experts": null,
    "splits": {
-    "handle_a": 0.29,
-    "handle_b": 0.71,
-    "bets_a": 0.62,
-    "bets_b": 0.38,
-    "at": "2026-12-08T06:33Z"
+    "handle_a": 0.3,
+    "handle_b": 0.7,
+    "bets_a": 0.69,
+    "bets_b": 0.31,
+    "at": "2026-12-08T15:26Z"
    },
    "why": [],
    "weight_class": "Flyweight",
