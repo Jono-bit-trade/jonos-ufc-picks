@@ -499,8 +499,8 @@
     {
      "id": "401936140",
      "uid": "s:3301~l:3321~e:600061401~c:401936140",
-     "date": "2026-12-12T21:00Z",
-     "endDate": "2026-12-12T21:00Z",
+     "date": "2026-12-12T22:00Z",
+     "endDate": "2026-12-12T22:00Z",
      "type": {
       "id": "956",
       "abbreviation": "Flyweight"
@@ -586,8 +586,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 4:00 PM EST",
-       "shortDetail": "12/12 - 4:00 PM EST"
+       "detail": "Sat, December 12th at 5:00 PM EST",
+       "shortDetail": "12/12 - 5:00 PM EST"
       }
      },
      "broadcasts": [
@@ -603,7 +603,135 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T21:00Z",
+     "startDate": "2026-12-12T22:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401938971",
+     "uid": "s:3301~l:3321~e:600061401~c:401938971",
+     "date": "2026-12-12T22:00Z",
+     "endDate": "2026-12-12T22:00Z",
+     "type": {
+      "id": "1006",
+      "abbreviation": "W Strawweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "5060",
+      "fullName": "T-Mobile Arena",
+      "address": {
+       "city": "Las Vegas",
+       "state": "NV",
+       "address1": "3780 South Las Vegas Boulevard",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "3115931",
+       "uid": "s:3301~a:3115931",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Angela Hill",
+        "displayName": "Angela Hill",
+        "shortName": "A. Hill",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "19-16-0"
+        }
+       ]
+      },
+      {
+       "id": "5157674",
+       "uid": "s:3301~a:5157674",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Shanelle Dyer",
+        "displayName": "Shanelle Dyer",
+        "shortName": "S. Dyer",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+         "alt": "England",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "8-1-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 12th at 5:00 PM EST",
+       "shortDetail": "12/12 - 5:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2026-12-12T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -627,8 +755,8 @@
     {
      "id": "401936998",
      "uid": "s:3301~l:3321~e:600061401~c:401936998",
-     "date": "2026-12-12T21:00Z",
-     "endDate": "2026-12-12T21:00Z",
+     "date": "2026-12-12T22:00Z",
+     "endDate": "2026-12-12T22:00Z",
      "type": {
       "id": "1003",
       "abbreviation": "W Bantamweight"
@@ -714,8 +842,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 4:00 PM EST",
-       "shortDetail": "12/12 - 4:00 PM EST"
+       "detail": "Sat, December 12th at 5:00 PM EST",
+       "shortDetail": "12/12 - 5:00 PM EST"
       }
      },
      "broadcasts": [
@@ -731,7 +859,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T21:00Z",
+     "startDate": "2026-12-12T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -755,8 +883,8 @@
     {
      "id": "401930356",
      "uid": "s:3301~l:3321~e:600061401~c:401930356",
-     "date": "2026-12-12T23:00Z",
-     "endDate": "2026-12-12T23:00Z",
+     "date": "2026-12-13T00:00Z",
+     "endDate": "2026-12-13T00:00Z",
      "type": {
       "id": "990",
       "abbreviation": "Light Heavyweight"
@@ -842,8 +970,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 6:00 PM EST",
-       "shortDetail": "12/12 - 6:00 PM EST"
+       "detail": "Sat, December 12th at 7:00 PM EST",
+       "shortDetail": "12/12 - 7:00 PM EST"
       }
      },
      "broadcasts": [
@@ -859,7 +987,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T23:00Z",
+     "startDate": "2026-12-13T00:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -883,8 +1011,8 @@
     {
      "id": "401937588",
      "uid": "s:3301~l:3321~e:600061401~c:401937588",
-     "date": "2026-12-12T23:00Z",
-     "endDate": "2026-12-12T23:00Z",
+     "date": "2026-12-13T00:00Z",
+     "endDate": "2026-12-13T00:00Z",
      "type": {
       "id": "970",
       "abbreviation": "Bantamweight"
@@ -970,8 +1098,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 6:00 PM EST",
-       "shortDetail": "12/12 - 6:00 PM EST"
+       "detail": "Sat, December 12th at 7:00 PM EST",
+       "shortDetail": "12/12 - 7:00 PM EST"
       }
      },
      "broadcasts": [
@@ -987,7 +1115,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T23:00Z",
+     "startDate": "2026-12-13T00:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1011,8 +1139,8 @@
     {
      "id": "401937587",
      "uid": "s:3301~l:3321~e:600061401~c:401937587",
-     "date": "2026-12-12T23:00Z",
-     "endDate": "2026-12-12T23:00Z",
+     "date": "2026-12-13T00:00Z",
+     "endDate": "2026-12-13T00:00Z",
      "type": {
       "id": "986",
       "abbreviation": "Lightweight"
@@ -1098,8 +1226,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 6:00 PM EST",
-       "shortDetail": "12/12 - 6:00 PM EST"
+       "detail": "Sat, December 12th at 7:00 PM EST",
+       "shortDetail": "12/12 - 7:00 PM EST"
       }
      },
      "broadcasts": [
@@ -1115,7 +1243,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T23:00Z",
+     "startDate": "2026-12-13T00:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1139,8 +1267,8 @@
     {
      "id": "401936138",
      "uid": "s:3301~l:3321~e:600061401~c:401936138",
-     "date": "2026-12-12T23:00Z",
-     "endDate": "2026-12-12T23:00Z",
+     "date": "2026-12-13T00:00Z",
+     "endDate": "2026-12-13T00:00Z",
      "type": {
       "id": "970",
       "abbreviation": "Bantamweight"
@@ -1226,8 +1354,8 @@
        "state": "pre",
        "completed": false,
        "description": "Scheduled",
-       "detail": "Sat, December 12th at 6:00 PM EST",
-       "shortDetail": "12/12 - 6:00 PM EST"
+       "detail": "Sat, December 12th at 7:00 PM EST",
+       "shortDetail": "12/12 - 7:00 PM EST"
       }
      },
      "broadcasts": [
@@ -1243,7 +1371,7 @@
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T23:00Z",
+     "startDate": "2026-12-13T00:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1312,7 +1440,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "7-1-0"
+         "summary": "9-2-0"
         }
        ]
       },
@@ -1340,6 +1468,134 @@
          "abbreviation": "TOT",
          "type": "total",
          "summary": "11-1-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 12th at 9:00 PM EST",
+       "shortDetail": "12/12 - 9:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2026-12-13T02:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401938585",
+     "uid": "s:3301~l:3321~e:600061401~c:401938585",
+     "date": "2026-12-13T02:00Z",
+     "endDate": "2026-12-13T02:00Z",
+     "type": {
+      "id": "1002",
+      "abbreviation": "Catch Weight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "5060",
+      "fullName": "T-Mobile Arena",
+      "address": {
+       "city": "Las Vegas",
+       "state": "NV",
+       "address1": "3780 South Las Vegas Boulevard",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "2502364",
+       "uid": "s:3301~a:2502364",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "King Green",
+        "displayName": "King Green",
+        "shortName": "K. Green",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "36-18-1"
+        }
+       ]
+      },
+      {
+       "id": "3894823",
+       "uid": "s:3301~a:3894823",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Jared Gordon",
+        "displayName": "Jared Gordon",
+        "shortName": "J. Gordon",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "21-10-0"
         }
        ]
       }
