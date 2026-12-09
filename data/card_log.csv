@@ -47,12 +47,12 @@ key,date,event,a,b,first_seen,last_seen,wc_first,wc_last,record_a,record_b
 2026-11-21|brianortega|danhooker,2026-11-21,UFC Fight Night: Procházka vs. Stirling,Dan Hooker,Brian Ortega,2026-10-26T02:33Z,2026-11-21T03:58Z,Lightweight,Lightweight,24-15-0,16-5-0
 2026-11-21|aljamainsterling|kevinvallejos,2026-11-21,UFC Fight Night: Procházka vs. Stirling,Aljamain Sterling,Kevin Vallejos,2026-10-26T02:33Z,2026-11-21T03:58Z,Featherweight,Featherweight,26-5-0,18-1-0
 2026-11-21|jiriprochazka|navajostirling,2026-11-21,UFC Fight Night: Procházka vs. Stirling,Jiří Procházka,Navajo Stirling,2026-10-26T02:33Z,2026-11-21T03:58Z,Light Heavyweight,Light Heavyweight,32-6-1,11-0-0
-2026-12-12|juniortafa|quentinpasley,2026-12-12,UFC 335: Oliveira vs. Lopes,Quentin Pasley,Junior Tafa,2026-10-26T02:33Z,2026-12-09T00:38Z,Light Heavyweight,Light Heavyweight,4-0-0,7-6-0
+2026-12-12|juniortafa|quentinpasley,2026-12-12,UFC 335: Oliveira vs. Lopes,Quentin Pasley,Junior Tafa,2026-10-26T02:33Z,2026-12-09T04:18Z,Light Heavyweight,Light Heavyweight,4-0-0,7-6-0
 2026-12-12|carlijudice|mayceebarber,2026-12-12,UFC 335: Oliveira vs. Lopes,Maycee Barber,Carli Judice,2026-10-26T02:33Z,2026-11-18T01:51Z,Women's Flyweight,Women's Flyweight,15-3-0,7-2-0
-2026-12-12|brandonmoreno|charlesjohnson,2026-12-12,UFC 335: Oliveira vs. Lopes,Brandon Moreno,Charles Johnson,2026-10-26T02:33Z,2026-12-09T00:38Z,Flyweight,Flyweight,24-10-2,20-9-0
+2026-12-12|brandonmoreno|charlesjohnson,2026-12-12,UFC 335: Oliveira vs. Lopes,Brandon Moreno,Charles Johnson,2026-10-26T02:33Z,2026-12-09T04:18Z,Flyweight,Flyweight,24-10-2,20-9-0
 2026-12-12|bonickal|joepyfer,2026-12-12,UFC 335: Oliveira vs. Lopes,Joe Pyfer,Bo Nickal,2026-10-26T02:33Z,2026-11-15T23:34Z,Middleweight,Middleweight,16-3-0,9-1-0
-2026-12-12|alexpereira|sergeipavlovich,2026-12-12,UFC 335: Oliveira vs. Lopes,Sergei Pavlovich,Alex Pereira,2026-10-26T02:33Z,2026-12-09T00:38Z,Heavyweight,Heavyweight,21-3-0,13-4-0
-2026-12-12|charlesoliveira|diegolopes,2026-12-12,UFC 335: Oliveira vs. Lopes,Charles Oliveira,Diego Lopes,2026-10-26T02:33Z,2026-12-09T00:38Z,Lightweight,Lightweight,37-11-0,28-8-0
+2026-12-12|alexpereira|sergeipavlovich,2026-12-12,UFC 335: Oliveira vs. Lopes,Sergei Pavlovich,Alex Pereira,2026-10-26T02:33Z,2026-12-09T04:18Z,Heavyweight,Heavyweight,21-3-0,13-4-0
+2026-12-12|charlesoliveira|diegolopes,2026-12-12,UFC 335: Oliveira vs. Lopes,Charles Oliveira,Diego Lopes,2026-10-26T02:33Z,2026-12-09T04:18Z,Lightweight,Lightweight,37-11-0,28-8-0
 2026-11-07|marcosdegli|mitchraposo,2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,Mitch Raposo,Marcos Degli,2026-10-27T23:08Z,2026-11-07T21:40Z,Flyweight,Flyweight,,
 2026-11-07|andrepetroski|mantaskondratavicius,2026-11-07,UFC Fight Night: Cortes Acosta vs. Walker,Mantas Kondratavičius,Andre Petroski,2026-10-27T23:08Z,2026-11-07T21:40Z,,Middleweight,,
 2026-11-14|evanelder|samuelsanches,2026-11-14,UFC 334: Gane vs. Hokit,Evan Elder,Samuel Sanches,2026-10-27T23:08Z,2026-11-14T19:02Z,Lightweight,Lightweight,10-2-0,11-1-0
@@ -78,16 +78,16 @@ key,date,event,a,b,first_seen,last_seen,wc_first,wc_last,record_a,record_b
 2026-11-21|johnmitchell|shoaibyousaf,2026-11-21,UFC Fight Night: Procházka vs. Stirling,Shoaib Yousaf,John Mitchell,2026-11-19T22:06Z,2026-11-21T03:58Z,Lightweight,Lightweight,14-3-0,11-3-0
 2026-12-12|opponenttba|tba,2026-12-12,UFC 335: Oliveira vs. Lopes,TBA,Opponent TBA,2026-11-21T00:56Z,2026-11-27T05:02Z,,,,
 2026-12-12|baisangursusurkaev|damianpinas,2026-12-12,UFC 335: Oliveira vs. Lopes,Damian Pinas,Baisangur Susurkaev,2026-11-21T00:56Z,2026-12-03T22:06Z,Middleweight,Middleweight,11-1-0,12-0-0
-2026-12-12|ethynewing|kylerphillips,2026-12-12,UFC 335: Oliveira vs. Lopes,Kyler Phillips,Ethyn Ewing,2026-11-21T00:56Z,2026-12-09T00:38Z,Bantamweight,Bantamweight,12-5-0,10-2-0
+2026-12-12|ethynewing|kylerphillips,2026-12-12,UFC 335: Oliveira vs. Lopes,Kyler Phillips,Ethyn Ewing,2026-11-21T00:56Z,2026-12-09T04:18Z,Bantamweight,Bantamweight,12-5-0,10-2-0
 2026-12-05|gabrielsantos|lukeriley,2026-12-05,UFC Fight Night: Adesanya vs Kopylov,Luke Riley,Gabriel Santos,2026-11-21T20:28Z,2026-12-05T04:21Z,Featherweight,Featherweight,14-0-0,12-2-0
 2026-12-05|elvesbrener|mateuszrebecki,2026-12-05,UFC Fight Night: Adesanya vs Kopylov,Mateusz Rębecki,Elves Brener,2026-11-24T04:26Z,2026-12-05T04:21Z,Lightweight,Lightweight,21-5-0,17-6-0
-2026-12-12|jacquelinecavalcanti|michellemontague,2026-12-12,UFC 335: Oliveira vs. Lopes,Jacqueline Cavalcanti,Michelle Montague,2026-11-27T22:39Z,2026-12-09T00:38Z,Women's Bantamweight,Women's Bantamweight,10-2-0,8-0-0
-2026-12-12|nilsonrojas|roqueconceicao,2026-12-12,UFC 335: Oliveira vs. Lopes,Roque Conceição,Nilson Rojas,2026-11-27T22:39Z,2026-12-09T00:38Z,Flyweight,Flyweight,12-3-0,9-1-0
+2026-12-12|jacquelinecavalcanti|michellemontague,2026-12-12,UFC 335: Oliveira vs. Lopes,Jacqueline Cavalcanti,Michelle Montague,2026-11-27T22:39Z,2026-12-09T04:18Z,Women's Bantamweight,Women's Bantamweight,10-2-0,8-0-0
+2026-12-12|nilsonrojas|roqueconceicao,2026-12-12,UFC 335: Oliveira vs. Lopes,Roque Conceição,Nilson Rojas,2026-11-27T22:39Z,2026-12-09T04:18Z,Flyweight,Flyweight,12-3-0,9-1-0
 2026-12-05|anvarbekdaniyalbekov|robertbryczek,2026-12-05,UFC Fight Night: Adesanya vs Kopylov,Anvarbek Daniyalbekov,Robert Bryczek,2026-12-01T04:37Z,2026-12-05T04:21Z,Middleweight,Middleweight,14-1-0,18-8-0
-2026-12-12|chrisgutierrez|codyhaddon,2026-12-12,UFC 335: Oliveira vs. Lopes,Chris Gutierrez,Cody Haddon,2026-12-01T04:37Z,2026-12-09T00:38Z,Bantamweight,Bantamweight,22-7-2,9-1-0
-2026-12-12|chasehooper|chrispadilla,2026-12-12,UFC 335: Oliveira vs. Lopes,Chase Hooper,Chris Padilla,2026-12-01T04:37Z,2026-12-09T00:38Z,Lightweight,Lightweight,17-5-1,18-6-1
+2026-12-12|chrisgutierrez|codyhaddon,2026-12-12,UFC 335: Oliveira vs. Lopes,Chris Gutierrez,Cody Haddon,2026-12-01T04:37Z,2026-12-09T04:18Z,Bantamweight,Bantamweight,22-7-2,9-1-0
+2026-12-12|chasehooper|chrispadilla,2026-12-12,UFC 335: Oliveira vs. Lopes,Chase Hooper,Chris Padilla,2026-12-01T04:37Z,2026-12-09T04:18Z,Lightweight,Lightweight,17-5-1,18-6-1
 2026-12-05|israeladesanya|romankopylov,2026-12-05,UFC Fight Night: Adesanya vs Kopylov,Israel Adesanya,Roman Kopylov,2026-12-03T20:17Z,2026-12-05T04:21Z,Middleweight,Middleweight,24-6-0,16-5-0
-2026-12-12|chrisewert|damianpinas,2026-12-12,UFC 335: Oliveira vs. Lopes,Damian Pinas,Chris Ewert,2026-12-05T21:51Z,2026-12-09T00:38Z,Middleweight,Light Heavyweight,11-1-0,9-2-0
-2026-12-12|angelahill|shanelledyer,2026-12-12,UFC 335: Oliveira vs. Lopes,Angela Hill,Shanelle Dyer,2026-12-08T03:28Z,2026-12-09T00:38Z,Women's Strawweight,Women's Strawweight,19-16-0,8-1-0
-2026-12-12|jaredgordon|kinggreen,2026-12-12,UFC 335: Oliveira vs. Lopes,King Green,Jared Gordon,2026-12-08T03:28Z,2026-12-09T00:38Z,Catch Weight,Catch Weight,36-18-1,21-10-0
-2026-12-12|johnyannis|malcolmwellmaker,2026-12-12,UFC 335: Oliveira vs. Lopes,Malcolm Wellmaker,John Yannis,2026-12-08T06:33Z,2026-12-09T00:38Z,Featherweight,Featherweight,10-3-0,10-5-0
+2026-12-12|chrisewert|damianpinas,2026-12-12,UFC 335: Oliveira vs. Lopes,Damian Pinas,Chris Ewert,2026-12-05T21:51Z,2026-12-09T04:18Z,Middleweight,Light Heavyweight,11-1-0,9-2-0
+2026-12-12|angelahill|shanelledyer,2026-12-12,UFC 335: Oliveira vs. Lopes,Angela Hill,Shanelle Dyer,2026-12-08T03:28Z,2026-12-09T04:18Z,Women's Strawweight,Women's Strawweight,19-16-0,8-1-0
+2026-12-12|jaredgordon|kinggreen,2026-12-12,UFC 335: Oliveira vs. Lopes,King Green,Jared Gordon,2026-12-08T03:28Z,2026-12-09T04:18Z,Catch Weight,Catch Weight,36-18-1,21-10-0
+2026-12-12|johnyannis|malcolmwellmaker,2026-12-12,UFC 335: Oliveira vs. Lopes,Malcolm Wellmaker,John Yannis,2026-12-08T06:33Z,2026-12-09T04:18Z,Featherweight,Featherweight,10-3-0,10-5-0
