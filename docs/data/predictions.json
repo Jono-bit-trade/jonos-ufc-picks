@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:36Z",
+ "updated": "2026-12-10T05:00Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -47,10 +47,10 @@
    "record_a": "37-11-0",
    "record_b": "28-8-0",
    "experts": {
-    "picks_a": 8,
-    "picks_b": 3,
-    "high_a": 3,
-    "high_b": 2,
+    "picks_a": 10,
+    "picks_b": 6,
+    "high_a": 4,
+    "high_b": 3,
     "url": null,
     "win_a": 1,
     "win_b": 0,
@@ -63,6 +63,33 @@
       "record": "224-121",
       "units": 3.8,
       "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
      },
      {
       "name": "Kunath",
@@ -80,6 +107,15 @@
       "method": "Decision",
       "record": "227-129",
       "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "High",
+      "method": "Submission",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -128,6 +164,15 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "a",
       "conf": "Med",
@@ -157,14 +202,14 @@
     ]
    },
    "splits": {
-    "handle_a": 0.31,
-    "handle_b": 0.69,
-    "bets_a": 0.48,
-    "bets_b": 0.52,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.29,
+    "handle_b": 0.71,
+    "bets_a": 0.46,
+    "bets_b": 0.54,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [
-    "Close fight and 8 of 11 analysts pick Oliveira"
+    "Close fight and 10 of 16 analysts pick Oliveira"
    ],
    "weight_class": "Lightweight",
    "rounds": 5,
@@ -178,16 +223,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.33,
-   "p_a": 0.54,
+   "p_a": 0.547,
    "model_pick": "Diego Lopes",
    "tier": "Low",
-   "fair_odds_a": -117,
-   "fair_odds_b": 117,
-   "market_p_a": 0.572,
-   "odds_a": -148.0,
-   "odds_b": 124.0,
-   "best_a": -148.0,
-   "best_b": 124.0,
+   "fair_odds_a": -121,
+   "fair_odds_b": 121,
+   "market_p_a": 0.583,
+   "odds_a": -155.0,
+   "odds_b": 130.0,
+   "best_a": -155.0,
+   "best_b": 130.0,
    "open_a": -180.0,
    "open_b": 150.0,
    "books": 1.0,
@@ -196,8 +241,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -148.0,
-     "b": 124.0
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "line_history": [
@@ -265,9 +310,14 @@
      "t": "2026-12-09T22:36Z",
      "a": -148.0,
      "b": 124.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
-   "edge_a": -0.032,
+   "edge_a": -0.036,
    "pick": null,
    "our_pick": "Charles Oliveira",
    "bet_to": -165,
@@ -281,18 +331,18 @@
    },
    "method": {
     "DEC": 0.308,
-    "KO": 0.431,
-    "SUB": 0.261
+    "KO": 0.428,
+    "SUB": 0.264
    },
    "how": {
     "a": {
-     "DEC": 0.184,
-     "KO": 0.113,
-     "SUB": 0.243
+     "DEC": 0.186,
+     "KO": 0.115,
+     "SUB": 0.246
     },
     "b": {
-     "DEC": 0.124,
-     "KO": 0.318,
+     "DEC": 0.122,
+     "KO": 0.313,
      "SUB": 0.018
     }
    }
@@ -307,10 +357,10 @@
    "record_a": "13-4-0",
    "record_b": "21-3-0",
    "experts": {
-    "picks_a": 4,
-    "picks_b": 7,
+    "picks_a": 5,
+    "picks_b": 11,
     "high_a": 2,
-    "high_b": 4,
+    "high_b": 5,
     "url": null,
     "win_a": 0,
     "win_b": 1,
@@ -323,6 +373,33 @@
       "record": "224-121",
       "units": 3.8,
       "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
      },
      {
       "name": "Kunath",
@@ -379,6 +456,24 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "a",
       "conf": "Med",
@@ -417,11 +512,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.38,
-    "handle_b": 0.62,
-    "bets_a": 0.54,
-    "bets_b": 0.46,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.48,
+    "handle_b": 0.52,
+    "bets_a": 0.58,
+    "bets_b": 0.42,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Heavyweight",
@@ -436,16 +531,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.451,
-   "p_a": 0.424,
+   "p_a": 0.428,
    "model_pick": "Sergei Pavlovich",
    "tier": "Low",
-   "fair_odds_a": 136,
-   "fair_odds_b": -136,
-   "market_p_a": 0.363,
-   "odds_a": 164.0,
-   "odds_b": -198.0,
-   "best_a": 164.0,
-   "best_b": -198.0,
+   "fair_odds_a": 134,
+   "fair_odds_b": -134,
+   "market_p_a": 0.369,
+   "odds_a": 160.0,
+   "odds_b": -192.0,
+   "best_a": 160.0,
+   "best_b": -192.0,
    "open_a": 114.0,
    "open_b": -135.0,
    "books": 1.0,
@@ -454,8 +549,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 164.0,
-     "b": -198.0
+     "a": 160.0,
+     "b": -192.0
     }
    ],
    "line_history": [
@@ -523,9 +618,14 @@
      "t": "2026-12-09T22:36Z",
      "a": 164.0,
      "b": -198.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 160.0,
+     "b": -192.0
     }
    ],
-   "edge_a": 0.061,
+   "edge_a": 0.059,
    "pick": "Alex Pereira",
    "our_pick": null,
    "bet_to": null,
@@ -541,14 +641,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.101,
-     "KO": 0.27,
-     "SUB": 0.053
+     "DEC": 0.102,
+     "KO": 0.272,
+     "SUB": 0.054
     },
     "b": {
-     "DEC": 0.14,
-     "KO": 0.37,
-     "SUB": 0.066
+     "DEC": 0.139,
+     "KO": 0.368,
+     "SUB": 0.065
     }
    }
   },
@@ -562,7 +662,7 @@
    "record_a": "24-10-2",
    "record_b": "20-9-0",
    "experts": {
-    "picks_a": 8,
+    "picks_a": 13,
     "picks_b": 3,
     "high_a": 1,
     "high_b": 1,
@@ -577,6 +677,24 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
       "winning": true
      },
      {
@@ -607,6 +725,15 @@
       "winning": false
      },
      {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
+     },
+     {
       "name": "Artem MMA",
       "side": "a",
       "conf": "Med",
@@ -622,6 +749,24 @@
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -672,17 +817,16 @@
     ]
    },
    "splits": {
-    "handle_a": 0.89,
-    "handle_b": 0.11,
-    "bets_a": 0.67,
-    "bets_b": 0.33,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.69,
+    "handle_b": 0.31,
+    "bets_a": 0.68,
+    "bets_b": 0.32,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [
     "Our chance 72% vs the line's 68% (4 points of value)",
-    "8 of 11 analysts agree",
-    "Rated 151 points higher",
-    "Bigger bettors on him: 89% of DraftKings money from 67% of bets"
+    "13 of 16 analysts agree",
+    "Rated 151 points higher"
    ],
    "weight_class": "Flyweight",
    "rounds": 3,
@@ -783,6 +927,11 @@
      "t": "2026-12-09T22:36Z",
      "a": -238.0,
      "b": 195.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -238.0,
+     "b": 195.0
     }
    ],
    "edge_a": 0.048,
@@ -825,7 +974,7 @@
    "record_a": "36-18-1",
    "record_b": "21-10-0",
    "experts": {
-    "picks_a": 9,
+    "picks_a": 13,
     "picks_b": 0,
     "high_a": 4,
     "high_b": 0,
@@ -833,6 +982,24 @@
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
      {
       "name": "Artem MMA",
       "side": "a",
@@ -888,6 +1055,15 @@
       "winning": false
      },
      {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "a",
       "conf": "Med",
@@ -913,15 +1089,24 @@
       "record": "212-143",
       "units": -10.5,
       "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.99,
-    "handle_b": 0.01,
-    "bets_a": 0.81,
-    "bets_b": 0.19,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.97,
+    "handle_b": 0.03,
+    "bets_a": 0.8,
+    "bets_b": 0.2,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Catch Weight",
@@ -998,6 +1183,11 @@
      "t": "2026-12-09T22:36Z",
      "a": -238.0,
      "b": 195.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -238.0,
+     "b": 195.0
     }
    ],
    "edge_a": 0.029,
@@ -1037,14 +1227,23 @@
    "record_a": "11-1-0",
    "record_b": "9-2-0",
    "experts": {
-    "picks_a": 10,
+    "picks_a": 15,
     "picks_b": 0,
-    "high_a": 10,
+    "high_a": 15,
     "high_b": 0,
     "url": null,
     "win_a": 1,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "a",
@@ -1055,12 +1254,30 @@
       "winning": true
      },
      {
+      "name": "Bedtime MMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
       "name": "Sideswipe MMA",
       "side": "a",
       "conf": "High",
       "method": "KO/TKO",
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
       "winning": false
      },
      {
@@ -1088,6 +1305,24 @@
       "method": "KO/TKO",
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -1138,11 +1373,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.71,
-    "handle_b": 0.29,
-    "bets_a": 0.93,
-    "bets_b": 0.07,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.95,
+    "handle_b": 0.05,
+    "bets_a": 0.87,
+    "bets_b": 0.13,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -1157,16 +1392,16 @@
    "debut_a": false,
    "debut_b": true,
    "p_model_a": 0.795,
-   "p_a": 0.918,
+   "p_a": 0.94,
    "model_pick": "Damian Pinas",
    "tier": "High",
-   "fair_odds_a": -1123,
-   "fair_odds_b": 1123,
-   "market_p_a": 0.858,
-   "odds_a": -850.0,
-   "odds_b": 575.0,
-   "best_a": -850.0,
-   "best_b": 575.0,
+   "fair_odds_a": -1566,
+   "fair_odds_b": 1566,
+   "market_p_a": 0.893,
+   "odds_a": -1350.0,
+   "odds_b": 800.0,
+   "best_a": -1350.0,
+   "best_b": 800.0,
    "open_a": -800.0,
    "open_b": 550.0,
    "books": 1.0,
@@ -1175,8 +1410,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -850.0,
-     "b": 575.0
+     "a": -1350.0,
+     "b": 800.0
     }
    ],
    "line_history": [
@@ -1219,9 +1454,14 @@
      "t": "2026-12-09T22:36Z",
      "a": -850.0,
      "b": 575.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -1350.0,
+     "b": 800.0
     }
    ],
-   "edge_a": 0.06,
+   "edge_a": 0.047,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -1231,20 +1471,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.258,
-    "KO": 0.625,
-    "SUB": 0.117
+    "DEC": 0.256,
+    "KO": 0.629,
+    "SUB": 0.115
    },
    "how": {
     "a": {
-     "DEC": 0.23,
-     "KO": 0.59,
-     "SUB": 0.099
+     "DEC": 0.235,
+     "KO": 0.604,
+     "SUB": 0.101
     },
     "b": {
-     "DEC": 0.029,
-     "KO": 0.035,
-     "SUB": 0.018
+     "DEC": 0.021,
+     "KO": 0.026,
+     "SUB": 0.014
     }
    }
   },
@@ -1259,9 +1499,9 @@
    "record_b": "10-2-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 11,
+    "picks_b": 16,
     "high_a": 0,
-    "high_b": 7,
+    "high_b": 8,
     "url": null,
     "win_a": 0,
     "win_b": 1,
@@ -1273,6 +1513,24 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -1312,6 +1570,15 @@
       "winning": false
      },
      {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "MMA Experts",
       "side": "b",
       "conf": "High",
@@ -1330,12 +1597,30 @@
       "winning": false
      },
      {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "b",
       "conf": "Med",
       "method": null,
       "record": "212-143",
       "units": -10.5,
+      "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
       "winning": false
      },
      {
@@ -1368,11 +1653,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.17,
-    "handle_b": 0.83,
-    "bets_a": 0.1,
-    "bets_b": 0.9,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.16,
+    "handle_b": 0.84,
+    "bets_a": 0.08,
+    "bets_b": 0.92,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -1474,6 +1759,11 @@
      "t": "2026-12-09T22:36Z",
      "a": 225.0,
      "b": -278.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 225.0,
+     "b": -278.0
     }
    ],
    "edge_a": 0.004,
@@ -1514,13 +1804,22 @@
    "record_b": "18-6-1",
    "experts": {
     "picks_a": 0,
-    "picks_b": 11,
+    "picks_b": 16,
     "high_a": 0,
-    "high_b": 8,
+    "high_b": 10,
     "url": null,
     "win_a": 0,
     "win_b": 1,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "b",
@@ -1531,12 +1830,30 @@
       "winning": true
      },
      {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
       "name": "Sideswipe MMA",
       "side": "b",
       "conf": "High",
       "method": null,
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
       "winning": false
      },
      {
@@ -1576,6 +1893,15 @@
       "winning": false
      },
      {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "b",
       "conf": "High",
@@ -1612,6 +1938,15 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
       "name": "HopperoMMA",
       "side": "b",
       "conf": "Low",
@@ -1625,9 +1960,9 @@
    "splits": {
     "handle_a": 0.14,
     "handle_b": 0.86,
-    "bets_a": 0.29,
-    "bets_b": 0.71,
-    "at": "2026-12-09T04:18Z"
+    "bets_a": 0.27,
+    "bets_b": 0.73,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -1729,6 +2064,11 @@
      "t": "2026-12-09T22:36Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
    "edge_a": 0.003,
@@ -1769,13 +2109,22 @@
    "record_b": "9-1-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 11,
+    "picks_b": 16,
     "high_a": 0,
-    "high_b": 5,
+    "high_b": 8,
     "url": null,
     "win_a": 0,
     "win_b": 1,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "b",
@@ -1786,12 +2135,30 @@
       "winning": true
      },
      {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "High",
+      "method": "Submission",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
       "name": "Sideswipe MMA",
       "side": "b",
       "conf": "High",
       "method": "Submission",
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "High",
+      "method": null,
+      "record": "201-121",
+      "units": -10.2,
       "winning": false
      },
      {
@@ -1840,6 +2207,24 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "b",
       "conf": "Med",
@@ -1880,9 +2265,9 @@
    "splits": {
     "handle_a": 0.18,
     "handle_b": 0.82,
-    "bets_a": 0.08,
-    "bets_b": 0.92,
-    "at": "2026-12-09T04:18Z"
+    "bets_a": 0.07,
+    "bets_b": 0.93,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -1897,16 +2282,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.381,
-   "p_a": 0.258,
+   "p_a": 0.251,
    "model_pick": "Cody Haddon",
    "tier": "High",
-   "fair_odds_a": 288,
-   "fair_odds_b": -288,
-   "market_p_a": 0.259,
-   "odds_a": 270.0,
-   "odds_b": -340.0,
-   "best_a": 270.0,
-   "best_b": -340.0,
+   "fair_odds_a": 299,
+   "fair_odds_b": -299,
+   "market_p_a": 0.252,
+   "odds_a": 280.0,
+   "odds_b": -355.0,
+   "best_a": 280.0,
+   "best_b": -355.0,
    "open_a": 285.0,
    "open_b": -360.0,
    "books": 1.0,
@@ -1915,8 +2300,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 270.0,
-     "b": -340.0
+     "a": 280.0,
+     "b": -355.0
     }
    ],
    "line_history": [
@@ -1984,6 +2369,11 @@
      "t": "2026-12-09T22:36Z",
      "a": 270.0,
      "b": -340.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 280.0,
+     "b": -355.0
     }
    ],
    "edge_a": -0.002,
@@ -1996,20 +2386,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.563,
-    "KO": 0.295,
+    "DEC": 0.562,
+    "KO": 0.296,
     "SUB": 0.142
    },
    "how": {
     "a": {
-     "DEC": 0.155,
-     "KO": 0.065,
-     "SUB": 0.038
+     "DEC": 0.15,
+     "KO": 0.063,
+     "SUB": 0.037
     },
     "b": {
-     "DEC": 0.408,
-     "KO": 0.23,
-     "SUB": 0.104
+     "DEC": 0.412,
+     "KO": 0.232,
+     "SUB": 0.105
     }
    }
   },
@@ -2023,9 +2413,9 @@
    "record_a": "4-0-0",
    "record_b": "7-6-0",
    "experts": {
-    "picks_a": 10,
-    "picks_b": 0,
-    "high_a": 6,
+    "picks_a": 14,
+    "picks_b": 1,
+    "high_a": 8,
     "high_b": 0,
     "url": null,
     "win_a": 1,
@@ -2039,6 +2429,33 @@
       "record": "224-121",
       "units": 3.8,
       "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
      },
      {
       "name": "Kunath",
@@ -2065,6 +2482,15 @@
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -2120,15 +2546,24 @@
       "record": "171-128",
       "units": -46.61,
       "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Low",
+      "method": "Submission",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
      }
     ]
    },
    "splits": {
     "handle_a": 0.99,
     "handle_b": 0.01,
-    "bets_a": 0.94,
-    "bets_b": 0.06,
-    "at": "2026-12-09T04:18Z"
+    "bets_a": 0.93,
+    "bets_b": 0.07,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -2143,16 +2578,16 @@
    "debut_a": true,
    "debut_b": false,
    "p_model_a": 0.601,
-   "p_a": 0.77,
+   "p_a": 0.774,
    "model_pick": "Quentin Pasley",
    "tier": "High",
-   "fair_odds_a": -335,
-   "fair_odds_b": 335,
-   "market_p_a": 0.744,
-   "odds_a": -345.0,
-   "odds_b": 275.0,
-   "best_a": -345.0,
-   "best_b": 275.0,
+   "fair_odds_a": -342,
+   "fair_odds_b": 342,
+   "market_p_a": 0.748,
+   "odds_a": -355.0,
+   "odds_b": 280.0,
+   "best_a": -355.0,
+   "best_b": 280.0,
    "open_a": -355.0,
    "open_b": 280.0,
    "books": 1.0,
@@ -2161,8 +2596,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -345.0,
-     "b": 275.0
+     "a": -355.0,
+     "b": 280.0
     }
    ],
    "line_history": [
@@ -2230,6 +2665,11 @@
      "t": "2026-12-09T22:36Z",
      "a": -345.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -355.0,
+     "b": 280.0
     }
    ],
    "edge_a": 0.026,
@@ -2243,18 +2683,18 @@
    "posted": null,
    "method": {
     "DEC": 0.319,
-    "KO": 0.479,
+    "KO": 0.478,
     "SUB": 0.203
    },
    "how": {
     "a": {
-     "DEC": 0.238,
-     "KO": 0.354,
-     "SUB": 0.178
+     "DEC": 0.24,
+     "KO": 0.355,
+     "SUB": 0.179
     },
     "b": {
-     "DEC": 0.08,
-     "KO": 0.125,
+     "DEC": 0.079,
+     "KO": 0.123,
      "SUB": 0.024
     }
    }
@@ -2270,13 +2710,22 @@
    "record_b": "8-0-0",
    "experts": {
     "picks_a": 3,
-    "picks_b": 8,
+    "picks_b": 13,
     "high_a": 0,
-    "high_b": 3,
+    "high_b": 4,
     "url": null,
     "win_a": 0,
     "win_b": 1,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "b",
@@ -2284,6 +2733,15 @@
       "method": "Submission",
       "record": "224-121",
       "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -2314,6 +2772,15 @@
       "winning": false
      },
      {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "Med",
+      "method": null,
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "b",
       "conf": "Med",
@@ -2329,6 +2796,15 @@
       "method": "Decision",
       "record": "227-129",
       "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -2368,6 +2844,15 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Low",
+      "method": "Submission",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
       "name": "Half The Battle",
       "side": "a",
       "conf": "Low",
@@ -2379,14 +2864,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.49,
-    "handle_b": 0.51,
-    "bets_a": 0.38,
-    "bets_b": 0.62,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.1,
+    "handle_b": 0.9,
+    "bets_a": 0.39,
+    "bets_b": 0.61,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [
-    "Close fight and 8 of 11 analysts pick Montague"
+    "Close fight and 13 of 16 analysts pick Montague",
+    "Bigger bettors on him: 90% of DraftKings money from 61% of bets"
    ],
    "weight_class": "Women's Bantamweight",
    "rounds": 3,
@@ -2400,16 +2886,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.493,
-   "p_a": 0.422,
+   "p_a": 0.433,
    "model_pick": "Michelle Montague",
    "tier": "Low",
-   "fair_odds_a": 137,
-   "fair_odds_b": -137,
-   "market_p_a": 0.407,
-   "odds_a": 136.0,
-   "odds_b": -162.0,
-   "best_a": 136.0,
-   "best_b": -162.0,
+   "fair_odds_a": 131,
+   "fair_odds_b": -131,
+   "market_p_a": 0.417,
+   "odds_a": 130.0,
+   "odds_b": -155.0,
+   "best_a": 130.0,
+   "best_b": -155.0,
    "open_a": 120.0,
    "open_b": -142.0,
    "books": 1.0,
@@ -2418,8 +2904,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 136.0,
-     "b": -162.0
+     "a": 130.0,
+     "b": -155.0
     }
    ],
    "line_history": [
@@ -2487,9 +2973,14 @@
      "t": "2026-12-09T22:36Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 130.0,
+     "b": -155.0
     }
    ],
-   "edge_a": 0.015,
+   "edge_a": 0.016,
    "pick": null,
    "our_pick": "Michelle Montague",
    "bet_to": -165,
@@ -2503,19 +2994,19 @@
    },
    "method": {
     "DEC": 0.764,
-    "KO": 0.122,
+    "KO": 0.123,
     "SUB": 0.114
    },
    "how": {
     "a": {
-     "DEC": 0.326,
-     "KO": 0.053,
-     "SUB": 0.044
+     "DEC": 0.334,
+     "KO": 0.054,
+     "SUB": 0.045
     },
     "b": {
-     "DEC": 0.438,
-     "KO": 0.07,
-     "SUB": 0.07
+     "DEC": 0.43,
+     "KO": 0.069,
+     "SUB": 0.069
     }
    }
   },
@@ -2529,8 +3020,8 @@
    "record_a": "10-3-0",
    "record_b": "10-5-0",
    "experts": {
-    "picks_a": 6,
-    "picks_b": 3,
+    "picks_a": 8,
+    "picks_b": 6,
     "high_a": 1,
     "high_b": 1,
     "url": null,
@@ -2538,12 +3029,30 @@
     "win_b": 1,
     "analysts": [
      {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
+     {
       "name": "Lucrative James",
       "side": "b",
       "conf": "Med",
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -2562,6 +3071,15 @@
       "method": null,
       "record": "207-148",
       "units": -34.66,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
       "winning": false
      },
      {
@@ -2601,6 +3119,24 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "a",
       "conf": "Low",
@@ -2621,15 +3157,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.34,
-    "handle_b": 0.66,
-    "bets_a": 0.67,
-    "bets_b": 0.33,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.44,
+    "handle_b": 0.56,
+    "bets_a": 0.75,
+    "bets_b": 0.25,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [
-    "Close fight and 6 of 9 analysts pick Wellmaker",
-    "Our chance 59% vs the line's 58% (1 point of value)"
+    "Close fight and 8 of 14 analysts pick Wellmaker",
+    "Our chance 60% vs the line's 59% (1 point of value)"
    ],
    "weight_class": "Featherweight",
    "rounds": 3,
@@ -2643,16 +3179,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.416,
-   "p_a": 0.591,
+   "p_a": 0.601,
    "model_pick": "Malcolm Wellmaker",
    "tier": "Medium",
-   "fair_odds_a": -144,
-   "fair_odds_b": 144,
-   "market_p_a": 0.583,
-   "odds_a": -155.0,
-   "odds_b": 130.0,
-   "best_a": -155.0,
-   "best_b": 130.0,
+   "fair_odds_a": -151,
+   "fair_odds_b": 151,
+   "market_p_a": 0.593,
+   "odds_a": -162.0,
+   "odds_b": 136.0,
+   "best_a": -162.0,
+   "best_b": 136.0,
    "open_a": -175.0,
    "open_b": 145.0,
    "books": 1.0,
@@ -2661,8 +3197,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -155.0,
-     "b": 130.0
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "line_history": [
@@ -2700,6 +3236,11 @@
      "t": "2026-12-09T22:36Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": 0.008,
@@ -2715,20 +3256,20 @@
     "odds": -155.0
    },
    "method": {
-    "DEC": 0.396,
+    "DEC": 0.397,
     "KO": 0.409,
     "SUB": 0.195
    },
    "how": {
     "a": {
-     "DEC": 0.243,
-     "KO": 0.238,
-     "SUB": 0.11
+     "DEC": 0.248,
+     "KO": 0.242,
+     "SUB": 0.112
     },
     "b": {
-     "DEC": 0.153,
-     "KO": 0.171,
-     "SUB": 0.085
+     "DEC": 0.149,
+     "KO": 0.167,
+     "SUB": 0.083
     }
    }
   },
@@ -2743,13 +3284,22 @@
    "record_b": "8-1-0",
    "experts": {
     "picks_a": 3,
-    "picks_b": 8,
+    "picks_b": 13,
     "high_a": 0,
-    "high_b": 1,
+    "high_b": 2,
     "url": null,
     "win_a": 1,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "SplitAces_",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "a",
@@ -2757,6 +3307,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Bedtime MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
       "winning": true
      },
      {
@@ -2769,12 +3328,30 @@
       "winning": false
      },
      {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
+     },
+     {
       "name": "Sideswipe MMA",
       "side": "b",
       "conf": "Med",
       "method": null,
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "201-121",
+      "units": -10.2,
       "winning": false
      },
      {
@@ -2793,6 +3370,15 @@
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Broke by Decision",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "54-42",
+      "units": -13.81,
       "winning": false
      },
      {
@@ -2852,15 +3438,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.05,
-    "handle_b": 0.95,
-    "bets_a": 0.24,
-    "bets_b": 0.76,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.04,
+    "handle_b": 0.96,
+    "bets_a": 0.16,
+    "bets_b": 0.84,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [
-    "Our chance 71% vs the line's 68% (3 points of value)",
-    "8 of 11 analysts agree"
+    "Our chance 73% vs the line's 70% (3 points of value)",
+    "13 of 16 analysts agree"
    ],
    "weight_class": "Women's Strawweight",
    "rounds": 3,
@@ -2874,16 +3460,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.161,
-   "p_a": 0.286,
+   "p_a": 0.267,
    "model_pick": "Shanelle Dyer",
    "tier": "High",
-   "fair_odds_a": 250,
-   "fair_odds_b": -250,
-   "market_p_a": 0.319,
-   "odds_a": 200.0,
-   "odds_b": -245.0,
-   "best_a": 200.0,
-   "best_b": -245.0,
+   "fair_odds_a": 274,
+   "fair_odds_b": -274,
+   "market_p_a": 0.3,
+   "odds_a": 220.0,
+   "odds_b": -270.0,
+   "best_a": 220.0,
+   "best_b": -270.0,
    "open_a": 200.0,
    "open_b": -245.0,
    "books": 1.0,
@@ -2892,8 +3478,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 200.0,
-     "b": -245.0
+     "a": 220.0,
+     "b": -270.0
     }
    ],
    "line_history": [
@@ -2936,12 +3522,17 @@
      "t": "2026-12-09T22:36Z",
      "a": 200.0,
      "b": -245.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": 220.0,
+     "b": -270.0
     }
    ],
    "edge_a": -0.033,
    "pick": "Shanelle Dyer",
    "our_pick": "Shanelle Dyer",
-   "bet_to": -245,
+   "bet_to": -270,
    "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
@@ -2951,20 +3542,20 @@
     "odds": -245.0
    },
    "method": {
-    "DEC": 0.597,
-    "KO": 0.238,
-    "SUB": 0.165
+    "DEC": 0.595,
+    "KO": 0.241,
+    "SUB": 0.164
    },
    "how": {
     "a": {
-     "DEC": 0.191,
-     "KO": 0.033,
-     "SUB": 0.062
+     "DEC": 0.179,
+     "KO": 0.031,
+     "SUB": 0.058
     },
     "b": {
-     "DEC": 0.405,
-     "KO": 0.205,
-     "SUB": 0.104
+     "DEC": 0.416,
+     "KO": 0.21,
+     "SUB": 0.106
     }
    }
   },
@@ -2978,14 +3569,32 @@
    "record_a": "12-3-0",
    "record_b": "9-1-0",
    "experts": {
-    "picks_a": 10,
-    "picks_b": 0,
-    "high_a": 3,
+    "picks_a": 14,
+    "picks_b": 1,
+    "high_a": 4,
     "high_b": 0,
     "url": null,
     "win_a": 1,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Bedtime MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-133",
+      "units": 3.6,
+      "winning": true
+     },
+     {
+      "name": "SplitAces_",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "234-130",
+      "units": 16.9,
+      "winning": true
+     },
      {
       "name": "Lucrative James",
       "side": "a",
@@ -2994,6 +3603,15 @@
       "record": "224-121",
       "units": 3.8,
       "winning": true
+     },
+     {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
      },
      {
       "name": "Kunath",
@@ -3041,6 +3659,15 @@
       "winning": false
      },
      {
+      "name": "Broke by Decision",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "54-42",
+      "units": -13.81,
+      "winning": false
+     },
+     {
       "name": "JakeGerberMMA",
       "side": "a",
       "conf": "Med",
@@ -3075,15 +3702,24 @@
       "record": "212-143",
       "units": -10.5,
       "winning": false
+     },
+     {
+      "name": "FALSE PROFIT",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "108-74",
+      "units": -12.41,
+      "winning": false
      }
     ]
    },
    "splits": {
-    "handle_a": 0.48,
-    "handle_b": 0.52,
-    "bets_a": 0.73,
-    "bets_b": 0.27,
-    "at": "2026-12-09T04:18Z"
+    "handle_a": 0.54,
+    "handle_b": 0.46,
+    "bets_a": 0.76,
+    "bets_b": 0.24,
+    "at": "2026-12-10T05:00Z"
    },
    "why": [],
    "weight_class": "Flyweight",
@@ -3098,16 +3734,16 @@
    "debut_a": true,
    "debut_b": false,
    "p_model_a": 0.545,
-   "p_a": 0.681,
+   "p_a": 0.687,
    "model_pick": "Roque Concei\u00e7\u00e3o",
    "tier": "Medium",
-   "fair_odds_a": -213,
-   "fair_odds_b": 213,
-   "market_p_a": 0.657,
-   "odds_a": -218.0,
-   "odds_b": 180.0,
-   "best_a": -218.0,
-   "best_b": 180.0,
+   "fair_odds_a": -219,
+   "fair_odds_b": 219,
+   "market_p_a": 0.664,
+   "odds_a": -225.0,
+   "odds_b": 185.0,
+   "best_a": -225.0,
+   "best_b": 185.0,
    "open_a": -218.0,
    "open_b": 180.0,
    "books": 1.0,
@@ -3116,8 +3752,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -218.0,
-     "b": 180.0
+     "a": -225.0,
+     "b": 185.0
     }
    ],
    "line_history": [
@@ -3135,6 +3771,11 @@
      "t": "2026-12-09T22:36Z",
      "a": -218.0,
      "b": 180.0
+    },
+    {
+     "t": "2026-12-10T05:00Z",
+     "a": -225.0,
+     "b": 185.0
     }
    ],
    "edge_a": 0.023,
@@ -3147,20 +3788,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.367,
-    "KO": 0.43,
+    "DEC": 0.366,
+    "KO": 0.431,
     "SUB": 0.202
    },
    "how": {
     "a": {
-     "DEC": 0.21,
-     "KO": 0.337,
-     "SUB": 0.133
+     "DEC": 0.212,
+     "KO": 0.34,
+     "SUB": 0.134
     },
     "b": {
-     "DEC": 0.157,
-     "KO": 0.093,
-     "SUB": 0.069
+     "DEC": 0.154,
+     "KO": 0.091,
+     "SUB": 0.068
     }
    }
   }

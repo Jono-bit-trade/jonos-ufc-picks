@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:36Z",
+ "updated": "2026-12-10T05:00Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -1447,14 +1447,6 @@
      "record": "7-1"
     },
     {
-     "fighter": "Julianna Pena",
-     "rating": 1666,
-     "rd": 114,
-     "last_fight": "2025-06-07",
-     "division": "Women's Bantamweight",
-     "record": "8-4"
-    },
-    {
      "fighter": "Ketlen Vieira",
      "rating": 1656,
      "rd": 100,
@@ -1523,6 +1515,14 @@
      "rating": 1569,
      "rd": 123,
      "last_fight": "2026-09-05",
+     "division": "Women's Bantamweight",
+     "record": "4-3"
+    },
+    {
+     "fighter": "Chelsea Chandler",
+     "rating": 1567,
+     "rd": 122,
+     "last_fight": "2026-10-17",
      "division": "Women's Bantamweight",
      "record": "4-3"
     }
