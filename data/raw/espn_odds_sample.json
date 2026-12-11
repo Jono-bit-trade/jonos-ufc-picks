@@ -9,13 +9,13 @@
  "details": "C. Oliveira -155",
  "overUnder": 2.5,
  "spread": -5.5,
- "overOdds": -110.0,
- "underOdds": -120.0,
+ "overOdds": -115.0,
+ "underOdds": -115.0,
  "awayAthleteOdds": {
   "favorite": false,
   "underdog": true,
   "moneyLine": 130,
-  "spreadOdds": -115.0,
+  "spreadOdds": -110.0,
   "open": {
    "favorite": false,
    "pointSpread": {
@@ -71,12 +71,12 @@
     "american": "+5.5"
    },
    "spread": {
-    "value": 1.86,
-    "displayValue": "20/23",
-    "alternateDisplayValue": "-115",
-    "decimal": 1.86,
-    "fraction": "20/23",
-    "american": "-115"
+    "value": 1.9,
+    "displayValue": "10/11",
+    "alternateDisplayValue": "-110",
+    "decimal": 1.9,
+    "fraction": "10/11",
+    "american": "-110"
    },
    "moneyLine": {
     "value": 2.3,
@@ -96,20 +96,20 @@
      "american": "+275"
     },
     "submission": {
-     "value": 9.0,
-     "displayValue": "8/1",
-     "alternateDisplayValue": "+800",
-     "decimal": 9.0,
-     "fraction": "8/1",
-     "american": "+800"
+     "value": 10.0,
+     "displayValue": "9/1",
+     "alternateDisplayValue": "+900",
+     "decimal": 10.0,
+     "fraction": "9/1",
+     "american": "+900"
     },
     "points": {
-     "value": 7.5,
-     "displayValue": "13/2",
-     "alternateDisplayValue": "+650",
-     "decimal": 7.5,
-     "fraction": "13/2",
-     "american": "+650"
+     "value": 8.5,
+     "displayValue": "15/2",
+     "alternateDisplayValue": "+750",
+     "decimal": 8.5,
+     "fraction": "15/2",
+     "american": "+750"
     }
    }
   },
@@ -121,7 +121,7 @@
   "favorite": true,
   "underdog": false,
   "moneyLine": -155,
-  "spreadOdds": -115.0,
+  "spreadOdds": -120.0,
   "open": {
    "favorite": true,
    "pointSpread": {
@@ -177,12 +177,12 @@
     "american": "-5.5"
    },
    "spread": {
-    "value": 1.86,
-    "displayValue": "20/23",
-    "alternateDisplayValue": "-115",
-    "decimal": 1.86,
-    "fraction": "20/23",
-    "american": "-115"
+    "value": 1.83,
+    "displayValue": "5/6",
+    "alternateDisplayValue": "-120",
+    "decimal": 1.83,
+    "fraction": "5/6",
+    "american": "-120"
    },
    "moneyLine": {
     "value": 1.64,
@@ -194,28 +194,28 @@
    },
    "victoryMethod": {
     "koTkoDq": {
-     "value": 4.3,
-     "displayValue": "33/10",
-     "alternateDisplayValue": "+330",
-     "decimal": 4.3,
-     "fraction": "33/10",
-     "american": "+330"
+     "value": 4.5,
+     "displayValue": "7/2",
+     "alternateDisplayValue": "+350",
+     "decimal": 4.5,
+     "fraction": "7/2",
+     "american": "+350"
     },
     "submission": {
-     "value": 4.3,
-     "displayValue": "33/10",
-     "alternateDisplayValue": "+330",
-     "decimal": 4.3,
-     "fraction": "33/10",
-     "american": "+330"
+     "value": 4.0,
+     "displayValue": "3/1",
+     "alternateDisplayValue": "+300",
+     "decimal": 4.0,
+     "fraction": "3/1",
+     "american": "+300"
     },
     "points": {
-     "value": 5.0,
-     "displayValue": "4/1",
-     "alternateDisplayValue": "+400",
-     "decimal": 5.0,
-     "fraction": "4/1",
-     "american": "+400"
+     "value": 4.8,
+     "displayValue": "19/5",
+     "alternateDisplayValue": "+380",
+     "decimal": 4.8,
+     "fraction": "19/5",
+     "american": "+380"
     }
    }
   },
@@ -396,20 +396,20 @@
  },
  "current": {
   "over": {
-   "value": 1.9,
-   "displayValue": "10/11",
-   "alternateDisplayValue": "-110",
-   "decimal": 1.9,
-   "fraction": "10/11",
-   "american": "-110"
+   "value": 1.86,
+   "displayValue": "20/23",
+   "alternateDisplayValue": "-115",
+   "decimal": 1.86,
+   "fraction": "20/23",
+   "american": "-115"
   },
   "under": {
-   "value": 1.83,
-   "displayValue": "5/6",
-   "alternateDisplayValue": "-120",
-   "decimal": 1.83,
-   "fraction": "5/6",
-   "american": "-120"
+   "value": 1.86,
+   "displayValue": "20/23",
+   "alternateDisplayValue": "-115",
+   "decimal": 1.86,
+   "fraction": "20/23",
+   "american": "-115"
   },
   "total": {
    "alternateDisplayValue": "2.5",
