@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:32Z",
+ "updated": "2026-12-12T22:35Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,7 +240,7 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.33,
+   "p_model_a": 0.329,
    "p_a": 0.554,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
@@ -403,6 +403,11 @@
      "t": "2026-12-12T22:32Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": -0.04,
@@ -418,13 +423,13 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.309,
+    "DEC": 0.308,
     "KO": 0.425,
     "SUB": 0.267
    },
    "how": {
     "a": {
-     "DEC": 0.189,
+     "DEC": 0.188,
      "KO": 0.116,
      "SUB": 0.249
     },
@@ -791,6 +796,11 @@
     },
     {
      "t": "2026-12-12T22:32Z",
+     "a": 154.0,
+     "b": -185.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
      "a": 154.0,
      "b": -185.0
     }
@@ -1160,6 +1170,11 @@
      "t": "2026-12-12T22:32Z",
      "a": -258.0,
      "b": 210.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": -258.0,
+     "b": 210.0
     }
    ],
    "locked": true,
@@ -1493,6 +1508,11 @@
      "t": "2026-12-12T22:32Z",
      "a": -225.0,
      "b": 185.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": -225.0,
+     "b": 185.0
     }
    ],
    "locked": false,
@@ -1824,6 +1844,11 @@
     },
     {
      "t": "2026-12-12T22:32Z",
+     "a": -1000.0,
+     "b": 650.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
      "a": -1000.0,
      "b": 650.0
     }
@@ -2193,6 +2218,11 @@
      "t": "2026-12-12T22:32Z",
      "a": 210.0,
      "b": -258.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": 210.0,
+     "b": -258.0
     }
    ],
    "locked": false,
@@ -2558,6 +2588,11 @@
     },
     {
      "t": "2026-12-12T22:32Z",
+     "a": 142.0,
+     "b": -170.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
      "a": 142.0,
      "b": -170.0
     }
@@ -2927,6 +2962,11 @@
      "t": "2026-12-12T22:32Z",
      "a": 320.0,
      "b": -410.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": 320.0,
+     "b": -410.0
     }
    ],
    "locked": false,
@@ -3283,6 +3323,11 @@
     },
     {
      "t": "2026-12-12T22:32Z",
+     "a": -375.0,
+     "b": 295.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
      "a": -375.0,
      "b": 295.0
     }
@@ -3652,6 +3697,11 @@
      "t": "2026-12-12T22:32Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "locked": true,
@@ -3980,6 +4030,11 @@
      "t": "2026-12-12T22:32Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T22:35Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "locked": true,
@@ -4183,8 +4238,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 5:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1550,
    "rating_b": 1608,
@@ -4193,20 +4248,14 @@
    "market_p_a": 0.282,
    "odds_a": 240.0,
    "odds_b": -298.0,
-   "best_a": 240.0,
-   "best_b": -298.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": 200.0,
    "open_b": -245.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 240.0,
-     "b": -298.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-08T03:29Z",
@@ -4347,7 +4396,7 @@
     "high_a": 4,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 3,
     "win_b": 0,
     "analysts": [
      {
@@ -4357,7 +4406,7 @@
       "method": "Decision",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "SplitAces_",
@@ -4366,7 +4415,7 @@
       "method": "Decision",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Lucrative James",
@@ -4375,7 +4424,7 @@
       "method": "Submission",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "BetSam",
@@ -4512,17 +4561,29 @@
     "bets_b": 0.2,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Flyweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "in",
-   "status": "R3, 0:26",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Roque Concei\u00e7\u00e3o",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1500,
    "rating_b": 1421,
    "debut_a": true,
    "debut_b": false,
+   "p_model_a": 0.545,
+   "p_a": 0.681,
+   "model_pick": "Roque Concei\u00e7\u00e3o",
+   "tier": "Medium",
+   "fair_odds_a": -213,
+   "fair_odds_b": 213,
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
@@ -4606,13 +4667,33 @@
      "b": 180.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.023,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.392,
+    "KO": 0.402,
+    "SUB": 0.205
+   },
+   "how": {
+    "a": {
+     "DEC": 0.17,
+     "KO": 0.271,
+     "SUB": 0.107
+    },
+    "b": {
+     "DEC": 0.222,
+     "KO": 0.131,
+     "SUB": 0.098
+    }
+   },
+   "sample": false
   }
  ],
  "final": true,
