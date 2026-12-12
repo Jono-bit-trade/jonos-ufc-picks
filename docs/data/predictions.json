@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:31Z",
+ "updated": "2026-12-12T23:38Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -458,6 +458,11 @@
      "t": "2026-12-12T23:31Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": -0.039,
@@ -691,7 +696,7 @@
    "rating_b": 1788,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.449,
+   "p_model_a": 0.448,
    "p_a": 0.433,
    "model_pick": "Sergei Pavlovich",
    "tier": "Low",
@@ -909,9 +914,14 @@
      "t": "2026-12-12T23:31Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
-   "edge_a": 0.056,
+   "edge_a": 0.055,
    "pick": "Alex Pereira",
    "our_pick": null,
    "bet_to": null,
@@ -1143,7 +1153,7 @@
    "rating_b": 1565,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.747,
+   "p_model_a": 0.748,
    "p_a": 0.737,
    "model_pick": "Brandon Moreno",
    "tier": "High",
@@ -1361,6 +1371,11 @@
      "t": "2026-12-12T23:31Z",
      "a": -258.0,
      "b": 210.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": -258.0,
+     "b": 210.0
     }
    ],
    "edge_a": 0.047,
@@ -1382,9 +1397,9 @@
    },
    "how": {
     "a": {
-     "DEC": 0.448,
-     "KO": 0.134,
-     "SUB": 0.155
+     "DEC": 0.449,
+     "KO": 0.135,
+     "SUB": 0.154
     },
     "b": {
      "DEC": 0.163,
@@ -1585,7 +1600,7 @@
    "rating_b": 1566,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.597,
+   "p_model_a": 0.599,
    "p_a": 0.687,
    "model_pick": "King Green",
    "tier": "Medium",
@@ -1778,6 +1793,11 @@
      "t": "2026-12-12T23:31Z",
      "a": -218.0,
      "b": 180.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": -218.0,
+     "b": 180.0
     }
    ],
    "edge_a": 0.03,
@@ -1790,7 +1810,7 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.568,
+    "DEC": 0.569,
     "KO": 0.269,
     "SUB": 0.163
    },
@@ -1999,12 +2019,12 @@
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
-   "p_model_a": 0.793,
+   "p_model_a": 0.792,
    "p_a": 0.927,
    "model_pick": "Damian Pinas",
    "tier": "High",
-   "fair_odds_a": -1268,
-   "fair_odds_b": 1268,
+   "fair_odds_a": -1267,
+   "fair_odds_b": 1267,
    "market_p_a": 0.872,
    "odds_a": -1000.0,
    "odds_b": 650.0,
@@ -2190,6 +2210,11 @@
     },
     {
      "t": "2026-12-12T23:31Z",
+     "a": -1000.0,
+     "b": 650.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
      "a": -1000.0,
      "b": 650.0
     }
@@ -2426,8 +2451,8 @@
    "p_a": 0.314,
    "model_pick": "Ethyn Ewing",
    "tier": "Medium",
-   "fair_odds_a": 218,
-   "fair_odds_b": -218,
+   "fair_odds_a": 219,
+   "fair_odds_b": -219,
    "market_p_a": 0.309,
    "odds_a": 210.0,
    "odds_b": -258.0,
@@ -2638,6 +2663,11 @@
     },
     {
      "t": "2026-12-12T23:31Z",
+     "a": 210.0,
+     "b": -258.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
      "a": 210.0,
      "b": -258.0
     }
@@ -2870,7 +2900,7 @@
    "rating_b": 1699,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.399,
+   "p_model_a": 0.397,
    "p_a": 0.399,
    "model_pick": "Chris Padilla",
    "tier": "Medium",
@@ -3088,9 +3118,14 @@
      "t": "2026-12-12T23:31Z",
      "a": 142.0,
      "b": -170.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": 142.0,
+     "b": -170.0
     }
    ],
-   "edge_a": 0.003,
+   "edge_a": 0.002,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -3536,6 +3571,11 @@
      "t": "2026-12-12T23:31Z",
      "a": 320.0,
      "b": -410.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": 320.0,
+     "b": -410.0
     }
    ],
    "edge_a": -0.056,
@@ -3550,7 +3590,7 @@
    "method": {
     "DEC": 0.558,
     "KO": 0.3,
-    "SUB": 0.142
+    "SUB": 0.141
    },
    "how": {
     "a": {
@@ -3757,7 +3797,7 @@
    "rating_b": 1415,
    "debut_a": true,
    "debut_b": false,
-   "p_model_a": 0.602,
+   "p_model_a": 0.603,
    "p_a": 0.842,
    "model_pick": "Quentin Pasley",
    "tier": "High",
@@ -3975,6 +4015,11 @@
      "t": "2026-12-12T23:31Z",
      "a": -395.0,
      "b": 310.0
+    },
+    {
+     "t": "2026-12-12T23:38Z",
+     "a": -395.0,
+     "b": 310.0
     }
    ],
    "edge_a": 0.076,
@@ -3989,7 +4034,7 @@
    "method": {
     "DEC": 0.386,
     "KO": 0.335,
-    "SUB": 0.28
+    "SUB": 0.279
    },
    "how": {
     "a": {
@@ -4200,8 +4245,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 5:00 PM EST",
+   "state": "in",
+   "status": "Walkouts",
    "result": null,
    "rating_a": 1620,
    "rating_b": 1629,
@@ -4216,20 +4261,14 @@
    "market_p_a": 0.407,
    "odds_a": 136.0,
    "odds_b": -162.0,
-   "best_a": 136.0,
-   "best_b": -162.0,
-   "open_a": 120.0,
-   "open_b": -142.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 136.0,
-     "b": -162.0
-    }
-   ],
+   "best_a": null,
+   "best_b": null,
+   "open_a": 130.0,
+   "open_b": -155.0,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-06T07:12Z",
@@ -4440,20 +4479,20 @@
     "odds": -162.0
    },
    "method": {
-    "DEC": 0.764,
-    "KO": 0.122,
-    "SUB": 0.114
+    "DEC": 0.765,
+    "KO": 0.123,
+    "SUB": 0.112
    },
    "how": {
     "a": {
-     "DEC": 0.326,
-     "KO": 0.053,
-     "SUB": 0.043
+     "DEC": 0.382,
+     "KO": 0.062,
+     "SUB": 0.051
     },
     "b": {
-     "DEC": 0.438,
-     "KO": 0.07,
-     "SUB": 0.07
+     "DEC": 0.384,
+     "KO": 0.061,
+     "SUB": 0.061
     }
    }
   },
@@ -4645,9 +4684,14 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "in",
-   "status": "R3, 3:36",
-   "result": null,
+   "state": "post",
+   "status": "Split decision, round 3 5:00",
+   "result": {
+    "winner": "John Yannis",
+    "draw": false,
+    "detail": "Split decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1446,
    "rating_b": 1469,
    "debut_a": false,
@@ -4824,18 +4868,18 @@
     "odds": -155.0
    },
    "method": {
-    "DEC": 0.39,
+    "DEC": 0.391,
     "KO": 0.411,
-    "SUB": 0.199
+    "SUB": 0.198
    },
    "how": {
     "a": {
-     "DEC": 0.171,
-     "KO": 0.166,
+     "DEC": 0.17,
+     "KO": 0.165,
      "SUB": 0.077
     },
     "b": {
-     "DEC": 0.22,
+     "DEC": 0.221,
      "KO": 0.245,
      "SUB": 0.122
     }
@@ -5510,13 +5554,13 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.392,
-    "KO": 0.403,
+    "DEC": 0.393,
+    "KO": 0.402,
     "SUB": 0.205
    },
    "how": {
     "a": {
-     "DEC": 0.17,
+     "DEC": 0.171,
      "KO": 0.272,
      "SUB": 0.107
     },

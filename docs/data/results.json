@@ -267,12 +267,22 @@
   }
  ],
  "ours": {
-  "bets": 29,
+  "bets": 30,
   "wins": 20,
-  "units": 0.67,
-  "roi_pct": 2.3,
-  "moved_toward_pct": 76.9,
+  "units": -0.33,
+  "roi_pct": -1.1,
+  "moved_toward_pct": 74.1,
   "recent": [
+   {
+    "date": "2026-12-12",
+    "fight": "Malcolm Wellmaker vs John Yannis",
+    "pick": "Malcolm Wellmaker",
+    "odds": -155,
+    "won": false,
+    "method": "DEC",
+    "units": -1.0,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-12",
     "fight": "Angela Hill vs Shanelle Dyer",
@@ -365,6 +375,16 @@
    },
    {
     "date": "2026-11-21",
+    "fight": "Jiri Prochazka vs Navajo Stirling",
+    "pick": "Navajo Stirling",
+    "odds": -180,
+    "won": true,
+    "method": "KO",
+    "units": 0.56,
+    "moved_toward": true
+   },
+   {
+    "date": "2026-11-21",
     "fight": "Nikolas Motta vs Dom Mar Fan",
     "pick": "Dom Mar Fan",
     "odds": -180,
@@ -391,16 +411,6 @@
     "won": true,
     "method": "DEC",
     "units": 0.77,
-    "moved_toward": true
-   },
-   {
-    "date": "2026-11-21",
-    "fight": "Jiri Prochazka vs Navajo Stirling",
-    "pick": "Navajo Stirling",
-    "odds": -180,
-    "won": true,
-    "method": "KO",
-    "units": 0.56,
     "moved_toward": true
    },
    {
