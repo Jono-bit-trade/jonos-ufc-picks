@@ -32,7 +32,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 355
     permissions:
       contents: write
       actions: write      # lets the fight-night loop queue the next live run itself
@@ -136,38 +136,54 @@ jobs:
         if: always()
         run: bash .github/save.sh "Update ${{ steps.kind.outputs.kind }}"
 
-      # GitHub often skips the every-20-minute Saturday-night schedules, so a run that starts
-      # while a card is under way keeps refreshing results itself until the last fight ends.
-      - name: Keep results live through the card (fight night only)
+      # GitHub skips many scheduled runs (Dec 5 and 12: only 3 of ~14 Saturday checks fired, and neither card went
+      # live on its own). So a run within 12 hours of a card doesn't exit: it waits, refreshing lines and picks every
+      # 30 minutes until the first fight, checks ESPN every 2 minutes once fights are within 3 hours, and queues the
+      # next run itself near GitHub's 6-hour limit, until the last fight ends.
+      - name: Stay with the card until the last fight (fight day)
         if: steps.kind.outputs.kind != 'full'
         continue-on-error: true
         run: |
-          live() { python - <<'PY'
-          import datetime as dt, pandas as pd, sys
+          window() { python - "$1" <<'PY'
+          import pandas as pd, sys
           c = pd.read_csv("data/espn_card.csv")
           now = pd.Timestamp.now(tz="UTC")
           st = pd.to_datetime(c["start"], utc=True, errors="coerce")
-          on = c["state"].isin(["pre", "in"]) & (st < now + pd.Timedelta(hours=3)) & (st > now - pd.Timedelta(hours=10))
+          ahead = pd.Timedelta(hours=float(sys.argv[1]))
+          on = c["state"].isin(["pre", "in"]) & (st < now + ahead) & (st > now - pd.Timedelta(hours=10))
           sys.exit(0 if on.any() else 1)
           PY
           }
-          # check ESPN every 2 minutes; rebuild and publish as soon as a fight starts or ends
-          # (a fight's state or result changes), and at least every 4th check otherwise
+          live() { window 3; }      # fights within 3 hours, or under way
+          soon() { window 12; }     # a card today
+          started() { python -c "import pandas as pd, sys; c = pd.read_csv('data/espn_card.csv'); sys.exit(0 if c['state'].isin(['in','post']).any() else 1)"; }
           sig() { python -c "import pandas as pd; c = pd.read_csv('data/espn_card.csv'); print(c.reindex(columns=['espn_fight','state','winner','method','end_round']).to_csv(index=False))" 2>/dev/null | md5sum; }
-          end=$(( $(date +%s) + 270*60 )); n=0
-          while live && [ "$(date +%s)" -lt "$end" ]; do
-            sleep 120
+          rebuild() { python src/get_data.py --offline && python src/predict.py && python src/site_data.py || true; }
+          refresh_lines() {   # same sources as a lines run
+            python src/espn.py || true; python src/get_odds.py || true; python src/dk_splits.py || true
+            rebuild; bash .github/save.sh "Update lines" || true; last_lines=$(date +%s)
+          }
+          end=$(( $(date +%s) + 300*60 )); n=0; last_lines=$(date +%s)
+          while soon && [ "$(date +%s)" -lt "$end" ]; do
             git fetch -q origin main && git checkout -q origin/main -- src || true   # pick up fixes pushed mid-card
-            before=$(sig); python src/espn.py || true; after=$(sig); n=$((n + 1))
-            if [ "$before" != "$after" ] || [ $((n % 4)) -eq 0 ]; then
-              python src/get_data.py --offline && python src/predict.py && python src/site_data.py || true
-              bash .github/save.sh "Update live" || true
+            if ! started && [ $(( $(date +%s) - last_lines )) -ge 1800 ]; then
+              refresh_lines     # before the first fight: lines and picks every 30 minutes
+            fi
+            if live; then
+              sleep 120
+              before=$(sig); python src/espn.py || true; after=$(sig); n=$((n + 1))
+              if [ "$before" != "$after" ] || [ $((n % 4)) -eq 0 ]; then
+                rebuild; bash .github/save.sh "Update live" || true
+              fi
+            else
+              sleep 300
             fi
           done
-          # out of time with fights still to go: queue the next live run so the card never goes stale
-          if live; then
-            echo "Fights still to go: queueing the next live run"
+          # near the time limit with the card still to finish: queue the next run so it never goes stale
+          if soon; then
+            echo "Card not finished: queueing the next live run"
             gh workflow run fight-week.yml --ref main -f kind=live || echo "could not queue the next run"
           fi
         env:
           GH_TOKEN: ${{ github.token }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
