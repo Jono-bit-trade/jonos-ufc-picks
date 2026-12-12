@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:02Z",
+ "updated": "2026-12-12T10:18Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -306,12 +306,12 @@
    "record": "7-1"
   },
   {
-   "fighter": "Leon Edwards",
+   "fighter": "Zhang Weili",
    "rating": 1795,
-   "rd": 98,
+   "rd": 104,
    "last_fight": "2025-11-15",
-   "division": "Welterweight",
-   "record": "14-5"
+   "division": "Women's Flyweight",
+   "record": "10-3"
   },
   {
    "fighter": "Dustin Poirier",
@@ -320,14 +320,6 @@
    "last_fight": "2025-07-19",
    "division": "Lightweight",
    "record": "22-9"
-  },
-  {
-   "fighter": "Zhang Weili",
-   "rating": 1795,
-   "rd": 104,
-   "last_fight": "2025-11-15",
-   "division": "Women's Flyweight",
-   "record": "10-3"
   },
   {
    "fighter": "Joe Pyfer",
@@ -346,6 +338,14 @@
    "record": "5-0"
   },
   {
+   "fighter": "Leon Edwards",
+   "rating": 1795,
+   "rd": 98,
+   "last_fight": "2025-11-15",
+   "division": "Welterweight",
+   "record": "14-5"
+  },
+  {
    "fighter": "Lerone Murphy",
    "rating": 1793,
    "rd": 111,
@@ -362,14 +362,6 @@
    "record": "8-2"
   },
   {
-   "fighter": "Sean Strickland",
-   "rating": 1791,
-   "rd": 89,
-   "last_fight": "2026-05-09",
-   "division": "Middleweight",
-   "record": "18-7"
-  },
-  {
    "fighter": "Mike Malott",
    "rating": 1791,
    "rd": 113,
@@ -384,6 +376,14 @@
    "last_fight": "2026-11-14",
    "division": "Women's Bantamweight",
    "record": "16-3"
+  },
+  {
+   "fighter": "Sean Strickland",
+   "rating": 1791,
+   "rd": 89,
+   "last_fight": "2026-05-09",
+   "division": "Middleweight",
+   "record": "18-7"
   },
   {
    "fighter": "Grant Dawson",
