@@ -15,7 +15,7 @@
   "favorite": false,
   "underdog": true,
   "moneyLine": 136,
-  "spreadOdds": -110.0,
+  "spreadOdds": -105.0,
   "open": {
    "favorite": false,
    "pointSpread": {
@@ -71,12 +71,12 @@
     "american": "+5.5"
    },
    "spread": {
-    "value": 1.9,
-    "displayValue": "10/11",
-    "alternateDisplayValue": "-110",
-    "decimal": 1.9,
-    "fraction": "10/11",
-    "american": "-110"
+    "value": 1.95,
+    "displayValue": "20/21",
+    "alternateDisplayValue": "-105",
+    "decimal": 1.95,
+    "fraction": "20/21",
+    "american": "-105"
    },
    "moneyLine": {
     "value": 2.36,
@@ -96,12 +96,12 @@
      "american": "+275"
     },
     "submission": {
-     "value": 10.0,
-     "displayValue": "9/1",
-     "alternateDisplayValue": "+900",
-     "decimal": 10.0,
-     "fraction": "9/1",
-     "american": "+900"
+     "value": 11.0,
+     "displayValue": "10/1",
+     "alternateDisplayValue": "+1000",
+     "decimal": 11.0,
+     "fraction": "10/1",
+     "american": "+1000"
     },
     "points": {
      "value": 8.5,
@@ -121,7 +121,7 @@
   "favorite": true,
   "underdog": false,
   "moneyLine": -162,
-  "spreadOdds": -120.0,
+  "spreadOdds": -125.0,
   "open": {
    "favorite": true,
    "pointSpread": {
@@ -177,12 +177,12 @@
     "american": "-5.5"
    },
    "spread": {
-    "value": 1.83,
-    "displayValue": "5/6",
-    "alternateDisplayValue": "-120",
-    "decimal": 1.83,
-    "fraction": "5/6",
-    "american": "-120"
+    "value": 1.8,
+    "displayValue": "4/5",
+    "alternateDisplayValue": "-125",
+    "decimal": 1.8,
+    "fraction": "4/5",
+    "american": "-125"
    },
    "moneyLine": {
     "value": 1.61,
@@ -210,12 +210,12 @@
      "american": "+300"
     },
     "points": {
-     "value": 4.8,
-     "displayValue": "19/5",
-     "alternateDisplayValue": "+380",
-     "decimal": 4.8,
-     "fraction": "19/5",
-     "american": "+380"
+     "value": 4.5,
+     "displayValue": "7/2",
+     "alternateDisplayValue": "+350",
+     "decimal": 4.5,
+     "fraction": "7/2",
+     "american": "+350"
     }
    }
   },

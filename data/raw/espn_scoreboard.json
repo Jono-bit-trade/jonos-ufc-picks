@@ -507,8 +507,8 @@
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": false,
-     "recent": false,
+     "playByPlayAvailable": true,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -539,6 +539,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -566,6 +567,7 @@
          ]
         }
        },
+       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -579,15 +581,15 @@
      "status": {
       "clock": 0.0,
       "displayClock": "-",
-      "period": 0,
+      "period": 1,
       "type": {
-       "id": "1",
-       "name": "STATUS_SCHEDULED",
-       "state": "pre",
+       "id": "142",
+       "name": "STATUS_END_OF_ROUND",
+       "state": "in",
        "completed": false,
-       "description": "Scheduled",
-       "detail": "Sat, December 12th at 5:00 PM EST",
-       "shortDetail": "12/12 - 5:00 PM EST"
+       "description": "End of Round",
+       "detail": "End R1",
+       "shortDetail": "End R1"
       }
      },
      "broadcasts": [
@@ -596,6 +598,78 @@
        "names": [
         "Paramount+"
        ]
+      }
+     ],
+     "details": [
+      {
+       "id": "27756",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27755",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27754",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27753",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27752",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27751",
+       "type": {
+        "id": "4",
+        "text": "Staredown"
+       }
+      },
+      {
+       "id": "27732",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27750",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27731",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27730",
+       "type": {
+        "id": "1",
+        "text": "Fight Open"
+       }
       }
      ],
      "format": {
@@ -636,7 +710,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -764,7 +838,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -892,7 +966,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1020,7 +1094,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1148,7 +1222,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1276,7 +1350,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1404,7 +1478,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1532,7 +1606,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1660,7 +1734,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1788,7 +1862,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -1916,7 +1990,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -2044,7 +2118,7 @@
      "timeValid": true,
      "neutralSite": false,
      "playByPlayAvailable": false,
-     "recent": false,
+     "recent": true,
      "venue": {
       "id": "5060",
       "fullName": "T-Mobile Arena",
@@ -2165,13 +2239,26 @@
     {
      "language": "en-US",
      "rel": [
+      "live",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/mma/fightcenter/_/id/600061401",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
       "summary",
       "desktop",
       "event"
      ],
      "href": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
-     "text": "Gamecast",
-     "shortText": "Gamecast",
+     "text": "FightCenter",
+     "shortText": "FightCenter",
      "isExternal": false,
      "isPremium": false
     }
@@ -2190,13 +2277,13 @@
    ],
    "status": {
     "type": {
-     "id": "1",
-     "name": "STATUS_SCHEDULED",
-     "state": "pre",
+     "id": "2",
+     "name": "STATUS_IN_PROGRESS",
+     "state": "in",
      "completed": false,
-     "description": "Scheduled",
-     "detail": "Scheduled",
-     "shortDetail": "Scheduled"
+     "description": "In Progress",
+     "detail": "In Progress",
+     "shortDetail": "In Progress"
     }
    }
   }

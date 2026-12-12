@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:19Z",
+ "updated": "2026-12-12T22:21Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -383,6 +383,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "edge_a": -0.04,
@@ -616,11 +621,11 @@
    "rating_b": 1788,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.378,
-   "odds_a": 154.0,
-   "odds_b": -185.0,
-   "best_a": 154.0,
-   "best_b": -185.0,
+   "market_p_a": 0.388,
+   "odds_a": 145.0,
+   "odds_b": -180.0,
+   "best_a": 145.0,
+   "best_b": -180.0,
    "open_a": 114.0,
    "open_b": -135.0,
    "books": 1.0,
@@ -629,8 +634,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 154.0,
-     "b": -185.0
+     "a": 145.0,
+     "b": -180.0
     }
    ],
    "line_history": [
@@ -753,6 +758,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 145.0,
+     "b": -180.0
     }
    ],
    "locked": true,
@@ -963,11 +973,11 @@
    "rating_b": 1565,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.681,
-   "odds_a": -245.0,
-   "odds_b": 200.0,
-   "best_a": -245.0,
-   "best_b": 200.0,
+   "market_p_a": 0.691,
+   "odds_a": -258.0,
+   "odds_b": 210.0,
+   "best_a": -258.0,
+   "best_b": 210.0,
    "open_a": -205.0,
    "open_b": 170.0,
    "books": 1.0,
@@ -976,8 +986,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -245.0,
-     "b": 200.0
+     "a": -258.0,
+     "b": 210.0
     }
    ],
    "line_history": [
@@ -1100,6 +1110,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -245.0,
      "b": 200.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -258.0,
+     "b": 210.0
     }
    ],
    "locked": true,
@@ -1301,11 +1316,11 @@
    "rating_b": 1566,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.669,
-   "odds_a": -230.0,
-   "odds_b": 190.0,
-   "best_a": -230.0,
-   "best_b": 190.0,
+   "market_p_a": 0.664,
+   "odds_a": -225.0,
+   "odds_b": 185.0,
+   "best_a": -225.0,
+   "best_b": 185.0,
    "open_a": -265.0,
    "open_b": 215.0,
    "books": 1.0,
@@ -1314,8 +1329,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -230.0,
-     "b": 190.0
+     "a": -225.0,
+     "b": 185.0
     }
    ],
    "line_history": [
@@ -1413,6 +1428,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -230.0,
      "b": 190.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -225.0,
+     "b": 185.0
     }
    ],
    "locked": false,
@@ -1614,11 +1634,11 @@
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
-   "market_p_a": 0.887,
-   "odds_a": -1200.0,
-   "odds_b": 750.0,
-   "best_a": -1200.0,
-   "best_b": 750.0,
+   "market_p_a": 0.872,
+   "odds_a": -1000.0,
+   "odds_b": 650.0,
+   "best_a": -1000.0,
+   "best_b": 650.0,
    "open_a": -800.0,
    "open_b": 550.0,
    "books": 1.0,
@@ -1627,8 +1647,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -1200.0,
-     "b": 750.0
+     "a": -1000.0,
+     "b": 650.0
     }
    ],
    "line_history": [
@@ -1726,6 +1746,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -1200.0,
      "b": 750.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -1000.0,
+     "b": 650.0
     }
    ],
    "locked": false,
@@ -1936,11 +1961,11 @@
    "rating_b": 1671,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.295,
-   "odds_a": 225.0,
-   "odds_b": -278.0,
-   "best_a": 225.0,
-   "best_b": -278.0,
+   "market_p_a": 0.309,
+   "odds_a": 210.0,
+   "odds_b": -258.0,
+   "best_a": 210.0,
+   "best_b": -258.0,
    "open_a": 225.0,
    "open_b": -278.0,
    "books": 1.0,
@@ -1949,8 +1974,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 225.0,
-     "b": -278.0
+     "a": 210.0,
+     "b": -258.0
     }
    ],
    "line_history": [
@@ -2073,6 +2098,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 225.0,
      "b": -278.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 210.0,
+     "b": -258.0
     }
    ],
    "locked": false,
@@ -2283,11 +2313,11 @@
    "rating_b": 1699,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.378,
-   "odds_a": 154.0,
-   "odds_b": -185.0,
-   "best_a": 154.0,
-   "best_b": -185.0,
+   "market_p_a": 0.396,
+   "odds_a": 142.0,
+   "odds_b": -170.0,
+   "best_a": 142.0,
+   "best_b": -170.0,
    "open_a": 185.0,
    "open_b": -225.0,
    "books": 1.0,
@@ -2296,8 +2326,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 154.0,
-     "b": -185.0
+     "a": 142.0,
+     "b": -170.0
     }
    ],
    "line_history": [
@@ -2420,6 +2450,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 142.0,
+     "b": -170.0
     }
    ],
    "locked": false,
@@ -2630,11 +2665,11 @@
    "rating_b": 1618,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.243,
-   "odds_a": 295.0,
-   "odds_b": -375.0,
-   "best_a": 295.0,
-   "best_b": -375.0,
+   "market_p_a": 0.234,
+   "odds_a": 310.0,
+   "odds_b": -395.0,
+   "best_a": 310.0,
+   "best_b": -395.0,
    "open_a": 285.0,
    "open_b": -360.0,
    "books": 1.0,
@@ -2643,8 +2678,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 295.0,
-     "b": -375.0
+     "a": 310.0,
+     "b": -395.0
     }
    ],
    "line_history": [
@@ -2767,6 +2802,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 295.0,
      "b": -375.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 310.0,
+     "b": -395.0
     }
    ],
    "locked": false,
@@ -2968,11 +3008,11 @@
    "rating_b": 1415,
    "debut_a": true,
    "debut_b": false,
-   "market_p_a": 0.744,
-   "odds_a": -345.0,
-   "odds_b": 275.0,
-   "best_a": -345.0,
-   "best_b": 275.0,
+   "market_p_a": 0.757,
+   "odds_a": -375.0,
+   "odds_b": 295.0,
+   "best_a": -375.0,
+   "best_b": 295.0,
    "open_a": -355.0,
    "open_b": 280.0,
    "books": 1.0,
@@ -2981,8 +3021,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -345.0,
-     "b": 275.0
+     "a": -375.0,
+     "b": 295.0
     }
    ],
    "line_history": [
@@ -3105,6 +3145,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -345.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -375.0,
+     "b": 295.0
     }
    ],
    "locked": false,
@@ -3452,6 +3497,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "locked": true,
@@ -3653,11 +3703,11 @@
    "rating_b": 1469,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.583,
-   "odds_a": -155.0,
-   "odds_b": 130.0,
-   "best_a": -155.0,
-   "best_b": 130.0,
+   "market_p_a": 0.593,
+   "odds_a": -162.0,
+   "odds_b": 136.0,
+   "best_a": -162.0,
+   "best_b": 136.0,
    "open_a": -175.0,
    "open_b": 145.0,
    "books": 1.0,
@@ -3666,8 +3716,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -155.0,
-     "b": 130.0
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "line_history": [
@@ -3760,6 +3810,11 @@
      "t": "2026-12-12T12:19Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
    "locked": true,
@@ -3970,11 +4025,11 @@
    "rating_b": 1608,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.286,
-   "odds_a": 235.0,
-   "odds_b": -290.0,
-   "best_a": 235.0,
-   "best_b": -290.0,
+   "market_p_a": 0.282,
+   "odds_a": 240.0,
+   "odds_b": -298.0,
+   "best_a": 240.0,
+   "best_b": -298.0,
    "open_a": 200.0,
    "open_b": -245.0,
    "books": 1.0,
@@ -3983,8 +4038,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 235.0,
-     "b": -290.0
+     "a": 240.0,
+     "b": -298.0
     }
    ],
    "line_history": [
@@ -4082,6 +4137,11 @@
      "t": "2026-12-12T12:19Z",
      "a": 235.0,
      "b": -290.0
+    },
+    {
+     "t": "2026-12-12T22:21Z",
+     "a": 240.0,
+     "b": -298.0
     }
    ],
    "locked": true,
@@ -4276,8 +4336,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 5:00 PM EST",
+   "state": "in",
+   "status": "End R1",
    "result": null,
    "rating_a": 1500,
    "rating_b": 1421,
@@ -4286,20 +4346,14 @@
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
-   "best_a": -218.0,
-   "best_b": 180.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -218.0,
    "open_b": 180.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -218.0,
-     "b": 180.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-09T00:39Z",
@@ -4381,8 +4435,8 @@
    "expert_lean": null
   }
  ],
- "final": false,
- "final_at": "2026-12-12T20:07Z",
+ "final": true,
+ "final_at": null,
  "gated": true,
  "locked_count": 5
 }
