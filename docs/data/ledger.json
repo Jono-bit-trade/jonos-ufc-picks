@@ -1,16 +1,44 @@
 {
  "from": "2026-10-31",
- "fights": 68,
- "model_right": 45,
- "our_bets": 30,
- "our_won": 20,
- "our_units": -0.33,
- "our_risked": 30.5,
- "our_staked_units": -0.54,
+ "fights": 69,
+ "model_right": 46,
+ "our_bets": 31,
+ "our_won": 21,
+ "our_units": 0.28,
+ "our_risked": 32.0,
+ "our_staked_units": 0.38,
  "value_bets": 26,
  "value_won": 19,
  "value_units": 5.42,
  "rows": [
+  {
+   "fight_id": "2026-12-12|Jacqueline Cavalcanti|Michelle Montague",
+   "date": "2026-12-12",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "winner": "Michelle Montague",
+   "result": "b",
+   "model_pick": "Michelle Montague",
+   "model_odds": -162.0,
+   "our_pick": "Michelle Montague",
+   "our_odds": -162.0,
+   "expert_lean": "Michelle Montague",
+   "logged_at": "2026-12-12T23:31Z",
+   "model_units": 0.617,
+   "our_units": 0.617,
+   "stake": 1.5,
+   "our_staked_units": 0.925,
+   "value_pick": null,
+   "value_odds": null,
+   "value_units": null,
+   "our_source": "experts",
+   "model_rule": 2,
+   "our_first_odds": -162.0,
+   "value_first_odds": null,
+   "our_clv": 0.0,
+   "value_clv": null,
+   "tier": "Low"
+  },
   {
    "fight_id": "2026-12-12|Malcolm Wellmaker|John Yannis",
    "date": "2026-12-12",
@@ -1920,14 +1948,14 @@
  "model_bets": 19,
  "model_won": 15,
  "model_staked_units": 2.46,
- "experts_bets": 11,
- "experts_won": 5,
- "experts_staked_units": -3.01,
+ "experts_bets": 12,
+ "experts_won": 6,
+ "experts_staked_units": -2.08,
  "our_clv": {
-  "bets": 19,
+  "bets": 20,
   "beat": 10,
-  "even": 3,
-  "avg": 0.39
+  "even": 4,
+  "avg": 0.37
  },
  "value_clv": {
   "bets": 15,
@@ -1945,8 +1973,8 @@
    "right": 16
   },
   "Low": {
-   "picks": 19,
-   "right": 11
+   "picks": 20,
+   "right": 12
   }
  }
 }

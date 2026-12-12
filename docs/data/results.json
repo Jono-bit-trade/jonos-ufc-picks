@@ -267,12 +267,22 @@
   }
  ],
  "ours": {
-  "bets": 30,
-  "wins": 20,
-  "units": -0.33,
-  "roi_pct": -1.1,
-  "moved_toward_pct": 74.1,
+  "bets": 31,
+  "wins": 21,
+  "units": 0.29,
+  "roi_pct": 0.9,
+  "moved_toward_pct": 75.0,
   "recent": [
+   {
+    "date": "2026-12-12",
+    "fight": "Jacqueline Cavalcanti vs Michelle Montague",
+    "pick": "Michelle Montague",
+    "odds": -162,
+    "won": true,
+    "method": "SUB",
+    "units": 0.62,
+    "moved_toward": true
+   },
    {
     "date": "2026-12-12",
     "fight": "Malcolm Wellmaker vs John Yannis",

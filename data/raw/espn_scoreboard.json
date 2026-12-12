@@ -1307,7 +1307,7 @@
        "uid": "s:3301~a:4916259",
        "type": "athlete",
        "order": 2,
-       "winner": false,
+       "winner": true,
        "athlete": {
         "fullName": "Michelle Montague",
         "displayName": "Michelle Montague",
@@ -1332,18 +1332,19 @@
       }
      ],
      "status": {
-      "clock": 295.0,
-      "displayClock": "4:55",
+      "clock": 172.0,
+      "displayClock": "2:52",
       "period": 2,
       "type": {
-       "id": "31",
-       "name": "STATUS_IN_PROGRESS_2",
-       "state": "in",
-       "completed": false,
-       "description": "In Progress",
-       "detail": "R2, 4:55",
-       "shortDetail": "R2, 4:55"
-      }
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
      },
      "broadcasts": [
       {
@@ -1354,6 +1355,48 @@
       }
      ],
      "details": [
+      {
+       "id": "27815",
+       "type": {
+        "id": "20",
+        "text": "Unofficial Winner Submission"
+       }
+      },
+      {
+       "id": "27814",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27813",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27812",
+       "type": {
+        "id": "16",
+        "text": "Submission Attempt"
+       }
+      },
+      {
+       "id": "27811",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27810",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27769",
        "type": {
@@ -1380,34 +1423,6 @@
        "type": {
         "id": "4",
         "text": "Staredown"
-       }
-      },
-      {
-       "id": "27795",
-       "type": {
-        "id": "3",
-        "text": "Tale of the tape"
-       }
-      },
-      {
-       "id": "27794",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27793",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27792",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
        }
       }
      ],
