@@ -1298,7 +1298,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "10-2-0"
+         "summary": "10-3-0"
         }
        ]
       },
@@ -1332,8 +1332,8 @@
       }
      ],
      "status": {
-      "clock": 172.0,
-      "displayClock": "2:52",
+      "clock": 140.0,
+      "displayClock": "2:20",
       "period": 2,
       "type": {
        "id": "3",
@@ -1355,6 +1355,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27817",
+       "type": {
+        "id": "21",
+        "text": "Unofficial Winner Kotko"
+       }
+      },
+      {
+       "id": "27816",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
       {
        "id": "27815",
        "type": {
@@ -1409,20 +1423,6 @@
        "type": {
         "id": "18",
         "text": "Round End"
-       }
-      },
-      {
-       "id": "27797",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27796",
-       "type": {
-        "id": "4",
-        "text": "Staredown"
        }
       }
      ],

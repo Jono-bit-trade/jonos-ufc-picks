@@ -279,7 +279,7 @@
     "pick": "Michelle Montague",
     "odds": -162,
     "won": true,
-    "method": "SUB",
+    "method": "KO",
     "units": 0.62,
     "moved_toward": true
    },
