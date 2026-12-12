@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:03Z",
+ "updated": "2026-12-12T23:10Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,7 +240,7 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.329,
+   "p_model_a": 0.334,
    "p_a": 0.554,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
@@ -433,9 +433,14 @@
      "t": "2026-12-12T23:03Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": -162.0,
+     "b": 136.0
     }
    ],
-   "edge_a": -0.04,
+   "edge_a": -0.039,
    "pick": null,
    "our_pick": "Charles Oliveira",
    "bet_to": -165,
@@ -448,19 +453,19 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.308,
-    "KO": 0.425,
+    "DEC": 0.309,
+    "KO": 0.424,
     "SUB": 0.267
    },
    "how": {
     "a": {
-     "DEC": 0.188,
+     "DEC": 0.189,
      "KO": 0.116,
      "SUB": 0.249
     },
     "b": {
      "DEC": 0.12,
-     "KO": 0.309,
+     "KO": 0.308,
      "SUB": 0.018
     }
    }
@@ -666,7 +671,7 @@
    "rating_b": 1788,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.45,
+   "p_model_a": 0.449,
    "p_a": 0.433,
    "model_pick": "Sergei Pavlovich",
    "tier": "Low",
@@ -857,6 +862,11 @@
     },
     {
      "t": "2026-12-12T23:03Z",
+     "a": 154.0,
+     "b": -185.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
      "a": 154.0,
      "b": -185.0
     }
@@ -1286,9 +1296,14 @@
      "t": "2026-12-12T23:03Z",
      "a": -258.0,
      "b": 210.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": -258.0,
+     "b": 210.0
     }
    ],
-   "edge_a": 0.046,
+   "edge_a": 0.047,
    "pick": "Brandon Moreno",
    "our_pick": "Brandon Moreno",
    "bet_to": -280,
@@ -1303,7 +1318,7 @@
    "method": {
     "DEC": 0.612,
     "KO": 0.215,
-    "SUB": 0.174
+    "SUB": 0.173
    },
    "how": {
     "a": {
@@ -1313,7 +1328,7 @@
     },
     "b": {
      "DEC": 0.163,
-     "KO": 0.081,
+     "KO": 0.08,
      "SUB": 0.019
     }
    }
@@ -1510,12 +1525,12 @@
    "rating_b": 1566,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.596,
+   "p_model_a": 0.597,
    "p_a": 0.687,
    "model_pick": "King Green",
    "tier": "Medium",
-   "fair_odds_a": -219,
-   "fair_odds_b": 219,
+   "fair_odds_a": -220,
+   "fair_odds_b": 220,
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
@@ -1678,9 +1693,14 @@
      "t": "2026-12-12T23:03Z",
      "a": -218.0,
      "b": 180.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": -218.0,
+     "b": 180.0
     }
    ],
-   "edge_a": 0.029,
+   "edge_a": 0.03,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -1703,7 +1723,7 @@
     "b": {
      "DEC": 0.18,
      "KO": 0.103,
-     "SUB": 0.03
+     "SUB": 0.029
     }
    }
   },
@@ -1899,12 +1919,12 @@
    "rating_b": 1500,
    "debut_a": false,
    "debut_b": true,
-   "p_model_a": 0.796,
+   "p_model_a": 0.793,
    "p_a": 0.927,
    "model_pick": "Damian Pinas",
    "tier": "High",
-   "fair_odds_a": -1271,
-   "fair_odds_b": 1271,
+   "fair_odds_a": -1268,
+   "fair_odds_b": 1268,
    "market_p_a": 0.872,
    "odds_a": -1000.0,
    "odds_b": 650.0,
@@ -2067,6 +2087,11 @@
      "t": "2026-12-12T23:03Z",
      "a": -1000.0,
      "b": 650.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": -1000.0,
+     "b": 650.0
     }
    ],
    "edge_a": 0.055,
@@ -2090,7 +2115,7 @@
      "SUB": 0.1
     },
     "b": {
-     "DEC": 0.025,
+     "DEC": 0.026,
      "KO": 0.031,
      "SUB": 0.016
     }
@@ -2297,12 +2322,12 @@
    "rating_b": 1671,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.427,
+   "p_model_a": 0.43,
    "p_a": 0.314,
    "model_pick": "Ethyn Ewing",
    "tier": "Medium",
-   "fair_odds_a": 219,
-   "fair_odds_b": -219,
+   "fair_odds_a": 218,
+   "fair_odds_b": -218,
    "market_p_a": 0.309,
    "odds_a": 210.0,
    "odds_b": -258.0,
@@ -2488,6 +2513,11 @@
     },
     {
      "t": "2026-12-12T23:03Z",
+     "a": 210.0,
+     "b": -258.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
      "a": 210.0,
      "b": -258.0
     }
@@ -2913,6 +2943,11 @@
      "t": "2026-12-12T23:03Z",
      "a": 142.0,
      "b": -170.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": 142.0,
+     "b": -170.0
     }
    ],
    "edge_a": 0.003,
@@ -2925,8 +2960,8 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.446,
-    "KO": 0.375,
+    "DEC": 0.447,
+    "KO": 0.374,
     "SUB": 0.179
    },
    "how": {
@@ -3143,12 +3178,12 @@
    "rating_b": 1618,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.382,
+   "p_model_a": 0.385,
    "p_a": 0.173,
    "model_pick": "Cody Haddon",
    "tier": "High",
-   "fair_odds_a": 480,
-   "fair_odds_b": -480,
+   "fair_odds_a": 479,
+   "fair_odds_b": -479,
    "market_p_a": 0.228,
    "odds_a": 320.0,
    "odds_b": -410.0,
@@ -3336,6 +3371,11 @@
      "t": "2026-12-12T23:03Z",
      "a": 320.0,
      "b": -410.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": 320.0,
+     "b": -410.0
     }
    ],
    "edge_a": -0.056,
@@ -3350,7 +3390,7 @@
    "method": {
     "DEC": 0.558,
     "KO": 0.3,
-    "SUB": 0.141
+    "SUB": 0.142
    },
    "how": {
     "a": {
@@ -3359,8 +3399,8 @@
      "SUB": 0.025
     },
     "b": {
-     "DEC": 0.455,
-     "KO": 0.256,
+     "DEC": 0.454,
+     "KO": 0.257,
      "SUB": 0.116
     }
    }
@@ -3750,6 +3790,11 @@
      "t": "2026-12-12T23:03Z",
      "a": -395.0,
      "b": 310.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": -395.0,
+     "b": 310.0
     }
    ],
    "edge_a": 0.076,
@@ -3764,7 +3809,7 @@
    "method": {
     "DEC": 0.386,
     "KO": 0.335,
-    "SUB": 0.279
+    "SUB": 0.28
    },
    "how": {
     "a": {
@@ -4175,6 +4220,11 @@
      "t": "2026-12-12T23:03Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-12T23:10Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "edge_a": 0.015,
@@ -4395,8 +4445,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 5:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1446,
    "rating_b": 1469,
@@ -4411,20 +4461,14 @@
    "market_p_a": 0.583,
    "odds_a": -155.0,
    "odds_b": 130.0,
-   "best_a": -155.0,
-   "best_b": 130.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -175.0,
    "open_b": 145.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -155.0,
-     "b": 130.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-08T06:33Z",
@@ -4580,20 +4624,20 @@
     "odds": -155.0
    },
    "method": {
-    "DEC": 0.397,
-    "KO": 0.408,
-    "SUB": 0.195
+    "DEC": 0.39,
+    "KO": 0.411,
+    "SUB": 0.199
    },
    "how": {
     "a": {
-     "DEC": 0.244,
-     "KO": 0.237,
-     "SUB": 0.11
+     "DEC": 0.171,
+     "KO": 0.166,
+     "SUB": 0.077
     },
     "b": {
-     "DEC": 0.153,
-     "KO": 0.171,
-     "SUB": 0.085
+     "DEC": 0.22,
+     "KO": 0.245,
+     "SUB": 0.122
     }
    }
   },
@@ -4794,9 +4838,14 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-12T22:00Z",
-   "state": "in",
-   "status": "R3, 4:44",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 -",
+   "result": {
+    "winner": "Angela Hill",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 -",
+    "pick_won": false
+   },
    "rating_a": 1550,
    "rating_b": 1608,
    "debut_a": false,
@@ -4948,20 +4997,20 @@
     "odds": -245.0
    },
    "method": {
-    "DEC": 0.584,
-    "KO": 0.259,
-    "SUB": 0.156
+    "DEC": 0.585,
+    "KO": 0.258,
+    "SUB": 0.157
    },
    "how": {
     "a": {
-     "DEC": 0.108,
+     "DEC": 0.112,
      "KO": 0.019,
-     "SUB": 0.035
+     "SUB": 0.036
     },
     "b": {
-     "DEC": 0.476,
-     "KO": 0.241,
-     "SUB": 0.122
+     "DEC": 0.473,
+     "KO": 0.239,
+     "SUB": 0.121
     }
    }
   },
@@ -5262,13 +5311,13 @@
    "posted": null,
    "method": {
     "DEC": 0.392,
-    "KO": 0.402,
+    "KO": 0.403,
     "SUB": 0.205
    },
    "how": {
     "a": {
      "DEC": 0.17,
-     "KO": 0.271,
+     "KO": 0.272,
      "SUB": 0.107
     },
     "b": {
