@@ -579,17 +579,17 @@
       }
      ],
      "status": {
-      "clock": 0.0,
-      "displayClock": "-",
-      "period": 1,
+      "clock": 107.0,
+      "displayClock": "1:47",
+      "period": 2,
       "type": {
        "id": "142",
        "name": "STATUS_END_OF_ROUND",
        "state": "in",
        "completed": false,
        "description": "End of Round",
-       "detail": "End R1",
-       "shortDetail": "End R1"
+       "detail": "End R2",
+       "shortDetail": "End R2"
       }
      },
      "broadcasts": [
@@ -601,6 +601,27 @@
       }
      ],
      "details": [
+      {
+       "id": "27759",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
+      {
+       "id": "27758",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27757",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
       {
        "id": "27756",
        "type": {
@@ -648,27 +669,6 @@
        "type": {
         "id": "3",
         "text": "Tale of the tape"
-       }
-      },
-      {
-       "id": "27750",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27731",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27730",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
        }
       }
      ],
