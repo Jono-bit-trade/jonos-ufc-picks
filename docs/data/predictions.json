@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:38Z",
+ "updated": "2026-12-12T07:02Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -47,8 +47,8 @@
    "record_a": "37-11-0",
    "record_b": "28-8-0",
    "experts": {
-    "picks_a": 10,
-    "picks_b": 6,
+    "picks_a": 11,
+    "picks_b": 7,
     "high_a": 4,
     "high_b": 3,
     "url": null,
@@ -146,6 +146,24 @@
       "winning": false
      },
      {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "a",
       "conf": "Med",
@@ -202,14 +220,14 @@
     ]
    },
    "splits": {
-    "handle_a": 0.31,
-    "handle_b": 0.69,
-    "bets_a": 0.46,
-    "bets_b": 0.54,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.37,
+    "handle_b": 0.63,
+    "bets_a": 0.48,
+    "bets_b": 0.52,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [
-    "Close fight and 10 of 16 analysts pick Oliveira"
+    "Close fight and 11 of 18 analysts pick Oliveira"
    ],
    "weight_class": "Lightweight",
    "rounds": 5,
@@ -350,6 +368,11 @@
      "t": "2026-12-12T00:38Z",
      "a": -155.0,
      "b": 130.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": -0.036,
@@ -393,7 +416,7 @@
    "record_b": "21-3-0",
    "experts": {
     "picks_a": 5,
-    "picks_b": 11,
+    "picks_b": 13,
     "high_a": 2,
     "high_b": 5,
     "url": null,
@@ -491,6 +514,15 @@
       "winning": false
      },
      {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
       "name": "FALSE PROFIT",
       "side": "b",
       "conf": "Med",
@@ -536,6 +568,15 @@
       "winning": false
      },
      {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "a",
       "conf": "Low",
@@ -547,11 +588,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.53,
-    "handle_b": 0.47,
-    "bets_a": 0.58,
-    "bets_b": 0.42,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.7,
+    "handle_b": 0.3,
+    "bets_a": 0.6,
+    "bets_b": 0.4,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Heavyweight",
@@ -693,6 +734,11 @@
      "t": "2026-12-12T00:38Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 154.0,
+     "b": -185.0
     }
    ],
    "edge_a": 0.056,
@@ -733,7 +779,7 @@
    "record_b": "20-9-0",
    "experts": {
     "picks_a": 13,
-    "picks_b": 3,
+    "picks_b": 5,
     "high_a": 1,
     "high_b": 1,
     "url": null,
@@ -792,6 +838,24 @@
       "method": "Decision",
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -887,15 +951,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.44,
-    "handle_b": 0.56,
-    "bets_a": 0.65,
-    "bets_b": 0.35,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.42,
+    "handle_b": 0.58,
+    "bets_a": 0.63,
+    "bets_b": 0.37,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [
-    "Our chance 72% vs the line's 68% (4 points of value)",
-    "13 of 16 analysts agree",
+    "Our chance 73% vs the line's 68% (5 points of value)",
+    "13 of 18 analysts agree",
     "Rated 151 points higher"
    ],
    "weight_class": "Flyweight",
@@ -910,16 +974,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.747,
-   "p_a": 0.723,
+   "p_a": 0.728,
    "model_pick": "Brandon Moreno",
    "tier": "High",
-   "fair_odds_a": -261,
-   "fair_odds_b": 261,
-   "market_p_a": 0.675,
-   "odds_a": -238.0,
-   "odds_b": 195.0,
-   "best_a": -238.0,
-   "best_b": 195.0,
+   "fair_odds_a": -267,
+   "fair_odds_b": 267,
+   "market_p_a": 0.681,
+   "odds_a": -245.0,
+   "odds_b": 200.0,
+   "best_a": -245.0,
+   "best_b": 200.0,
    "open_a": -205.0,
    "open_b": 170.0,
    "books": 1.0,
@@ -928,8 +992,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -238.0,
-     "b": 195.0
+     "a": -245.0,
+     "b": 200.0
     }
    ],
    "line_history": [
@@ -1037,12 +1101,17 @@
      "t": "2026-12-12T00:38Z",
      "a": -238.0,
      "b": 195.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -245.0,
+     "b": 200.0
     }
    ],
-   "edge_a": 0.048,
+   "edge_a": 0.047,
    "pick": "Brandon Moreno",
    "our_pick": "Brandon Moreno",
-   "bet_to": -260,
+   "bet_to": -265,
    "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
@@ -1054,17 +1123,17 @@
    "method": {
     "DEC": 0.612,
     "KO": 0.216,
-    "SUB": 0.171
+    "SUB": 0.172
    },
    "how": {
     "a": {
-     "DEC": 0.44,
-     "KO": 0.132,
-     "SUB": 0.151
+     "DEC": 0.443,
+     "KO": 0.133,
+     "SUB": 0.152
     },
     "b": {
-     "DEC": 0.172,
-     "KO": 0.085,
+     "DEC": 0.169,
+     "KO": 0.083,
      "SUB": 0.02
     }
    }
@@ -1079,7 +1148,7 @@
    "record_a": "36-18-1",
    "record_b": "21-10-0",
    "experts": {
-    "picks_a": 13,
+    "picks_a": 17,
     "picks_b": 0,
     "high_a": 4,
     "high_b": 0,
@@ -1151,12 +1220,48 @@
       "winning": false
      },
      {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
+      "name": "BetSam",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "201-121",
+      "units": -10.2,
+      "winning": false
+     },
+     {
       "name": "Kunath",
       "side": "a",
       "conf": "Med",
       "method": "Decision",
       "record": "202-129",
       "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
@@ -1207,11 +1312,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.89,
-    "handle_b": 0.11,
-    "bets_a": 0.79,
-    "bets_b": 0.21,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.79,
+    "handle_b": 0.21,
+    "bets_a": 0.76,
+    "bets_b": 0.24,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Catch Weight",
@@ -1328,6 +1433,11 @@
      "t": "2026-12-12T00:38Z",
      "a": -230.0,
      "b": 190.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -230.0,
+     "b": 190.0
     }
    ],
    "edge_a": 0.029,
@@ -1367,9 +1477,9 @@
    "record_a": "11-1-0",
    "record_b": "9-2-0",
    "experts": {
-    "picks_a": 15,
+    "picks_a": 17,
     "picks_b": 0,
-    "high_a": 15,
+    "high_a": 17,
     "high_b": 0,
     "url": null,
     "win_a": 3,
@@ -1409,6 +1519,24 @@
       "method": "KO/TKO",
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -1513,11 +1641,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.92,
-    "handle_b": 0.08,
-    "bets_a": 0.86,
-    "bets_b": 0.14,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.83,
+    "handle_b": 0.17,
+    "bets_a": 0.8,
+    "bets_b": 0.2,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Light Heavyweight",
@@ -1532,16 +1660,16 @@
    "debut_a": false,
    "debut_b": true,
    "p_model_a": 0.795,
-   "p_a": 0.94,
+   "p_a": 0.936,
    "model_pick": "Damian Pinas",
    "tier": "High",
-   "fair_odds_a": -1566,
-   "fair_odds_b": 1566,
-   "market_p_a": 0.893,
-   "odds_a": -1350.0,
-   "odds_b": 800.0,
-   "best_a": -1350.0,
-   "best_b": 800.0,
+   "fair_odds_a": -1465,
+   "fair_odds_b": 1465,
+   "market_p_a": 0.887,
+   "odds_a": -1200.0,
+   "odds_b": 750.0,
+   "best_a": -1200.0,
+   "best_b": 750.0,
    "open_a": -800.0,
    "open_b": 550.0,
    "books": 1.0,
@@ -1550,8 +1678,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -1350.0,
-     "b": 800.0
+     "a": -1200.0,
+     "b": 750.0
     }
    ],
    "line_history": [
@@ -1634,9 +1762,14 @@
      "t": "2026-12-12T00:38Z",
      "a": -1350.0,
      "b": 800.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -1200.0,
+     "b": 750.0
     }
    ],
-   "edge_a": 0.047,
+   "edge_a": 0.049,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -1647,18 +1780,18 @@
    "posted": null,
    "method": {
     "DEC": 0.256,
-    "KO": 0.629,
+    "KO": 0.628,
     "SUB": 0.115
    },
    "how": {
     "a": {
-     "DEC": 0.235,
-     "KO": 0.604,
+     "DEC": 0.234,
+     "KO": 0.601,
      "SUB": 0.101
     },
     "b": {
-     "DEC": 0.021,
-     "KO": 0.026,
+     "DEC": 0.022,
+     "KO": 0.027,
      "SUB": 0.014
     }
    }
@@ -1674,9 +1807,9 @@
    "record_b": "10-2-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 16,
+    "picks_b": 18,
     "high_a": 0,
-    "high_b": 8,
+    "high_b": 9,
     "url": null,
     "win_a": 0,
     "win_b": 3,
@@ -1715,6 +1848,15 @@
       "method": "Decision",
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
       "winning": false
      },
      {
@@ -1769,6 +1911,15 @@
       "method": "Decision",
       "record": "171-128",
       "units": -46.61,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -1828,11 +1979,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.15,
-    "handle_b": 0.85,
-    "bets_a": 0.09,
-    "bets_b": 0.91,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.22,
+    "handle_b": 0.78,
+    "bets_a": 0.1,
+    "bets_b": 0.9,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -1974,6 +2125,11 @@
      "t": "2026-12-12T00:38Z",
      "a": 230.0,
      "b": -285.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 230.0,
+     "b": -285.0
     }
    ],
    "edge_a": 0.004,
@@ -2014,9 +2170,9 @@
    "record_b": "18-6-1",
    "experts": {
     "picks_a": 0,
-    "picks_b": 16,
+    "picks_b": 18,
     "high_a": 0,
-    "high_b": 10,
+    "high_b": 11,
     "url": null,
     "win_a": 0,
     "win_b": 3,
@@ -2055,6 +2211,15 @@
       "method": null,
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
       "winning": false
      },
      {
@@ -2139,6 +2304,15 @@
       "winning": false
      },
      {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
       "name": "DFS By The Numbers",
       "side": "b",
       "conf": "Med",
@@ -2168,11 +2342,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.13,
-    "handle_b": 0.87,
-    "bets_a": 0.24,
-    "bets_b": 0.76,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.06,
+    "handle_b": 0.94,
+    "bets_a": 0.31,
+    "bets_b": 0.69,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Lightweight",
@@ -2187,16 +2361,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.4,
-   "p_a": 0.38,
+   "p_a": 0.386,
    "model_pick": "Chris Padilla",
    "tier": "Medium",
-   "fair_odds_a": 163,
-   "fair_odds_b": -163,
-   "market_p_a": 0.378,
-   "odds_a": 154.0,
-   "odds_b": -185.0,
-   "best_a": 154.0,
-   "best_b": -185.0,
+   "fair_odds_a": 159,
+   "fair_odds_b": -159,
+   "market_p_a": 0.384,
+   "odds_a": 150.0,
+   "odds_b": -180.0,
+   "best_a": 150.0,
+   "best_b": -180.0,
    "open_a": 185.0,
    "open_b": -225.0,
    "books": 1.0,
@@ -2205,8 +2379,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 154.0,
-     "b": -185.0
+     "a": 150.0,
+     "b": -180.0
     }
    ],
    "line_history": [
@@ -2314,6 +2488,11 @@
      "t": "2026-12-12T00:38Z",
      "a": 154.0,
      "b": -185.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 150.0,
+     "b": -180.0
     }
    ],
    "edge_a": 0.003,
@@ -2327,19 +2506,19 @@
    "posted": null,
    "method": {
     "DEC": 0.445,
-    "KO": 0.377,
+    "KO": 0.376,
     "SUB": 0.178
    },
    "how": {
     "a": {
-     "DEC": 0.19,
-     "KO": 0.11,
-     "SUB": 0.08
+     "DEC": 0.193,
+     "KO": 0.111,
+     "SUB": 0.081
     },
     "b": {
-     "DEC": 0.254,
-     "KO": 0.268,
-     "SUB": 0.098
+     "DEC": 0.252,
+     "KO": 0.265,
+     "SUB": 0.097
     }
    }
   },
@@ -2354,7 +2533,7 @@
    "record_b": "9-1-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 16,
+    "picks_b": 18,
     "high_a": 0,
     "high_b": 8,
     "url": null,
@@ -2434,6 +2613,24 @@
       "winning": false
      },
      {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "b",
       "conf": "Med",
@@ -2508,11 +2705,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.1,
-    "handle_b": 0.9,
-    "bets_a": 0.07,
-    "bets_b": 0.93,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.02,
+    "handle_b": 0.98,
+    "bets_a": 0.08,
+    "bets_b": 0.92,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Bantamweight",
@@ -2654,6 +2851,11 @@
      "t": "2026-12-12T00:38Z",
      "a": 285.0,
      "b": -360.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 285.0,
+     "b": -360.0
     }
    ],
    "edge_a": -0.002,
@@ -2693,7 +2895,7 @@
    "record_a": "4-0-0",
    "record_b": "7-6-0",
    "experts": {
-    "picks_a": 14,
+    "picks_a": 16,
     "picks_b": 1,
     "high_a": 8,
     "high_b": 0,
@@ -2801,6 +3003,24 @@
       "winning": false
      },
      {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "164-97",
+      "units": -6.87,
+      "winning": false
+     },
+     {
       "name": "138 MMA",
       "side": "a",
       "conf": "Med",
@@ -2839,14 +3059,14 @@
     ]
    },
    "splits": {
-    "handle_a": 0.97,
-    "handle_b": 0.03,
-    "bets_a": 0.93,
-    "bets_b": 0.07,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.92,
+    "handle_b": 0.08,
+    "bets_a": 0.88,
+    "bets_b": 0.12,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
-   "weight_class": "Light Heavyweight",
+   "weight_class": "Catch Weight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
@@ -2985,6 +3205,11 @@
      "t": "2026-12-12T00:38Z",
      "a": -345.0,
      "b": 275.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -345.0,
+     "b": 275.0
     }
    ],
    "edge_a": 0.026,
@@ -2997,20 +3222,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.319,
-    "KO": 0.479,
-    "SUB": 0.203
+    "DEC": 0.39,
+    "KO": 0.341,
+    "SUB": 0.268
    },
    "how": {
     "a": {
-     "DEC": 0.238,
-     "KO": 0.354,
-     "SUB": 0.178
+     "DEC": 0.288,
+     "KO": 0.248,
+     "SUB": 0.234
     },
     "b": {
-     "DEC": 0.08,
-     "KO": 0.125,
-     "SUB": 0.024
+     "DEC": 0.103,
+     "KO": 0.093,
+     "SUB": 0.034
     }
    }
   },
@@ -3024,8 +3249,8 @@
    "record_a": "10-2-0",
    "record_b": "8-0-0",
    "experts": {
-    "picks_a": 3,
-    "picks_b": 13,
+    "picks_a": 4,
+    "picks_b": 14,
     "high_a": 0,
     "high_b": 4,
     "url": null,
@@ -3084,6 +3309,24 @@
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -3179,15 +3422,14 @@
     ]
    },
    "splits": {
-    "handle_a": 0.08,
-    "handle_b": 0.92,
-    "bets_a": 0.41,
-    "bets_b": 0.59,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.23,
+    "handle_b": 0.77,
+    "bets_a": 0.3,
+    "bets_b": 0.7,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [
-    "Close fight and 13 of 16 analysts pick Montague",
-    "Bigger bettors on him: 92% of DraftKings money from 59% of bets"
+    "Close fight and 14 of 18 analysts pick Montague"
    ],
    "weight_class": "Women's Bantamweight",
    "rounds": 3,
@@ -3328,6 +3570,11 @@
      "t": "2026-12-12T00:38Z",
      "a": 136.0,
      "b": -162.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 136.0,
+     "b": -162.0
     }
    ],
    "edge_a": 0.015,
@@ -3370,9 +3617,9 @@
    "record_a": "10-3-0",
    "record_b": "10-5-0",
    "experts": {
-    "picks_a": 8,
+    "picks_a": 11,
     "picks_b": 6,
-    "high_a": 1,
+    "high_a": 2,
     "high_b": 1,
     "url": null,
     "win_a": 0,
@@ -3404,6 +3651,15 @@
       "record": "227-133",
       "units": 3.6,
       "winning": true
+     },
+     {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
      },
      {
       "name": "Kunath",
@@ -3442,6 +3698,15 @@
       "winning": false
      },
      {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     },
+     {
       "name": "HopperoMMA",
       "side": "a",
       "conf": "Med",
@@ -3457,6 +3722,15 @@
       "method": "KO/TKO",
       "record": "171-128",
       "units": -46.61,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "a",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -3507,15 +3781,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.75,
-    "handle_b": 0.25,
-    "bets_a": 0.8,
-    "bets_b": 0.2,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.77,
+    "handle_b": 0.23,
+    "bets_a": 0.75,
+    "bets_b": 0.25,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [
-    "Close fight and 8 of 14 analysts pick Wellmaker",
-    "Our chance 60% vs the line's 59% (1 point of value)"
+    "Close fight and 11 of 17 analysts pick Wellmaker",
+    "Our chance 59% vs the line's 58% (1 point of value)"
    ],
    "weight_class": "Featherweight",
    "rounds": 3,
@@ -3529,16 +3803,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.416,
-   "p_a": 0.601,
+   "p_a": 0.591,
    "model_pick": "Malcolm Wellmaker",
    "tier": "Medium",
-   "fair_odds_a": -151,
-   "fair_odds_b": 151,
-   "market_p_a": 0.593,
-   "odds_a": -162.0,
-   "odds_b": 136.0,
-   "best_a": -162.0,
-   "best_b": 136.0,
+   "fair_odds_a": -144,
+   "fair_odds_b": 144,
+   "market_p_a": 0.583,
+   "odds_a": -155.0,
+   "odds_b": 130.0,
+   "best_a": -155.0,
+   "best_b": 130.0,
    "open_a": -175.0,
    "open_b": 145.0,
    "books": 1.0,
@@ -3547,8 +3821,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -162.0,
-     "b": 136.0
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "line_history": [
@@ -3626,6 +3900,11 @@
      "t": "2026-12-12T00:38Z",
      "a": -162.0,
      "b": 136.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": -155.0,
+     "b": 130.0
     }
    ],
    "edge_a": 0.008,
@@ -3641,20 +3920,20 @@
     "odds": -155.0
    },
    "method": {
-    "DEC": 0.397,
+    "DEC": 0.396,
     "KO": 0.409,
     "SUB": 0.195
    },
    "how": {
     "a": {
-     "DEC": 0.248,
-     "KO": 0.242,
-     "SUB": 0.112
+     "DEC": 0.243,
+     "KO": 0.238,
+     "SUB": 0.11
     },
     "b": {
-     "DEC": 0.149,
-     "KO": 0.167,
-     "SUB": 0.083
+     "DEC": 0.153,
+     "KO": 0.171,
+     "SUB": 0.085
     }
    }
   },
@@ -3669,9 +3948,9 @@
    "record_b": "8-1-0",
    "experts": {
     "picks_a": 3,
-    "picks_b": 13,
+    "picks_b": 15,
     "high_a": 0,
-    "high_b": 2,
+    "high_b": 3,
     "url": null,
     "win_a": 1,
     "win_b": 2,
@@ -3704,6 +3983,15 @@
       "winning": true
      },
      {
+      "name": "TheWeasle",
+      "side": "b",
+      "conf": "High",
+      "method": "Decision",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
       "name": "Kunath",
       "side": "b",
       "conf": "High",
@@ -3728,6 +4016,15 @@
       "method": null,
       "record": "81-51",
       "units": -2.6,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -3823,15 +4120,15 @@
     ]
    },
    "splits": {
-    "handle_a": 0.06,
-    "handle_b": 0.94,
-    "bets_a": 0.13,
-    "bets_b": 0.87,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.11,
+    "handle_b": 0.89,
+    "bets_a": 0.17,
+    "bets_b": 0.83,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [
     "Our chance 74% vs the line's 71% (3 points of value)",
-    "13 of 16 analysts agree"
+    "15 of 18 analysts agree"
    ],
    "weight_class": "Women's Strawweight",
    "rounds": 3,
@@ -3845,16 +4142,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.161,
-   "p_a": 0.263,
+   "p_a": 0.258,
    "model_pick": "Shanelle Dyer",
    "tier": "High",
-   "fair_odds_a": 281,
-   "fair_odds_b": -281,
-   "market_p_a": 0.295,
-   "odds_a": 225.0,
-   "odds_b": -278.0,
-   "best_a": 225.0,
-   "best_b": -278.0,
+   "fair_odds_a": 287,
+   "fair_odds_b": -287,
+   "market_p_a": 0.29,
+   "odds_a": 230.0,
+   "odds_b": -285.0,
+   "best_a": 230.0,
+   "best_b": -285.0,
    "open_a": 200.0,
    "open_b": -245.0,
    "books": 1.0,
@@ -3863,8 +4160,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 225.0,
-     "b": -278.0
+     "a": 230.0,
+     "b": -285.0
     }
    ],
    "line_history": [
@@ -3947,12 +4244,17 @@
      "t": "2026-12-12T00:38Z",
      "a": 225.0,
      "b": -278.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
+     "a": 230.0,
+     "b": -285.0
     }
    ],
    "edge_a": -0.032,
    "pick": "Shanelle Dyer",
    "our_pick": "Shanelle Dyer",
-   "bet_to": -280,
+   "bet_to": -285,
    "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
@@ -3963,19 +4265,19 @@
    },
    "method": {
     "DEC": 0.594,
-    "KO": 0.242,
+    "KO": 0.243,
     "SUB": 0.163
    },
    "how": {
     "a": {
-     "DEC": 0.176,
+     "DEC": 0.173,
      "KO": 0.03,
-     "SUB": 0.057
+     "SUB": 0.056
     },
     "b": {
-     "DEC": 0.419,
-     "KO": 0.212,
-     "SUB": 0.107
+     "DEC": 0.421,
+     "KO": 0.213,
+     "SUB": 0.108
     }
    }
   },
@@ -3989,7 +4291,7 @@
    "record_a": "12-3-0",
    "record_b": "9-1-0",
    "experts": {
-    "picks_a": 14,
+    "picks_a": 16,
     "picks_b": 1,
     "high_a": 4,
     "high_b": 0,
@@ -4058,6 +4360,24 @@
       "method": "Submission",
       "record": "207-148",
       "units": -34.66,
+      "winning": false
+     },
+     {
+      "name": "TheWeasle",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "122-65",
+      "units": -3.07,
+      "winning": false
+     },
+     {
+      "name": "The MMA Guru",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "164-97",
+      "units": -6.87,
       "winning": false
      },
      {
@@ -4135,11 +4455,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.12,
-    "handle_b": 0.88,
-    "bets_a": 0.75,
-    "bets_b": 0.25,
-    "at": "2026-12-11T12:01Z"
+    "handle_a": 0.27,
+    "handle_b": 0.73,
+    "bets_a": 0.81,
+    "bets_b": 0.19,
+    "at": "2026-12-12T07:02Z"
    },
    "why": [],
    "weight_class": "Flyweight",
@@ -4229,6 +4549,11 @@
     },
     {
      "t": "2026-12-12T00:38Z",
+     "a": -218.0,
+     "b": 180.0
+    },
+    {
+     "t": "2026-12-12T07:02Z",
      "a": -218.0,
      "b": 180.0
     }
