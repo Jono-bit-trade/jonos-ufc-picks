@@ -579,8 +579,8 @@
       }
      ],
      "status": {
-      "clock": 190.0,
-      "displayClock": "3:10",
+      "clock": 26.0,
+      "displayClock": "0:26",
       "period": 3,
       "type": {
        "id": "31",
@@ -588,8 +588,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R3, 3:10",
-       "shortDetail": "R3, 3:10"
+       "detail": "R3, 0:26",
+       "shortDetail": "R3, 0:26"
       }
      },
      "broadcasts": [
@@ -601,6 +601,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27763",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27762",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27761",
        "type": {
@@ -655,20 +669,6 @@
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27753",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27752",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
        }
       }
      ],
