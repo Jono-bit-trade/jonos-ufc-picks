@@ -546,18 +546,18 @@
          "period": 0,
          "linescores": [
           {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
            "value": 30.0,
            "displayValue": "30",
+           "period": 0
+          },
+          {
+           "value": 29.0,
+           "displayValue": "29",
+           "period": 0
+          },
+          {
+           "value": 29.0,
+           "displayValue": "29",
            "period": 0
           }
          ]
