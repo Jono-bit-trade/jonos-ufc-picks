@@ -1081,17 +1081,17 @@
       }
      ],
      "status": {
-      "clock": 200.0,
-      "displayClock": "3:20",
-      "period": 1,
+      "clock": 295.0,
+      "displayClock": "4:55",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 3:20",
-       "shortDetail": "R1, 3:20"
+       "detail": "R2, 4:55",
+       "shortDetail": "R2, 4:55"
       }
      },
      "broadcasts": [
@@ -1103,6 +1103,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27783",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
       {
        "id": "27782",
        "type": {
