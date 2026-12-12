@@ -1081,8 +1081,8 @@
       }
      ],
      "status": {
-      "clock": 295.0,
-      "displayClock": "4:55",
+      "clock": 15.0,
+      "displayClock": "0:15",
       "period": 2,
       "type": {
        "id": "31",
@@ -1090,8 +1090,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R2, 4:55",
-       "shortDetail": "R2, 4:55"
+       "detail": "R2, 0:15",
+       "shortDetail": "R2, 0:15"
       }
      },
      "broadcasts": [
@@ -1103,6 +1103,48 @@
       }
      ],
      "details": [
+      {
+       "id": "27789",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27788",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27787",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
+      {
+       "id": "27786",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27785",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
+      {
+       "id": "27784",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
       {
        "id": "27783",
        "type": {
@@ -1129,27 +1171,6 @@
        "type": {
         "id": "3",
         "text": "Tale of the tape"
-       }
-      },
-      {
-       "id": "27779",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27778",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27777",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
        }
       }
      ],
