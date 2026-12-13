@@ -79,7 +79,7 @@ def update_ledger(log, fights):
             row["model_rule"] = 2
             row["our_source"] = None if not ours else "model" if ours == vp else "experts"   # model pick or expert lean
             ed = None if row["our_source"] != "model" or p.p_final != p.p_final or p.fair_a != p.fair_a else \
-                float(p.p_final - p.fair_a) * (1 if ours == p.a else -1)   # analyst picks keep the full stake
+                float(p.p_final - p.fair_a) * (1 if ours == p.a else -1)   # analyst picks: no edge halving (see ANALYST_STAKE)
             ls = getattr(p, "stake", None)
             row["stake"] = (float(ls) if ls is not None and ls == ls else stake(row["our_odds"], ed)) if ours else None
             row["our_staked_units"] = round(row["stake"] * row["our_units"], 3) if ours else None
@@ -134,9 +134,22 @@ def update_ledger(log, fights):
         fix = False
         for i, r in led[led["our_pick"].notna()].iterrows():
             q = sn.get(pair(r["date"], r["a"], r["b"]))
+            if r.get("our_source") == "experts":
+                continue   # analyst picks follow the rule below
             if q is not None and q.our_pick == r["our_pick"] and r["stake"] != q.stake and pd.notna(r.get("our_units")):
                 led.at[i, "stake"] = float(q.stake)
                 led.at[i, "our_staked_units"] = round(float(q.stake) * float(r["our_units"]), 3)
+                fix = True
+        if fix:
+            led.to_csv(f, index=False)
+    # analyst picks: the price-band stake times config.ANALYST_STAKE, for every row (the whole live record)
+    if not led.empty and "our_source" in led:
+        fix = False
+        for i, r in led[(led["our_source"] == "experts") & led["our_odds"].notna()].iterrows():
+            st = round(stake(float(r["our_odds"]), None) * ANALYST_STAKE, 2)
+            if r["stake"] != st:
+                led.at[i, "stake"] = st
+                led.at[i, "our_staked_units"] = round(st * float(r["our_units"]), 3) if pd.notna(r.get("our_units")) else None
                 fix = True
         if fix:
             led.to_csv(f, index=False)

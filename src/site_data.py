@@ -16,7 +16,7 @@ warnings.filterwarnings("ignore")
 import numpy as np
 import pandas as pd
 from common import path, SITE, no_vig, payout
-from config import GLICKO, WIN_SCORE, EDGE
+from config import GLICKO, WIN_SCORE, EDGE, ANALYST_STAKE
 from picks import our_side, expert_lean, stake, winner_side, tier
 from config import EXPERT_LEAN_AS_PICK as LEAN_AS_PICK, LINE_MOVE_AGAINST
 from get_odds import norm as wnorm
@@ -494,6 +494,8 @@ def main():
                     o = f.odds_a if ours == "a" else f.odds_b
                     u = float(payout(o)) if right else -1.0
                     st = stake(float(o), None if from_experts else ((pf - fair) if ours == "a" else (fair - pf)))
+                    if from_experts:
+                        st = round(st * ANALYST_STAKE, 2)   # analyst picks: config.ANALYST_STAKE of the stake
                     our = {"side": ours, "right": right, "odds": num(o), "units": round(u, 2), "from_experts": from_experts,
                            "stake": st, "staked_units": round(st * u, 2)}
                     rec["our_bets"] += 1

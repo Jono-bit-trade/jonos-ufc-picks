@@ -96,6 +96,6 @@ EXPERT_LEAN_LINE = (0.40, 0.60)
 ODDS_REGIONS = "us"           # The Odds API: 1 credit per region per call
 
 # Analyst picks (the analysts' side where the model has no pick) get this share of the stake above.
-# Dec 5, 2026: live 4-4, -1.1u; backtest May-Oct 2026 18-9, +7.2u (22-13, +6.0u in all). Kept at full stakes
-# until there's more history; recheck after about 10 more analyst picks (0.5 would halve them).
-ANALYST_STAKE = 1.0
+# Dec 13, 2026: halved, for the whole record and from here on. Live they were 6-7, -3.6u at full stakes (model
+# picks 16-4, +2.7u); the backtest edge behind them was about 30 picks and leaned on one strong July.
+ANALYST_STAKE = 0.5
