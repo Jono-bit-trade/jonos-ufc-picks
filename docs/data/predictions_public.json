@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:44Z",
+ "updated": "2026-12-13T00:47Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -265,11 +265,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": -155.0,
-     "b": 130.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": -155.0,
      "b": 130.0
@@ -461,6 +456,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": -162.0,
+     "b": 136.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": -162.0,
      "b": 136.0
     }
@@ -715,11 +715,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": 154.0,
-     "b": -192.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": 154.0,
      "b": -192.0
@@ -911,6 +906,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": 160.0,
+     "b": -192.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": 160.0,
      "b": -192.0
     }
@@ -1142,11 +1142,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": -238.0,
-     "b": 195.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": -238.0,
      "b": 195.0
@@ -1338,6 +1333,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": -265.0,
+     "b": 215.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": -265.0,
      "b": 215.0
     }
@@ -1560,11 +1560,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": -238.0,
-     "b": 195.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": -238.0,
      "b": 195.0
@@ -1756,6 +1751,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": -225.0,
+     "b": 185.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": -225.0,
      "b": 185.0
     }
@@ -1978,11 +1978,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": -1350.0,
-     "b": 800.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": -1350.0,
      "b": 800.0
@@ -2174,6 +2169,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": -1000.0,
+     "b": 650.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": -1000.0,
      "b": 650.0
     }
@@ -2405,11 +2405,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-10T11:17Z",
-     "a": 225.0,
-     "b": -278.0
-    },
-    {
      "t": "2026-12-11T00:20Z",
      "a": 225.0,
      "b": -278.0
@@ -2601,6 +2596,11 @@
     },
     {
      "t": "2026-12-13T00:44Z",
+     "a": 215.0,
+     "b": -265.0
+    },
+    {
+     "t": "2026-12-13T00:47Z",
      "a": 215.0,
      "b": -265.0
     }
@@ -2806,8 +2806,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 7:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1592,
    "rating_b": 1699,
@@ -2816,20 +2816,14 @@
    "market_p_a": 0.4,
    "odds_a": 140.0,
    "odds_b": -166.0,
-   "best_a": 140.0,
-   "best_b": -166.0,
-   "open_a": 185.0,
-   "open_b": -225.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 140.0,
-     "b": -166.0
-    }
-   ],
+   "best_a": null,
+   "best_b": null,
+   "open_a": 195.0,
+   "open_b": -238.0,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-10T11:17Z",
@@ -3056,7 +3050,7 @@
     "high_b": 8,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 3,
     "analysts": [
      {
       "name": "SplitAces_",
@@ -3065,7 +3059,7 @@
       "method": "Decision",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Lucrative James",
@@ -3074,7 +3068,7 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Bedtime MMA",
@@ -3083,7 +3077,7 @@
       "method": "Submission",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Sideswipe MMA",
@@ -3229,17 +3223,29 @@
     "bets_b": 0.93,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Bantamweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "in",
-   "status": "R2, 4:11",
-   "result": null,
+   "state": "post",
+   "status": "Submission, round 2 1:36",
+   "result": {
+    "winner": "Cody Haddon",
+    "draw": false,
+    "detail": "Submission, round 2 1:36",
+    "pick_won": false
+   },
    "rating_a": 1651,
    "rating_b": 1618,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.384,
+   "p_a": 0.173,
+   "model_pick": "Cody Haddon",
+   "tier": "High",
+   "fair_odds_a": 479,
+   "fair_odds_b": -479,
    "market_p_a": 0.228,
    "odds_a": 320.0,
    "odds_b": -410.0,
@@ -3453,13 +3459,33 @@
      "b": -410.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": -0.056,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.568,
+    "KO": 0.289,
+    "SUB": 0.143
+   },
+   "how": {
+    "a": {
+     "DEC": 0.23,
+     "KO": 0.097,
+     "SUB": 0.056
+    },
+    "b": {
+     "DEC": 0.338,
+     "KO": 0.192,
+     "SUB": 0.087
+    }
+   },
+   "sample": false
   },
   {
    "a": "Quentin Pasley",
@@ -4340,9 +4366,9 @@
     "odds": -162.0
    },
    "method": {
-    "DEC": 0.764,
+    "DEC": 0.763,
     "KO": 0.124,
-    "SUB": 0.112
+    "SUB": 0.113
    },
    "how": {
     "a": {
@@ -4351,7 +4377,7 @@
      "SUB": 0.051
     },
     "b": {
-     "DEC": 0.384,
+     "DEC": 0.383,
      "KO": 0.062,
      "SUB": 0.062
     }
@@ -4730,9 +4756,9 @@
     "odds": -155.0
    },
    "method": {
-    "DEC": 0.391,
+    "DEC": 0.39,
     "KO": 0.411,
-    "SUB": 0.198
+    "SUB": 0.199
    },
    "how": {
     "a": {
@@ -5104,18 +5130,18 @@
     "odds": -245.0
    },
    "method": {
-    "DEC": 0.584,
+    "DEC": 0.583,
     "KO": 0.26,
-    "SUB": 0.156
+    "SUB": 0.157
    },
    "how": {
     "a": {
      "DEC": 0.112,
      "KO": 0.019,
-     "SUB": 0.036
+     "SUB": 0.035
     },
     "b": {
-     "DEC": 0.472,
+     "DEC": 0.471,
      "KO": 0.24,
      "SUB": 0.121
     }
@@ -5425,11 +5451,11 @@
    "how": {
     "a": {
      "DEC": 0.17,
-     "KO": 0.271,
+     "KO": 0.27,
      "SUB": 0.107
     },
     "b": {
-     "DEC": 0.222,
+     "DEC": 0.223,
      "KO": 0.132,
      "SUB": 0.098
     }
