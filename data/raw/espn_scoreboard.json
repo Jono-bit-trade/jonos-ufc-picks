@@ -2598,17 +2598,17 @@
       }
      ],
      "status": {
-      "clock": 192.0,
-      "displayClock": "3:12",
-      "period": 1,
+      "clock": 241.0,
+      "displayClock": "4:01",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 3:12",
-       "shortDetail": "R1, 3:12"
+       "detail": "R2, 4:01",
+       "shortDetail": "R2, 4:01"
       }
      },
      "broadcasts": [
@@ -2621,59 +2621,73 @@
      ],
      "details": [
       {
-       "id": "27904",
+       "id": "27934",
        "type": {
-        "id": "7",
-        "text": "Pause Reason Eye Poke"
+        "id": "13",
+        "text": "Takedown"
        }
       },
       {
-       "id": "27903",
+       "id": "27933",
        "type": {
-        "id": "6",
-        "text": "Round Pause"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27902",
+       "id": "27932",
        "type": {
         "id": "5",
         "text": "Round Start"
        }
       },
       {
-       "id": "27901",
+       "id": "27931",
        "type": {
-        "id": "4",
-        "text": "Staredown"
+        "id": "18",
+        "text": "Round End"
        }
       },
       {
-       "id": "27900",
+       "id": "27930",
        "type": {
-        "id": "3",
-        "text": "Tale of the tape"
+        "id": "13",
+        "text": "Takedown"
        }
       },
       {
-       "id": "27899",
+       "id": "27909",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       },
       {
-       "id": "27898",
+       "id": "27908",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "11",
+        "text": "Round Unpause"
        }
       },
       {
-       "id": "27897",
+       "id": "27907",
        "type": {
-        "id": "1",
-        "text": "Fight Open"
+        "id": "9",
+        "text": "Pause Reason Generic"
+       }
+      },
+      {
+       "id": "27906",
+       "type": {
+        "id": "6",
+        "text": "Round Pause"
+       }
+      },
+      {
+       "id": "27905",
+       "type": {
+        "id": "11",
+        "text": "Round Unpause"
        }
       }
      ],
