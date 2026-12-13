@@ -731,6 +731,11 @@ def main():
         write(f"fighters/{prof['slug']}.json", prof)
         if prof["grappling"]["flags"]:
             grap_all[prof["slug"]] = [f["flag"] for f in prof["grappling"]["flags"]]
+        # KO power: 3+ UFC fights and KO/TKO wins in 40%+ of them. A label only; it doesn't change picks.
+        # (Dec 2026 test, 2014-26: such underdogs at +100 to +185 won 47.6% vs the line's 42.2%; tracked, not bet.)
+        kow = sum(1 for h_ in hist if h_.get("result") == "W" and str(h_.get("finish") or "").startswith("KO"))
+        if len(hist) >= 3 and kow / len(hist) >= 0.40:
+            grap_all.setdefault(prof["slug"], []).append(f"KO power:{kow}/{len(hist)}")
         index.append({"name": name, "slug": prof["slug"], "espn_id": prof["espn_id"], "record": prof["ufc_record"],
                       "rating": prof["rating"], "weight_class": prof["weight_class"], "last_fight": prof["last_fight"],
                       "peak": prof["peak_rating"], "peak_date": g.loc[g["after"].idxmax(), "date"] if len(g) else None,

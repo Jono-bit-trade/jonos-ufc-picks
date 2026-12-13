@@ -155,8 +155,11 @@ function analystList(e, a, b, winner) {
 let GRAP = {};
 async function loadGrap() { GRAP = (await get("grappling_flags.json", true)) || {}; }
 function grapChips(slug) {
-  return (GRAP[slug] || []).map(f => `<span class="gflag ${f === "Big grappler" ? "off" : "def"}" title="${f === "Big grappler"
-    ? "Takes fights to the mat: 2.5+ takedowns or 1+ submission attempts per 15 minutes" : "Stops 80%+ of takedowns and rarely gets submitted"}">${f === "Big grappler" ? "Grappler" : "Grappling D"}</span>`).join("");
+  return (GRAP[slug] || []).map(f => {
+    if (f.startsWith("KO power:")) { const [k, n] = f.slice(9).split("/").map(Number);
+      return `<span class="gflag ko" title="Won ${k} of ${n} UFC fights by KO/TKO (${Math.round(100 * k / n)}%)">KO power</span>`; }
+    return `<span class="gflag ${f === "Big grappler" ? "off" : "def"}" title="${f === "Big grappler"
+    ? "Takes fights to the mat: 2.5+ takedowns or 1+ submission attempts per 15 minutes" : "Stops 80%+ of takedowns and rarely gets submitted"}">${f === "Big grappler" ? "Grappler" : "Grappling D"}</span>`; }).join("");
 }
 
 // public betting at DraftKings: share of money and share of bets on each side

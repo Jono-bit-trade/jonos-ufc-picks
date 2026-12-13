@@ -2189,3 +2189,4 @@ details.stage-note[open] summary{margin-bottom:4px}
 .bs-t td small{white-space:normal}
 @media (max-width:640px){.bs-t td:first-child{padding-right:8px}.bs-t th:nth-child(2){width:20%}.bs-t th:nth-child(4){width:18%}}
 .bs-t td b{white-space:normal!important;overflow-wrap:anywhere}
+.gflag.ko { background: color-mix(in srgb, #f0a830 20%, transparent); color: #f0a830; }

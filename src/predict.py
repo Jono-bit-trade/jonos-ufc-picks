@@ -740,6 +740,13 @@ def main():
             q = snap.loc[fid]
             up.at[fid, "our_pick"] = q["our_pick"] if isinstance(q.get("our_pick"), str) else None
             up.at[fid, "stake"] = float(q["stake"]) if pd.notna(q.get("stake")) else None
+            op = up.at[fid, "our_pick"]
+            if isinstance(op, str) and op != q.get("pick") and op == up.at[fid, "expert_lean"]:
+                # an analyst pick follows ANALYST_STAKE even if the snapshot was saved under an older rule
+                from picks import stake as _stk
+                o = up.at[fid, "odds_a"] if op == up.at[fid, "a"] else up.at[fid, "odds_b"]
+                if pd.notna(o):
+                    up.at[fid, "stake"] = round(_stk(float(o), None) * ANALYST_STAKE, 2)
             up.at[fid, "pick"] = q["pick"] if isinstance(q.get("pick"), str) else None
             if isinstance(q.get("pulled"), str):
                 up.at[fid, "pulled"], up.at[fid, "moved_against"] = q["pulled"], True
