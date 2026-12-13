@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:55Z",
+ "updated": "2026-12-13T05:35Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -44,8 +44,8 @@
    "b_slug": "diego-lopes",
    "a_id": "2504169",
    "b_id": "4881999",
-   "record_a": "37-11-0",
-   "record_b": "28-8-0",
+   "record_a": "37-12-0",
+   "record_b": "29-8-0",
    "experts": {
     "picks_a": 11,
     "picks_b": 7,
@@ -234,11 +234,11 @@
    "segment": "",
    "start": "2026-12-13T02:00Z",
    "state": "post",
-   "status": "KO/TKO, round 1 4:04",
+   "status": "KO/TKO, round 1 0:58",
    "result": {
     "winner": "Diego Lopes",
     "draw": false,
-    "detail": "KO/TKO, round 1 4:04",
+    "detail": "KO/TKO, round 1 0:58",
     "pick_won": false
    },
    "rating_a": 1839,

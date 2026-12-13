@@ -3269,7 +3269,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "37-11-0"
+         "summary": "37-12-0"
         }
        ]
       },
@@ -3297,14 +3297,14 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "28-8-0"
+         "summary": "29-8-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 244.0,
-      "displayClock": "4:04",
+      "clock": 58.0,
+      "displayClock": "0:58",
       "period": 1,
       "type": {
        "id": "3",
@@ -3326,6 +3326,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27946",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
       {
        "id": "27985",
        "type": {
@@ -3388,13 +3395,6 @@
         "id": "2",
         "text": "Walkout"
        }
-      },
-      {
-       "id": "27945",
-       "type": {
-        "id": "1",
-        "text": "Fight Open"
-       }
       }
      ],
      "format": {
@@ -3428,26 +3428,13 @@
     {
      "language": "en-US",
      "rel": [
-      "live",
-      "desktop",
-      "event"
-     ],
-     "href": "https://www.espn.com/mma/fightcenter/_/id/600061401",
-     "text": "Gamecast",
-     "shortText": "Gamecast",
-     "isExternal": false,
-     "isPremium": false
-    },
-    {
-     "language": "en-US",
-     "rel": [
       "summary",
       "desktop",
       "event"
      ],
      "href": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
-     "text": "FightCenter",
-     "shortText": "FightCenter",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
      "isExternal": false,
      "isPremium": false
     }
@@ -3466,13 +3453,13 @@
    ],
    "status": {
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "In Progress",
-     "shortDetail": "In Progress"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    }
   }
