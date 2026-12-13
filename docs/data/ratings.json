@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:59Z",
+ "updated": "2026-12-13T02:02Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -1253,14 +1253,6 @@
      "record": "10-6"
     },
     {
-     "fighter": "Ethyn Ewing",
-     "rating": 1727,
-     "rd": 151,
-     "last_fight": "2026-12-12",
-     "division": "Bantamweight",
-     "record": "3-0"
-    },
-    {
      "fighter": "Bryce Mitchell",
      "rating": 1726,
      "rd": 105,
@@ -1275,6 +1267,14 @@
      "last_fight": "2026-10-03",
      "division": "Bantamweight",
      "record": "14-8"
+    },
+    {
+     "fighter": "Marlon Vera",
+     "rating": 1719,
+     "rd": 88,
+     "last_fight": "2026-09-19",
+     "division": "Bantamweight",
+     "record": "16-11"
     }
    ]
   },
