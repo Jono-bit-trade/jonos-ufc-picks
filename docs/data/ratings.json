@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:23Z",
+ "updated": "2026-12-13T04:26Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -58,6 +58,14 @@
    "record": "16-4"
   },
   {
+   "fighter": "Alex Pereira",
+   "rating": 1871,
+   "rd": 99,
+   "last_fight": "2026-12-12",
+   "division": "Heavyweight",
+   "record": "11-3"
+  },
+  {
    "fighter": "Petr Yan",
    "rating": 1869,
    "rd": 95,
@@ -96,14 +104,6 @@
    "last_fight": "2026-06-14",
    "division": "Lightweight",
    "record": "11-5"
-  },
-  {
-   "fighter": "Alex Pereira",
-   "rating": 1848,
-   "rd": 102,
-   "last_fight": "2026-06-14",
-   "division": "Heavyweight",
-   "record": "10-3"
   },
   {
    "fighter": "Arman Tsarukyan",
@@ -394,12 +394,12 @@
    "record": "13-2"
   },
   {
-   "fighter": "Sergei Pavlovich",
-   "rating": 1788,
-   "rd": 106,
-   "last_fight": "2026-05-30",
-   "division": "Heavyweight",
-   "record": "9-3"
+   "fighter": "Joshua Van",
+   "rating": 1781,
+   "rd": 103,
+   "last_fight": "2026-09-19",
+   "division": "Flyweight",
+   "record": "11-1"
   }
  ],
  "divisions": [
@@ -416,11 +416,11 @@
     },
     {
      "fighter": "Alex Pereira",
-     "rating": 1848,
-     "rd": 102,
-     "last_fight": "2026-06-14",
+     "rating": 1871,
+     "rd": 99,
+     "last_fight": "2026-12-12",
      "division": "Heavyweight",
-     "record": "10-3"
+     "record": "11-3"
     },
     {
      "fighter": "Alexander Volkov",
@@ -431,20 +431,20 @@
      "record": "15-5"
     },
     {
-     "fighter": "Sergei Pavlovich",
-     "rating": 1788,
-     "rd": 106,
-     "last_fight": "2026-05-30",
-     "division": "Heavyweight",
-     "record": "9-3"
-    },
-    {
      "fighter": "Curtis Blaydes",
      "rating": 1769,
      "rd": 93,
      "last_fight": "2026-09-12",
      "division": "Heavyweight",
      "record": "15-6"
+    },
+    {
+     "fighter": "Sergei Pavlovich",
+     "rating": 1764,
+     "rd": 102,
+     "last_fight": "2026-12-12",
+     "division": "Heavyweight",
+     "record": "9-4"
     },
     {
      "fighter": "Jailton Almeida",

@@ -1,10 +1,20 @@
 {
- "bets": 27,
- "wins": 20,
- "units": 5.79,
- "roi_pct": 21.4,
- "moved_toward_pct": 88.0,
+ "bets": 28,
+ "wins": 21,
+ "units": 7.24,
+ "roi_pct": 25.9,
+ "moved_toward_pct": 84.6,
  "recent": [
+  {
+   "date": "2026-12-12",
+   "fight": "Alex Pereira vs Sergei Pavlovich",
+   "pick": "Alex Pereira",
+   "odds": 145,
+   "won": true,
+   "method": NaN,
+   "units": 1.45,
+   "moved_toward": false
+  },
   {
    "date": "2026-12-12",
    "fight": "Brandon Moreno vs Charles Johnson",
@@ -107,11 +117,11 @@
   },
   {
    "date": "2026-11-14",
-   "fight": "Stephen Thompson vs Charles Radtke",
-   "pick": "Charles Radtke",
-   "odds": 105,
+   "fight": "Bilal Hasan vs Luis Gurule",
+   "pick": "Bilal Hasan",
+   "odds": -1050,
    "won": false,
-   "method": "KO",
+   "method": "DEC",
    "units": -1.0,
    "moved_toward": true
   },
@@ -127,11 +137,11 @@
   },
   {
    "date": "2026-11-14",
-   "fight": "Bilal Hasan vs Luis Gurule",
-   "pick": "Bilal Hasan",
-   "odds": -1050,
+   "fight": "Stephen Thompson vs Charles Radtke",
+   "pick": "Charles Radtke",
+   "odds": 105,
    "won": false,
-   "method": "DEC",
+   "method": "KO",
    "units": -1.0,
    "moved_toward": true
   },
