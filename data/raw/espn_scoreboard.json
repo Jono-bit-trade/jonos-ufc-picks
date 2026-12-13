@@ -1535,8 +1535,8 @@
       }
      ],
      "status": {
-      "clock": 86.0,
-      "displayClock": "1:26",
+      "clock": 234.0,
+      "displayClock": "3:54",
       "period": 1,
       "type": {
        "id": "3",
@@ -1558,6 +1558,41 @@
       }
      ],
      "details": [
+      {
+       "id": "27806",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
+      {
+       "id": "27805",
+       "type": {
+        "id": "21",
+        "text": "Unofficial Winner Kotko"
+       }
+      },
+      {
+       "id": "27804",
+       "type": {
+        "id": "19",
+        "text": "Fight Over"
+       }
+      },
+      {
+       "id": "27803",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27802",
+       "type": {
+        "id": "17",
+        "text": "Knockdown"
+       }
+      },
       {
        "id": "27824",
        "type": {
@@ -1591,41 +1626,6 @@
        "type": {
         "id": "12",
         "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27819",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27818",
-       "type": {
-        "id": "4",
-        "text": "Staredown"
-       }
-      },
-      {
-       "id": "27801",
-       "type": {
-        "id": "3",
-        "text": "Tale of the tape"
-       }
-      },
-      {
-       "id": "27800",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27799",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
        }
       }
      ],
