@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:26Z",
+ "updated": "2026-12-13T04:29Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -271,9 +271,9 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.294,
+    "DEC": 0.293,
     "KO": 0.531,
-    "SUB": 0.176
+    "SUB": 0.175
    },
    "how": {
     "a": {
@@ -283,7 +283,7 @@
     },
     "b": {
      "DEC": 0.18,
-     "KO": 0.461,
+     "KO": 0.462,
      "SUB": 0.026
     }
    }
@@ -483,11 +483,11 @@
    "segment": "",
    "start": "2026-12-13T02:00Z",
    "state": "post",
-   "status": "Final",
+   "status": "KO/TKO, round 2 2:31",
    "result": {
     "winner": "Alex Pereira",
     "draw": false,
-    "detail": "Final",
+    "detail": "KO/TKO, round 2 2:31",
     "pick_won": true
    },
    "rating_a": 1848,
@@ -522,20 +522,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.241,
-    "KO": 0.64,
+    "DEC": 0.24,
+    "KO": 0.641,
     "SUB": 0.119
    },
    "how": {
     "a": {
      "DEC": 0.108,
-     "KO": 0.288,
-     "SUB": 0.057
+     "KO": 0.289,
+     "SUB": 0.056
     },
     "b": {
      "DEC": 0.133,
      "KO": 0.352,
-     "SUB": 0.063
+     "SUB": 0.062
     }
    }
   },
@@ -1515,7 +1515,7 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.586,
+    "DEC": 0.587,
     "KO": 0.28,
     "SUB": 0.134
    },
@@ -1526,7 +1526,7 @@
      "SUB": 0.065
     },
     "b": {
-     "DEC": 0.33,
+     "DEC": 0.331,
      "KO": 0.173,
      "SUB": 0.069
     }
@@ -2516,7 +2516,7 @@
    },
    "method": {
     "DEC": 0.764,
-    "KO": 0.124,
+    "KO": 0.123,
     "SUB": 0.112
    },
    "how": {
@@ -3033,7 +3033,7 @@
     "b": {
      "DEC": 0.473,
      "KO": 0.241,
-     "SUB": 0.122
+     "SUB": 0.121
     }
    }
   },

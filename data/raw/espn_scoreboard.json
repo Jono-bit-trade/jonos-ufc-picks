@@ -3124,6 +3124,13 @@
      ],
      "details": [
       {
+       "id": "27975",
+       "type": {
+        "id": "21",
+        "text": "Unofficial Winner Kotko"
+       }
+      },
+      {
        "id": "27974",
        "type": {
         "id": "19",
@@ -3184,13 +3191,6 @@
        "type": {
         "id": "4",
         "text": "Staredown"
-       }
-      },
-      {
-       "id": "27944",
-       "type": {
-        "id": "3",
-        "text": "Tale of the tape"
        }
       }
      ],

@@ -11,7 +11,7 @@
    "pick": "Alex Pereira",
    "odds": 145,
    "won": true,
-   "method": NaN,
+   "method": "KO",
    "units": 1.45,
    "moved_toward": false
   },
