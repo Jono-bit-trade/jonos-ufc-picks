@@ -3066,7 +3066,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "21-3-0"
+         "summary": "21-4-0"
         }
        ]
       },
@@ -3094,7 +3094,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "13-4-0"
+         "summary": "14-4-0"
         }
        ]
       }
@@ -3325,6 +3325,27 @@
       }
      ],
      "details": [
+      {
+       "id": "27979",
+       "type": {
+        "id": "3",
+        "text": "Tale of the tape"
+       }
+      },
+      {
+       "id": "27978",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
+      {
+       "id": "27977",
+       "type": {
+        "id": "2",
+        "text": "Walkout"
+       }
+      },
       {
        "id": "27945",
        "type": {
