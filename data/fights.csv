@@ -7649,6 +7649,7 @@ fight_id,date,event,location,weight_class,gender,title,rounds,bout_order,a,b,win
 2026-12-12|Chris Gutierrez|Cody Haddon,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Bantamweight,M,False,3.0,8.0,Chris Gutierrez,Cody Haddon,b,SUB,SUB,2.0,,285.0,-385.0,,,,,,,,,,,,,,,,,espn
 2026-12-12|Damian Pinas|Chris Ewert,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Light Heavyweight,M,False,3.0,5.0,Damian Pinas,Chris Ewert,a,KO,KO/TKO,1.0,,-900.0,570.0,,,,,,,,,,,,,,,,,espn
 2026-12-12|Jacqueline Cavalcanti|Michelle Montague,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Women's Bantamweight,F,False,3.0,10.0,Jacqueline Cavalcanti,Michelle Montague,b,KO,KO/TKO,2.0,,134.0,-164.0,,,,,,,,,,,,,,,,,espn
+2026-12-12|King Green|Jared Gordon,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Catch Weight,M,False,3.0,4.0,King Green,Jared Gordon,b,DEC,U-DEC,3.0,,-250.0,198.0,,,,,,,,,,,,,,,,,espn
 2026-12-12|Kyler Phillips|Ethyn Ewing,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Bantamweight,M,False,3.0,6.0,Kyler Phillips,Ethyn Ewing,b,DEC,U-DEC,3.0,,235.0,-300.0,,,,,,,,,,,,,,,,,espn
 2026-12-12|Malcolm Wellmaker|John Yannis,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Featherweight,M,False,3.0,11.0,Malcolm Wellmaker,John Yannis,b,DEC,S-DEC,3.0,,-162.0,136.0,,,,,,,,,,,,,,,,,espn
 2026-12-12|Quentin Pasley|Junior Tafa,2026-12-12,UFC 335: Oliveira vs. Lopes,"Las Vegas, NV, USA",Catch Weight,M,False,3.0,9.0,Quentin Pasley,Junior Tafa,b,KO,KO/TKO,1.0,,-355.0,270.0,,,,,,,,,,,,,,,,,espn

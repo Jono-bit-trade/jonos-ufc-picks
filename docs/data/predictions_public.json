@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:14Z",
+ "updated": "2026-12-13T03:17Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,7 +240,7 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.334,
+   "p_model_a": 0.332,
    "p_a": 0.558,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
@@ -264,11 +264,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-12T23:45Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-12T23:48Z",
      "a": -162.0,
@@ -463,9 +458,14 @@
      "t": "2026-12-13T03:14Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-13T03:17Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
-   "edge_a": -0.041,
+   "edge_a": -0.042,
    "pick": null,
    "our_pick": "Charles Oliveira",
    "bet_to": -165,
@@ -478,7 +478,7 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.31,
+    "DEC": 0.309,
     "KO": 0.422,
     "SUB": 0.268
    },
@@ -715,11 +715,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T23:45Z",
-     "a": 154.0,
-     "b": -185.0
-    },
-    {
      "t": "2026-12-12T23:48Z",
      "a": 154.0,
      "b": -185.0
@@ -911,6 +906,11 @@
     },
     {
      "t": "2026-12-13T03:14Z",
+     "a": 154.0,
+     "b": -185.0
+    },
+    {
+     "t": "2026-12-13T03:17Z",
      "a": 154.0,
      "b": -185.0
     }
@@ -1116,8 +1116,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 9:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1716,
    "rating_b": 1565,
@@ -1126,20 +1126,14 @@
    "market_p_a": 0.7,
    "odds_a": -270.0,
    "odds_b": 220.0,
-   "best_a": -270.0,
-   "best_b": 220.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": -205.0,
    "open_b": 170.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -270.0,
-     "b": 220.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-12T23:45Z",
@@ -1365,7 +1359,7 @@
     "high_a": 4,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 2,
     "win_b": 0,
     "analysts": [
      {
@@ -1375,7 +1369,7 @@
       "method": "Decision",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Bedtime MMA",
@@ -1384,7 +1378,7 @@
       "method": "Decision",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Artem MMA",
@@ -1530,17 +1524,29 @@
     "bets_b": 0.24,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Catch Weight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "in",
-   "status": "R3, 0:21",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Jared Gordon",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": false
+   },
    "rating_a": 1653,
    "rating_b": 1566,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.6,
+   "p_a": 0.687,
+   "model_pick": "King Green",
+   "tier": "Medium",
+   "fair_odds_a": -220,
+   "fair_odds_b": 220,
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
@@ -1754,13 +1760,33 @@
      "b": 180.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.03,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.57,
+    "KO": 0.276,
+    "SUB": 0.154
+   },
+   "how": {
+    "a": {
+     "DEC": 0.337,
+     "KO": 0.144,
+     "SUB": 0.116
+    },
+    "b": {
+     "DEC": 0.233,
+     "KO": 0.133,
+     "SUB": 0.038
+    }
+   },
+   "sample": false
   },
   {
    "a": "Damian Pinas",
@@ -2647,12 +2673,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.254,
+     "DEC": 0.255,
      "KO": 0.106,
-     "SUB": 0.064
+     "SUB": 0.065
     },
     "b": {
-     "DEC": 0.332,
+     "DEC": 0.331,
      "KO": 0.174,
      "SUB": 0.069
     }
@@ -3100,12 +3126,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.199,
+     "DEC": 0.2,
      "KO": 0.115,
      "SUB": 0.084
     },
     "b": {
-     "DEC": 0.248,
+     "DEC": 0.247,
      "KO": 0.259,
      "SUB": 0.095
     }
@@ -3555,10 +3581,10 @@
     "a": {
      "DEC": 0.229,
      "KO": 0.097,
-     "SUB": 0.056
+     "SUB": 0.055
     },
     "b": {
-     "DEC": 0.339,
+     "DEC": 0.34,
      "KO": 0.192,
      "SUB": 0.087
     }
@@ -4450,7 +4476,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.379,
+     "DEC": 0.38,
      "KO": 0.062,
      "SUB": 0.051
     },
@@ -4841,11 +4867,11 @@
    "how": {
     "a": {
      "DEC": 0.17,
-     "KO": 0.165,
-     "SUB": 0.076
+     "KO": 0.166,
+     "SUB": 0.077
     },
     "b": {
-     "DEC": 0.221,
+     "DEC": 0.22,
      "KO": 0.245,
      "SUB": 0.122
     }
@@ -5208,7 +5234,7 @@
     "odds": -245.0
    },
    "method": {
-    "DEC": 0.583,
+    "DEC": 0.584,
     "KO": 0.26,
     "SUB": 0.157
    },
