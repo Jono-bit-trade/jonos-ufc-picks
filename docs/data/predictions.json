@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:52Z",
+ "updated": "2026-12-13T03:55Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,7 +240,7 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.332,
+   "p_model_a": 0.333,
    "p_a": 0.558,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
@@ -264,11 +264,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-13T00:08Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-13T00:13Z",
      "a": -162.0,
@@ -463,6 +458,11 @@
      "t": "2026-12-13T03:52Z",
      "a": -166.0,
      "b": 140.0
+    },
+    {
+     "t": "2026-12-13T03:55Z",
+     "a": -166.0,
+     "b": 140.0
     }
    ],
    "edge_a": -0.042,
@@ -478,7 +478,7 @@
     "odds": -148.0
    },
    "method": {
-    "DEC": 0.309,
+    "DEC": 0.31,
     "KO": 0.422,
     "SUB": 0.268
    },
@@ -689,8 +689,8 @@
    "rounds": 5,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 9:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1848,
    "rating_b": 1788,
@@ -705,20 +705,14 @@
    "market_p_a": 0.391,
    "odds_a": 145.0,
    "odds_b": -175.0,
-   "best_a": 145.0,
-   "best_b": -175.0,
-   "open_a": 114.0,
-   "open_b": -135.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 145.0,
-     "b": -175.0
-    }
-   ],
+   "best_a": null,
+   "best_b": null,
+   "open_a": 180.0,
+   "open_b": -218.0,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-13T00:08Z",
@@ -937,14 +931,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.105,
-     "KO": 0.281,
-     "SUB": 0.055
+     "DEC": 0.107,
+     "KO": 0.285,
+     "SUB": 0.056
     },
     "b": {
-     "DEC": 0.136,
-     "KO": 0.359,
-     "SUB": 0.064
+     "DEC": 0.134,
+     "KO": 0.355,
+     "SUB": 0.063
     }
    }
   },
@@ -955,7 +949,7 @@
    "b_slug": "charles-johnson",
    "a_id": "3027545",
    "b_id": "4375156",
-   "record_a": "24-10-2",
+   "record_a": "25-10-2",
    "record_b": "20-9-0",
    "experts": {
     "picks_a": 13,
@@ -1146,9 +1140,14 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "in",
-   "status": "End R3",
-   "result": null,
+   "state": "post",
+   "status": "Unanimous decision, round 3 5:00",
+   "result": {
+    "winner": "Brandon Moreno",
+    "draw": false,
+    "detail": "Unanimous decision, round 3 5:00",
+    "pick_won": true
+   },
    "rating_a": 1716,
    "rating_b": 1565,
    "debut_a": false,
@@ -1386,18 +1385,18 @@
    },
    "method": {
     "DEC": 0.612,
-    "KO": 0.214,
+    "KO": 0.213,
     "SUB": 0.175
    },
    "how": {
     "a": {
-     "DEC": 0.454,
+     "DEC": 0.455,
      "KO": 0.136,
      "SUB": 0.156
     },
     "b": {
-     "DEC": 0.158,
-     "KO": 0.078,
+     "DEC": 0.157,
+     "KO": 0.077,
      "SUB": 0.018
     }
    }
@@ -2271,7 +2270,7 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.27,
+    "DEC": 0.269,
     "KO": 0.6,
     "SUB": 0.131
    },
@@ -2283,7 +2282,7 @@
     },
     "b": {
      "DEC": 0.07,
-     "KO": 0.085,
+     "KO": 0.086,
      "SUB": 0.045
     }
    }
@@ -3181,12 +3180,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.2,
+     "DEC": 0.199,
      "KO": 0.115,
      "SUB": 0.084
     },
     "b": {
-     "DEC": 0.247,
+     "DEC": 0.248,
      "KO": 0.259,
      "SUB": 0.095
     }
@@ -4076,7 +4075,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.224,
+     "DEC": 0.225,
      "KO": 0.192,
      "SUB": 0.183
     },
@@ -4922,7 +4921,7 @@
      "SUB": 0.077
     },
     "b": {
-     "DEC": 0.22,
+     "DEC": 0.221,
      "KO": 0.245,
      "SUB": 0.122
     }
@@ -5603,14 +5602,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.17,
+     "DEC": 0.169,
      "KO": 0.27,
      "SUB": 0.107
     },
     "b": {
      "DEC": 0.223,
      "KO": 0.132,
-     "SUB": 0.098
+     "SUB": 0.099
     }
    }
   }

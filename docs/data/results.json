@@ -1,10 +1,20 @@
 {
- "bets": 26,
- "wins": 19,
- "units": 5.42,
- "roi_pct": 20.8,
- "moved_toward_pct": 87.5,
+ "bets": 27,
+ "wins": 20,
+ "units": 5.79,
+ "roi_pct": 21.4,
+ "moved_toward_pct": 88.0,
  "recent": [
+  {
+   "date": "2026-12-12",
+   "fight": "Brandon Moreno vs Charles Johnson",
+   "pick": "Brandon Moreno",
+   "odds": -270,
+   "won": true,
+   "method": "DEC",
+   "units": 0.37,
+   "moved_toward": true
+  },
   {
    "date": "2026-12-12",
    "fight": "Angela Hill vs Shanelle Dyer",
@@ -267,12 +277,22 @@
   }
  ],
  "ours": {
-  "bets": 31,
-  "wins": 21,
-  "units": 0.29,
-  "roi_pct": 0.9,
-  "moved_toward_pct": 75.0,
+  "bets": 32,
+  "wins": 22,
+  "units": 0.66,
+  "roi_pct": 2.1,
+  "moved_toward_pct": 75.9,
   "recent": [
+   {
+    "date": "2026-12-12",
+    "fight": "Brandon Moreno vs Charles Johnson",
+    "pick": "Brandon Moreno",
+    "odds": -270,
+    "won": true,
+    "method": "DEC",
+    "units": 0.37,
+    "moved_toward": true
+   },
    {
     "date": "2026-12-12",
     "fight": "Jacqueline Cavalcanti vs Michelle Montague",
@@ -385,12 +405,12 @@
    },
    {
     "date": "2026-11-21",
-    "fight": "Jiri Prochazka vs Navajo Stirling",
-    "pick": "Navajo Stirling",
-    "odds": -180,
+    "fight": "Aljamain Sterling vs Kevin Vallejos",
+    "pick": "Kevin Vallejos",
+    "odds": -130,
     "won": true,
-    "method": "KO",
-    "units": 0.56,
+    "method": "DEC",
+    "units": 0.77,
     "moved_toward": true
    },
    {
@@ -415,12 +435,12 @@
    },
    {
     "date": "2026-11-21",
-    "fight": "Aljamain Sterling vs Kevin Vallejos",
-    "pick": "Kevin Vallejos",
-    "odds": -130,
+    "fight": "Jiri Prochazka vs Navajo Stirling",
+    "pick": "Navajo Stirling",
+    "odds": -180,
     "won": true,
-    "method": "DEC",
-    "units": 0.77,
+    "method": "KO",
+    "units": 0.56,
     "moved_toward": true
    },
    {
