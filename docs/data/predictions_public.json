@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:52Z",
+ "updated": "2026-12-13T01:59Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,8 +240,8 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.334,
-   "p_a": 0.554,
+   "p_model_a": 0.336,
+   "p_a": 0.555,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
    "fair_odds_a": -124,
@@ -264,11 +264,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-12T22:32Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-12T22:35Z",
      "a": -162.0,
@@ -461,6 +456,11 @@
     },
     {
      "t": "2026-12-13T01:52Z",
+     "a": -162.0,
+     "b": 136.0
+    },
+    {
+     "t": "2026-12-13T01:59Z",
      "a": -162.0,
      "b": 136.0
     }
@@ -715,11 +715,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T22:32Z",
-     "a": 154.0,
-     "b": -185.0
-    },
-    {
      "t": "2026-12-12T22:35Z",
      "a": 154.0,
      "b": -185.0
@@ -911,6 +906,11 @@
     },
     {
      "t": "2026-12-13T01:52Z",
+     "a": 160.0,
+     "b": -192.0
+    },
+    {
+     "t": "2026-12-13T01:59Z",
      "a": 160.0,
      "b": -192.0
     }
@@ -1123,11 +1123,11 @@
    "rating_b": 1565,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": 0.696,
-   "odds_a": -265.0,
-   "odds_b": 215.0,
-   "best_a": -265.0,
-   "best_b": 215.0,
+   "market_p_a": 0.7,
+   "odds_a": -270.0,
+   "odds_b": 220.0,
+   "best_a": -270.0,
+   "best_b": 220.0,
    "open_a": -205.0,
    "open_b": 170.0,
    "books": 1.0,
@@ -1136,16 +1136,11 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": -265.0,
-     "b": 215.0
+     "a": -270.0,
+     "b": 220.0
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-12T22:32Z",
-     "a": -258.0,
-     "b": 210.0
-    },
     {
      "t": "2026-12-12T22:35Z",
      "a": -258.0,
@@ -1340,6 +1335,11 @@
      "t": "2026-12-13T01:52Z",
      "a": -265.0,
      "b": 215.0
+    },
+    {
+     "t": "2026-12-13T01:59Z",
+     "a": -270.0,
+     "b": 220.0
     }
    ],
    "locked": true,
@@ -1560,11 +1560,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T22:32Z",
-     "a": -225.0,
-     "b": 185.0
-    },
-    {
      "t": "2026-12-12T22:35Z",
      "a": -225.0,
      "b": 185.0
@@ -1756,6 +1751,11 @@
     },
     {
      "t": "2026-12-13T01:52Z",
+     "a": -225.0,
+     "b": 180.0
+    },
+    {
+     "t": "2026-12-13T01:59Z",
      "a": -225.0,
      "b": 180.0
     }
@@ -1978,11 +1978,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T22:32Z",
-     "a": -1000.0,
-     "b": 650.0
-    },
-    {
      "t": "2026-12-12T22:35Z",
      "a": -1000.0,
      "b": 650.0
@@ -2176,6 +2171,11 @@
      "t": "2026-12-13T01:52Z",
      "a": -1000.0,
      "b": 650.0
+    },
+    {
+     "t": "2026-12-13T01:59Z",
+     "a": -1000.0,
+     "b": 650.0
     }
    ],
    "locked": false,
@@ -2202,7 +2202,7 @@
     "high_b": 9,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 3,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -2211,7 +2211,7 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "SplitAces_",
@@ -2220,7 +2220,7 @@
       "method": "Decision",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Bedtime MMA",
@@ -2229,7 +2229,7 @@
       "method": "Decision",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Sideswipe MMA",
@@ -2375,17 +2375,29 @@
     "bets_b": 0.9,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Bantamweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "in",
-   "status": "R3, 4:22",
-   "result": null,
+   "state": "post",
+   "status": "Final",
+   "result": {
+    "winner": "Ethyn Ewing",
+    "draw": false,
+    "detail": "Final",
+    "pick_won": false
+   },
    "rating_a": 1636,
    "rating_b": 1671,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.427,
+   "p_a": 0.309,
+   "model_pick": "Ethyn Ewing",
+   "tier": "Medium",
+   "fair_odds_a": 224,
+   "fair_odds_b": -224,
    "market_p_a": 0.304,
    "odds_a": 215.0,
    "odds_b": -265.0,
@@ -2599,13 +2611,33 @@
      "b": -265.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.004,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.586,
+    "KO": 0.281,
+    "SUB": 0.134
+   },
+   "how": {
+    "a": {
+     "DEC": 0.254,
+     "KO": 0.106,
+     "SUB": 0.064
+    },
+    "b": {
+     "DEC": 0.332,
+     "KO": 0.175,
+     "SUB": 0.069
+    }
+   },
+   "sample": false
   },
   {
    "a": "Chase Hooper",
@@ -3053,7 +3085,7 @@
      "SUB": 0.084
     },
     "b": {
-     "DEC": 0.247,
+     "DEC": 0.248,
      "KO": 0.259,
      "SUB": 0.095
     }
@@ -3501,12 +3533,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.23,
+     "DEC": 0.229,
      "KO": 0.097,
      "SUB": 0.056
     },
     "b": {
-     "DEC": 0.338,
+     "DEC": 0.339,
      "KO": 0.192,
      "SUB": 0.087
     }
@@ -4398,12 +4430,12 @@
    },
    "how": {
     "a": {
-     "DEC": 0.38,
+     "DEC": 0.379,
      "KO": 0.062,
      "SUB": 0.051
     },
     "b": {
-     "DEC": 0.383,
+     "DEC": 0.384,
      "KO": 0.062,
      "SUB": 0.062
     }
@@ -4794,7 +4826,7 @@
     },
     "b": {
      "DEC": 0.221,
-     "KO": 0.245,
+     "KO": 0.246,
      "SUB": 0.122
     }
    },
@@ -5162,14 +5194,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.112,
+     "DEC": 0.111,
      "KO": 0.019,
      "SUB": 0.035
     },
     "b": {
-     "DEC": 0.471,
-     "KO": 0.24,
-     "SUB": 0.121
+     "DEC": 0.472,
+     "KO": 0.241,
+     "SUB": 0.122
     }
    },
    "sample": false
