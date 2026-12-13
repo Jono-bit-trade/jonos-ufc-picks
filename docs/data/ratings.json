@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:50Z",
+ "updated": "2026-12-13T04:55Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -122,12 +122,12 @@
    "record": "14-4"
   },
   {
-   "fighter": "Charles Oliveira",
-   "rating": 1839,
-   "rd": 86,
-   "last_fight": "2026-03-07",
+   "fighter": "Diego Lopes",
+   "rating": 1840,
+   "rd": 105,
+   "last_fight": "2026-12-12",
    "division": "Lightweight",
-   "record": "25-11"
+   "record": "8-3"
   },
   {
    "fighter": "Magomed Ankalaev",
@@ -210,6 +210,14 @@
    "record": "16-4"
   },
   {
+   "fighter": "Charles Oliveira",
+   "rating": 1818,
+   "rd": 84,
+   "last_fight": "2026-12-12",
+   "division": "Lightweight",
+   "record": "25-12"
+  },
+  {
    "fighter": "Sean Brady",
    "rating": 1817,
    "rd": 107,
@@ -248,14 +256,6 @@
    "last_fight": "2026-06-14",
    "division": "Bantamweight",
    "record": "12-3"
-  },
-  {
-   "fighter": "Diego Lopes",
-   "rating": 1807,
-   "rd": 109,
-   "last_fight": "2026-06-14",
-   "division": "Featherweight",
-   "record": "7-3"
   },
   {
    "fighter": "Paddy Pimblett",
@@ -931,12 +931,20 @@
      "record": "11-2"
     },
     {
-     "fighter": "Charles Oliveira",
-     "rating": 1839,
-     "rd": 86,
-     "last_fight": "2026-03-07",
+     "fighter": "Diego Lopes",
+     "rating": 1840,
+     "rd": 105,
+     "last_fight": "2026-12-12",
      "division": "Lightweight",
-     "record": "25-11"
+     "record": "8-3"
+    },
+    {
+     "fighter": "Charles Oliveira",
+     "rating": 1818,
+     "rd": 84,
+     "last_fight": "2026-12-12",
+     "division": "Lightweight",
+     "record": "25-12"
     },
     {
      "fighter": "Quillan Salkilld",
@@ -1017,14 +1025,6 @@
      "last_fight": "2026-06-27",
      "division": "Lightweight",
      "record": "8-5"
-    },
-    {
-     "fighter": "Tom Nolan",
-     "rating": 1700,
-     "rd": 122,
-     "last_fight": "2026-10-31",
-     "division": "Lightweight",
-     "record": "6-1"
     }
    ]
   },
@@ -1054,14 +1054,6 @@
      "last_fight": "2026-10-24",
      "division": "Featherweight",
      "record": "10-1"
-    },
-    {
-     "fighter": "Diego Lopes",
-     "rating": 1807,
-     "rd": 109,
-     "last_fight": "2026-06-14",
-     "division": "Featherweight",
-     "record": "7-3"
     },
     {
      "fighter": "Jean Silva",
@@ -1150,6 +1142,14 @@
      "last_fight": "2026-04-25",
      "division": "Featherweight",
      "record": "8-4"
+    },
+    {
+     "fighter": "Cub Swanson",
+     "rating": 1684,
+     "rd": 93,
+     "last_fight": "2026-04-11",
+     "division": "Featherweight",
+     "record": "16-10"
     }
    ]
   },

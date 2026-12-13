@@ -287,12 +287,22 @@
   }
  ],
  "ours": {
-  "bets": 32,
+  "bets": 33,
   "wins": 22,
-  "units": 0.66,
-  "roi_pct": 2.1,
-  "moved_toward_pct": 75.9,
+  "units": -0.34,
+  "roi_pct": -1.0,
+  "moved_toward_pct": 73.3,
   "recent": [
+   {
+    "date": "2026-12-12",
+    "fight": "Charles Oliveira vs Diego Lopes",
+    "pick": "Charles Oliveira",
+    "odds": -166,
+    "won": false,
+    "method": "KO",
+    "units": -1.0,
+    "moved_toward": false
+   },
    {
     "date": "2026-12-12",
     "fight": "Brandon Moreno vs Charles Johnson",
