@@ -1,7 +1,7 @@
 {
  "from": "2026-10-31",
- "fights": 72,
- "model_right": 48,
+ "fights": 73,
+ "model_right": 49,
  "our_bets": 31,
  "our_won": 21,
  "our_units": 0.28,
@@ -11,6 +11,34 @@
  "value_won": 19,
  "value_units": 5.42,
  "rows": [
+  {
+   "fight_id": "2026-12-12|Damian Pinas|Chris Ewert",
+   "date": "2026-12-12",
+   "a": "Damian Pinas",
+   "b": "Chris Ewert",
+   "winner": "Damian Pinas",
+   "result": "a",
+   "model_pick": "Damian Pinas",
+   "model_odds": -1000.0,
+   "our_pick": null,
+   "our_odds": null,
+   "expert_lean": null,
+   "logged_at": "2026-12-13T01:59Z",
+   "model_units": 0.1,
+   "our_units": null,
+   "stake": null,
+   "our_staked_units": null,
+   "value_pick": null,
+   "value_odds": null,
+   "value_units": null,
+   "our_source": null,
+   "model_rule": 2,
+   "our_first_odds": null,
+   "value_first_odds": null,
+   "our_clv": null,
+   "value_clv": null,
+   "tier": "High"
+  },
   {
    "fight_id": "2026-12-12|Kyler Phillips|Ethyn Ewing",
    "date": "2026-12-12",
@@ -2049,8 +2077,8 @@
  },
  "tiers": {
   "High": {
-   "picks": 27,
-   "right": 19
+   "picks": 28,
+   "right": 20
   },
   "Medium": {
    "picks": 25,

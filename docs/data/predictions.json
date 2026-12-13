@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:28Z",
+ "updated": "2026-12-13T02:31Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -240,7 +240,7 @@
    "rating_b": 1807,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.336,
+   "p_model_a": 0.334,
    "p_a": 0.561,
    "model_pick": "Charles Oliveira",
    "tier": "Low",
@@ -264,11 +264,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-12T23:00Z",
-     "a": -162.0,
-     "b": 136.0
-    },
     {
      "t": "2026-12-12T23:03Z",
      "a": -162.0,
@@ -463,6 +458,11 @@
      "t": "2026-12-13T02:28Z",
      "a": -170.0,
      "b": 142.0
+    },
+    {
+     "t": "2026-12-13T02:31Z",
+     "a": -170.0,
+     "b": 142.0
     }
    ],
    "edge_a": -0.043,
@@ -480,7 +480,7 @@
    "method": {
     "DEC": 0.31,
     "KO": 0.421,
-    "SUB": 0.27
+    "SUB": 0.269
    },
    "how": {
     "a": {
@@ -721,11 +721,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T23:00Z",
-     "a": 154.0,
-     "b": -185.0
-    },
-    {
      "t": "2026-12-12T23:03Z",
      "a": 154.0,
      "b": -185.0
@@ -917,6 +912,11 @@
     },
     {
      "t": "2026-12-13T02:28Z",
+     "a": 160.0,
+     "b": -192.0
+    },
+    {
+     "t": "2026-12-13T02:31Z",
      "a": 160.0,
      "b": -192.0
     }
@@ -1178,11 +1178,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T23:00Z",
-     "a": -258.0,
-     "b": 210.0
-    },
-    {
      "t": "2026-12-12T23:03Z",
      "a": -258.0,
      "b": 210.0
@@ -1374,6 +1369,11 @@
     },
     {
      "t": "2026-12-13T02:28Z",
+     "a": -270.0,
+     "b": 220.0
+    },
+    {
+     "t": "2026-12-13T02:31Z",
      "a": -270.0,
      "b": 220.0
     }
@@ -1593,8 +1593,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 9:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1653,
    "rating_b": 1566,
@@ -1609,20 +1609,14 @@
    "market_p_a": 0.657,
    "odds_a": -218.0,
    "odds_b": 180.0,
-   "best_a": -218.0,
-   "best_b": 180.0,
-   "open_a": -265.0,
-   "open_b": 215.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": -218.0,
-     "b": 180.0
-    }
-   ],
+   "best_a": null,
+   "best_b": null,
+   "open_a": -245.0,
+   "open_b": 200.0,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-12T23:00Z",
@@ -1835,20 +1829,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.568,
-    "KO": 0.269,
-    "SUB": 0.163
+    "DEC": 0.569,
+    "KO": 0.276,
+    "SUB": 0.154
    },
    "how": {
     "a": {
-     "DEC": 0.388,
-     "KO": 0.166,
-     "SUB": 0.133
+     "DEC": 0.339,
+     "KO": 0.145,
+     "SUB": 0.116
     },
     "b": {
-     "DEC": 0.18,
-     "KO": 0.103,
-     "SUB": 0.03
+     "DEC": 0.231,
+     "KO": 0.132,
+     "SUB": 0.038
     }
    }
   },
@@ -2037,9 +2031,14 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T02:00Z",
-   "state": "in",
-   "status": "R1, 3:30",
-   "result": null,
+   "state": "post",
+   "status": "KO/TKO, round 1 2:29",
+   "result": {
+    "winner": "Damian Pinas",
+    "draw": false,
+    "detail": "KO/TKO, round 1 2:29",
+    "pick_won": false
+   },
    "rating_a": 1683,
    "rating_b": 1500,
    "debut_a": false,
@@ -2273,20 +2272,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.271,
-    "KO": 0.598,
-    "SUB": 0.132
+    "DEC": 0.27,
+    "KO": 0.6,
+    "SUB": 0.131
    },
    "how": {
     "a": {
      "DEC": 0.199,
-     "KO": 0.51,
-     "SUB": 0.085
+     "KO": 0.514,
+     "SUB": 0.086
     },
     "b": {
-     "DEC": 0.072,
-     "KO": 0.088,
-     "SUB": 0.046
+     "DEC": 0.07,
+     "KO": 0.085,
+     "SUB": 0.045
     }
    }
   },
@@ -4078,7 +4077,7 @@
    },
    "how": {
     "a": {
-     "DEC": 0.225,
+     "DEC": 0.224,
      "KO": 0.192,
      "SUB": 0.183
     },
@@ -4526,7 +4525,7 @@
    "method": {
     "DEC": 0.764,
     "KO": 0.124,
-    "SUB": 0.113
+    "SUB": 0.112
    },
    "how": {
     "a": {
@@ -4535,7 +4534,7 @@
      "SUB": 0.051
     },
     "b": {
-     "DEC": 0.385,
+     "DEC": 0.384,
      "KO": 0.062,
      "SUB": 0.062
     }
@@ -4915,13 +4914,13 @@
    "method": {
     "DEC": 0.391,
     "KO": 0.411,
-    "SUB": 0.199
+    "SUB": 0.198
    },
    "how": {
     "a": {
      "DEC": 0.17,
      "KO": 0.165,
-     "SUB": 0.077
+     "SUB": 0.076
     },
     "b": {
      "DEC": 0.221,
@@ -5286,7 +5285,7 @@
     "odds": -245.0
    },
    "method": {
-    "DEC": 0.584,
+    "DEC": 0.583,
     "KO": 0.26,
     "SUB": 0.157
    },
@@ -5297,8 +5296,8 @@
      "SUB": 0.035
     },
     "b": {
-     "DEC": 0.472,
-     "KO": 0.24,
+     "DEC": 0.473,
+     "KO": 0.241,
      "SUB": 0.121
     }
    }

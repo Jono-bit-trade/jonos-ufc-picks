@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:28Z",
+ "updated": "2026-12-13T02:31Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -250,20 +250,20 @@
    "record": "12-3"
   },
   {
-   "fighter": "Paddy Pimblett",
-   "rating": 1807,
-   "rd": 114,
-   "last_fight": "2026-07-11",
-   "division": "Lightweight",
-   "record": "8-1"
-  },
-  {
    "fighter": "Diego Lopes",
    "rating": 1807,
    "rd": 109,
    "last_fight": "2026-06-14",
    "division": "Featherweight",
    "record": "7-3"
+  },
+  {
+   "fighter": "Paddy Pimblett",
+   "rating": 1807,
+   "rd": 114,
+   "last_fight": "2026-07-11",
+   "division": "Lightweight",
+   "record": "8-1"
   },
   {
    "fighter": "Song Yadong",
@@ -306,6 +306,14 @@
    "record": "7-1"
   },
   {
+   "fighter": "Kevin Vallejos",
+   "rating": 1795,
+   "rd": 131,
+   "last_fight": "2026-11-21",
+   "division": "Featherweight",
+   "record": "5-0"
+  },
+  {
    "fighter": "Zhang Weili",
    "rating": 1795,
    "rd": 104,
@@ -338,14 +346,6 @@
    "record": "14-5"
   },
   {
-   "fighter": "Kevin Vallejos",
-   "rating": 1795,
-   "rd": 131,
-   "last_fight": "2026-11-21",
-   "division": "Featherweight",
-   "record": "5-0"
-  },
-  {
    "fighter": "Lerone Murphy",
    "rating": 1793,
    "rd": 111,
@@ -362,14 +362,6 @@
    "record": "8-2"
   },
   {
-   "fighter": "Amanda Nunes",
-   "rating": 1791,
-   "rd": 104,
-   "last_fight": "2026-11-14",
-   "division": "Women's Bantamweight",
-   "record": "16-3"
-  },
-  {
    "fighter": "Sean Strickland",
    "rating": 1791,
    "rd": 89,
@@ -384,6 +376,14 @@
    "last_fight": "2026-10-17",
    "division": "Welterweight",
    "record": "8-1"
+  },
+  {
+   "fighter": "Amanda Nunes",
+   "rating": 1791,
+   "rd": 104,
+   "last_fight": "2026-11-14",
+   "division": "Women's Bantamweight",
+   "record": "16-3"
   },
   {
    "fighter": "Grant Dawson",
@@ -596,6 +596,14 @@
      "record": "10-5"
     },
     {
+     "fighter": "Damian Pinas",
+     "rating": 1713,
+     "rd": 146,
+     "last_fight": "2026-12-12",
+     "division": "Light Heavyweight",
+     "record": "4-0"
+    },
+    {
      "fighter": "Azamat Murzakanov",
      "rating": 1708,
      "rd": 118,
@@ -620,14 +628,6 @@
      "record": "4-0"
     },
     {
-     "fighter": "Volkan Oezdemir",
-     "rating": 1680,
-     "rd": 101,
-     "last_fight": "2025-11-22",
-     "division": "Light Heavyweight",
-     "record": "9-7"
-    },
-    {
      "fighter": "Jamahal Hill",
      "rating": 1680,
      "rd": 109,
@@ -636,20 +636,20 @@
      "record": "7-4"
     },
     {
+     "fighter": "Volkan Oezdemir",
+     "rating": 1680,
+     "rd": 101,
+     "last_fight": "2025-11-22",
+     "division": "Light Heavyweight",
+     "record": "9-7"
+    },
+    {
      "fighter": "Bogdan Guskov",
      "rating": 1664,
      "rd": 122,
      "last_fight": "2026-07-25",
      "division": "Light Heavyweight",
      "record": "4-2"
-    },
-    {
-     "fighter": "Roman Dolidze",
-     "rating": 1662,
-     "rd": 97,
-     "last_fight": "2026-08-22",
-     "division": "Light Heavyweight",
-     "record": "9-6"
     }
    ]
   },
