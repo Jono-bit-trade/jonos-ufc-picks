@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:13Z",
+ "updated": "2026-12-13T00:16Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -265,11 +265,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": -142.0,
-     "b": 120.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": -148.0,
      "b": 124.0
@@ -461,6 +456,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": -162.0,
+     "b": 136.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": -162.0,
      "b": 136.0
     }
@@ -715,11 +715,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": 164.0,
-     "b": -198.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": 160.0,
      "b": -192.0
@@ -911,6 +906,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": 154.0,
+     "b": -185.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": 154.0,
      "b": -185.0
     }
@@ -1142,11 +1142,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": -238.0,
-     "b": 195.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": -238.0,
      "b": 195.0
@@ -1338,6 +1333,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": -258.0,
+     "b": 210.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": -258.0,
      "b": 210.0
     }
@@ -1560,11 +1560,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": -245.0,
-     "b": 200.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": -238.0,
      "b": 195.0
@@ -1756,6 +1751,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": -218.0,
+     "b": 180.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": -218.0,
      "b": 180.0
     }
@@ -1978,11 +1978,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": -850.0,
-     "b": 575.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": -850.0,
      "b": 575.0
@@ -2174,6 +2169,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": -1000.0,
+     "b": 650.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": -1000.0,
      "b": 650.0
     }
@@ -2405,11 +2405,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": 225.0,
-     "b": -278.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": 225.0,
      "b": -278.0
@@ -2601,6 +2596,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": 210.0,
+     "b": -258.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": 210.0,
      "b": -258.0
     }
@@ -2832,11 +2832,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-08T19:39Z",
-     "a": 154.0,
-     "b": -185.0
-    },
-    {
      "t": "2026-12-09T00:39Z",
      "a": 154.0,
      "b": -185.0
@@ -3028,6 +3023,11 @@
     },
     {
      "t": "2026-12-13T00:13Z",
+     "a": 142.0,
+     "b": -170.0
+    },
+    {
+     "t": "2026-12-13T00:16Z",
      "a": 142.0,
      "b": -170.0
     }
@@ -3233,8 +3233,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 7:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1651,
    "rating_b": 1618,
@@ -3243,20 +3243,14 @@
    "market_p_a": 0.228,
    "odds_a": 320.0,
    "odds_b": -410.0,
-   "best_a": 320.0,
-   "best_b": -410.0,
-   "open_a": 285.0,
-   "open_b": -360.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 320.0,
-     "b": -410.0
-    }
-   ],
+   "best_a": null,
+   "best_b": null,
+   "open_a": 260.0,
+   "open_b": -325.0,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-08T19:39Z",
@@ -3482,8 +3476,8 @@
     "high_a": 8,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
-    "win_b": 0,
+    "win_a": 2,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -3492,7 +3486,7 @@
       "method": "Submission",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "SplitAces_",
@@ -3501,7 +3495,7 @@
       "method": "KO/TKO",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Bedtime MMA",
@@ -3510,7 +3504,7 @@
       "method": "KO/TKO",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "BetSam",
@@ -3647,17 +3641,29 @@
     "bets_b": 0.13,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Catch Weight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "in",
-   "status": "R1, 3:29",
-   "result": null,
+   "state": "post",
+   "status": "Final",
+   "result": {
+    "winner": "Junior Tafa",
+    "draw": false,
+    "detail": "Final",
+    "pick_won": false
+   },
    "rating_a": 1500,
    "rating_b": 1415,
    "debut_a": true,
    "debut_b": false,
+   "p_model_a": 0.603,
+   "p_a": 0.842,
+   "model_pick": "Quentin Pasley",
+   "tier": "High",
+   "fair_odds_a": -532,
+   "fair_odds_b": 532,
    "market_p_a": 0.766,
    "odds_a": -395.0,
    "odds_b": 310.0,
@@ -3871,13 +3877,33 @@
      "b": 310.0
     }
    ],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.076,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.404,
+    "KO": 0.354,
+    "SUB": 0.242
+   },
+   "how": {
+    "a": {
+     "DEC": 0.225,
+     "KO": 0.193,
+     "SUB": 0.182
+    },
+    "b": {
+     "DEC": 0.18,
+     "KO": 0.162,
+     "SUB": 0.059
+    }
+   },
+   "sample": false
   },
   {
    "a": "Jacqueline Cavalcanti",
@@ -4325,7 +4351,7 @@
      "SUB": 0.051
     },
     "b": {
-     "DEC": 0.384,
+     "DEC": 0.383,
      "KO": 0.062,
      "SUB": 0.062
     }
@@ -4711,12 +4737,12 @@
    "how": {
     "a": {
      "DEC": 0.17,
-     "KO": 0.165,
-     "SUB": 0.076
+     "KO": 0.166,
+     "SUB": 0.077
     },
     "b": {
      "DEC": 0.221,
-     "KO": 0.246,
+     "KO": 0.245,
      "SUB": 0.122
     }
    },
@@ -5393,18 +5419,18 @@
    "posted": null,
    "method": {
     "DEC": 0.393,
-    "KO": 0.403,
+    "KO": 0.402,
     "SUB": 0.205
    },
    "how": {
     "a": {
-     "DEC": 0.171,
-     "KO": 0.272,
+     "DEC": 0.17,
+     "KO": 0.271,
      "SUB": 0.107
     },
     "b": {
-     "DEC": 0.222,
-     "KO": 0.131,
+     "DEC": 0.223,
+     "KO": 0.132,
      "SUB": 0.098
     }
    },

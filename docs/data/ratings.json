@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:13Z",
+ "updated": "2026-12-13T00:16Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -234,14 +234,6 @@
    "record": "6-0"
   },
   {
-   "fighter": "Movsar Evloev",
-   "rating": 1810,
-   "rd": 110,
-   "last_fight": "2026-10-24",
-   "division": "Featherweight",
-   "record": "10-1"
-  },
-  {
    "fighter": "Sean O'Malley",
    "rating": 1810,
    "rd": 100,
@@ -250,12 +242,12 @@
    "record": "12-3"
   },
   {
-   "fighter": "Paddy Pimblett",
-   "rating": 1807,
-   "rd": 114,
-   "last_fight": "2026-07-11",
-   "division": "Lightweight",
-   "record": "8-1"
+   "fighter": "Movsar Evloev",
+   "rating": 1810,
+   "rd": 110,
+   "last_fight": "2026-10-24",
+   "division": "Featherweight",
+   "record": "10-1"
   },
   {
    "fighter": "Diego Lopes",
@@ -264,6 +256,14 @@
    "last_fight": "2026-06-14",
    "division": "Featherweight",
    "record": "7-3"
+  },
+  {
+   "fighter": "Paddy Pimblett",
+   "rating": 1807,
+   "rd": 114,
+   "last_fight": "2026-07-11",
+   "division": "Lightweight",
+   "record": "8-1"
   },
   {
    "fighter": "Song Yadong",
@@ -306,30 +306,6 @@
    "record": "7-1"
   },
   {
-   "fighter": "Zhang Weili",
-   "rating": 1795,
-   "rd": 104,
-   "last_fight": "2025-11-15",
-   "division": "Women's Flyweight",
-   "record": "10-3"
-  },
-  {
-   "fighter": "Dustin Poirier",
-   "rating": 1795,
-   "rd": 91,
-   "last_fight": "2025-07-19",
-   "division": "Lightweight",
-   "record": "22-9"
-  },
-  {
-   "fighter": "Joe Pyfer",
-   "rating": 1795,
-   "rd": 117,
-   "last_fight": "2026-03-28",
-   "division": "Middleweight",
-   "record": "7-1"
-  },
-  {
    "fighter": "Kevin Vallejos",
    "rating": 1795,
    "rd": 131,
@@ -344,6 +320,30 @@
    "last_fight": "2025-11-15",
    "division": "Welterweight",
    "record": "14-5"
+  },
+  {
+   "fighter": "Zhang Weili",
+   "rating": 1795,
+   "rd": 104,
+   "last_fight": "2025-11-15",
+   "division": "Women's Flyweight",
+   "record": "10-3"
+  },
+  {
+   "fighter": "Joe Pyfer",
+   "rating": 1795,
+   "rd": 117,
+   "last_fight": "2026-03-28",
+   "division": "Middleweight",
+   "record": "7-1"
+  },
+  {
+   "fighter": "Dustin Poirier",
+   "rating": 1795,
+   "rd": 91,
+   "last_fight": "2025-07-19",
+   "division": "Lightweight",
+   "record": "22-9"
   },
   {
    "fighter": "Lerone Murphy",
@@ -362,14 +362,6 @@
    "record": "8-2"
   },
   {
-   "fighter": "Sean Strickland",
-   "rating": 1791,
-   "rd": 89,
-   "last_fight": "2026-05-09",
-   "division": "Middleweight",
-   "record": "18-7"
-  },
-  {
    "fighter": "Amanda Nunes",
    "rating": 1791,
    "rd": 104,
@@ -384,6 +376,14 @@
    "last_fight": "2026-10-17",
    "division": "Welterweight",
    "record": "8-1"
+  },
+  {
+   "fighter": "Sean Strickland",
+   "rating": 1791,
+   "rd": 89,
+   "last_fight": "2026-05-09",
+   "division": "Middleweight",
+   "record": "18-7"
   },
   {
    "fighter": "Grant Dawson",
@@ -620,20 +620,20 @@
      "record": "4-0"
     },
     {
-     "fighter": "Jamahal Hill",
-     "rating": 1680,
-     "rd": 109,
-     "last_fight": "2025-06-21",
-     "division": "Light Heavyweight",
-     "record": "7-4"
-    },
-    {
      "fighter": "Volkan Oezdemir",
      "rating": 1680,
      "rd": 101,
      "last_fight": "2025-11-22",
      "division": "Light Heavyweight",
      "record": "9-7"
+    },
+    {
+     "fighter": "Jamahal Hill",
+     "rating": 1680,
+     "rd": 109,
+     "last_fight": "2025-06-21",
+     "division": "Light Heavyweight",
+     "record": "7-4"
     },
     {
      "fighter": "Bogdan Guskov",
