@@ -2849,17 +2849,17 @@
       }
      ],
      "status": {
-      "clock": 288.0,
-      "displayClock": "4:48",
-      "period": 1,
+      "clock": 250.0,
+      "displayClock": "4:10",
+      "period": 2,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 4:48",
-       "shortDetail": "R1, 4:48"
+       "detail": "R2, 4:10",
+       "shortDetail": "R2, 4:10"
       }
      },
      "broadcasts": [
@@ -2872,31 +2872,73 @@
      ],
      "details": [
       {
-       "id": "27926",
+       "id": "27937",
        "type": {
-        "id": "3",
-        "text": "Tale of the tape"
+        "id": "5",
+        "text": "Round Start"
        }
       },
       {
-       "id": "27925",
+       "id": "27959",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "18",
+        "text": "Round End"
        }
       },
       {
-       "id": "27936",
+       "id": "27958",
        "type": {
-        "id": "2",
-        "text": "Walkout"
+        "id": "13",
+        "text": "Takedown"
        }
       },
       {
-       "id": "27935",
+       "id": "27957",
        "type": {
-        "id": "1",
-        "text": "Fight Open"
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27956",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27955",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27954",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27953",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27952",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27951",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
        }
       }
      ],
