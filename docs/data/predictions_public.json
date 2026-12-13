@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:29Z",
+ "updated": "2026-12-13T04:32Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -484,11 +484,11 @@
    "segment": "",
    "start": "2026-12-13T02:00Z",
    "state": "post",
-   "status": "KO/TKO, round 2 2:31",
+   "status": "KO/TKO, round 2 2:28",
    "result": {
     "winner": "Alex Pereira",
     "draw": false,
-    "detail": "KO/TKO, round 2 2:31",
+    "detail": "KO/TKO, round 2 2:28",
     "pick_won": true
    },
    "rating_a": 1848,
