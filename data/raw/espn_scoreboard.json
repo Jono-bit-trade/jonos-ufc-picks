@@ -2598,8 +2598,8 @@
       }
      ],
      "status": {
-      "clock": 198.0,
-      "displayClock": "3:18",
+      "clock": 192.0,
+      "displayClock": "3:12",
       "period": 1,
       "type": {
        "id": "31",
@@ -2607,8 +2607,8 @@
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R1, 3:18",
-       "shortDetail": "R1, 3:18"
+       "detail": "R1, 3:12",
+       "shortDetail": "R1, 3:12"
       }
      },
      "broadcasts": [
@@ -2620,6 +2620,20 @@
       }
      ],
      "details": [
+      {
+       "id": "27904",
+       "type": {
+        "id": "7",
+        "text": "Pause Reason Eye Poke"
+       }
+      },
+      {
+       "id": "27903",
+       "type": {
+        "id": "6",
+        "text": "Round Pause"
+       }
+      },
       {
        "id": "27902",
        "type": {
