@@ -10,13 +10,13 @@ fight_id,date,a,b,winner,result,model_pick,model_odds,our_pick,our_odds,expert_l
 2026-10-31|Yana Santos|Luana Santos,2026-10-31,Yana Santos,Luana Santos,Luana Santos,b,Luana Santos,-340.0,,,,2026-11-01T00:32Z,0.294,,,,,,,,2,,,,
 2026-10-31|Ode Osbourne|Cody Durden,2026-10-31,Ode Osbourne,Cody Durden,Cody Durden,b,Cody Durden,-125.0,,,,2026-11-01T01:04Z,0.8,,,,,,,,2,,,,
 2026-10-31|Randy Brown|Jacobe Smith,2026-10-31,Randy Brown,Jacobe Smith,Jacobe Smith,b,Jacobe Smith,-285.0,,,,2026-11-01T01:35Z,0.351,,,,,,,,2,,,,
-2026-10-31|Renato Moicano|Tom Nolan,2026-10-31,Renato Moicano,Tom Nolan,Tom Nolan,b,Renato Moicano,-130.0,Renato Moicano,-130.0,Renato Moicano,2026-11-01T02:07Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,,,,
+2026-10-31|Renato Moicano|Tom Nolan,2026-10-31,Renato Moicano,Tom Nolan,Tom Nolan,b,Renato Moicano,-130.0,Renato Moicano,-130.0,Renato Moicano,2026-11-01T02:07Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,,,,
 2026-11-07|Seokhyeon Ko|Wellington Turman,2026-11-07,Seokhyeon Ko,Wellington Turman,Seokhyeon Ko,a,Seokhyeon Ko,-650.0,Seokhyeon Ko,-650.0,,2026-11-07T22:04Z,0.154,0.154,0.5,0.077,Seokhyeon Ko,-650.0,0.154,model,2,,,,
 2026-11-07|Mantas Kondratavicius|Andre Petroski,2026-11-07,Mantas Kondratavicius,Andre Petroski,Andre Petroski,b,Mantas Kondratavicius,-310.0,Mantas Kondratavicius,-310.0,,2026-11-07T22:36Z,-1.0,-1.0,1.0,-1.0,Mantas Kondratavicius,-310.0,-1.0,model,2,,,,
 2026-11-07|Austin Bashi|Carlos Calderon,2026-11-07,Austin Bashi,Carlos Calderon,Austin Bashi,a,Austin Bashi,-675.0,Austin Bashi,-675.0,,2026-11-07T22:52Z,0.148,0.148,0.5,0.074,Austin Bashi,-675.0,0.148,model,2,,,,
-2026-11-07|Jose Delano|Murtazali Magomedov,2026-11-07,Jose Delano,Murtazali Magomedov,Murtazali Magomedov,b,Murtazali Magomedov,102.0,Murtazali Magomedov,102.0,Murtazali Magomedov,2026-11-07T23:07Z,1.02,1.02,1.5,1.53,,,,experts,2,,,,
+2026-11-07|Jose Delano|Murtazali Magomedov,2026-11-07,Jose Delano,Murtazali Magomedov,Murtazali Magomedov,b,Murtazali Magomedov,102.0,Murtazali Magomedov,102.0,Murtazali Magomedov,2026-11-07T23:07Z,1.02,1.02,0.75,0.765,,,,experts,2,,,,
 2026-11-07|Karine Silva|Gabriella Fernandes,2026-11-07,Karine Silva,Gabriella Fernandes,Karine Silva,a,Karine Silva,-238.0,Karine Silva,-238.0,,2026-11-07T23:31Z,0.42,0.42,1.0,0.42,Karine Silva,-238.0,0.42,model,2,,,,
-2026-11-07|Gabriel Lorenço|Thomas Petersen,2026-11-07,Gabriel Lorenço,Thomas Petersen,Thomas Petersen,b,Gabriel Lorenço,136.0,Gabriel Lorenço,136.0,Gabriel Lorenço,2026-11-08T00:03Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,,,,
+2026-11-07|Gabriel Lorenço|Thomas Petersen,2026-11-07,Gabriel Lorenço,Thomas Petersen,Thomas Petersen,b,Gabriel Lorenço,136.0,Gabriel Lorenço,136.0,Gabriel Lorenço,2026-11-08T00:03Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,,,,
 2026-11-07|Priscila Cachoeira|Nina Milošević,2026-11-07,Priscila Cachoeira,Nina Milošević,Nina Milošević,b,Nina Milošević,-520.0,Nina Milošević,-520.0,,2026-11-08T00:18Z,0.192,0.192,0.5,0.096,Nina Milošević,-520.0,0.192,model,2,,,,
 2026-11-07|Mitch Raposo|Marcos Degli,2026-11-07,Mitch Raposo,Marcos Degli,Mitch Raposo,a,Marcos Degli,-245.0,,,,2026-11-08T00:18Z,-1.0,,,,Mitch Raposo,200.0,2.0,,2,,,,
 2026-11-07|Keiichiro Nakamura|Ollie Schmid,2026-11-07,Keiichiro Nakamura,Ollie Schmid,Ollie Schmid,b,Keiichiro Nakamura,-375.0,,,,2026-11-08T00:18Z,-1.0,,,,,,,,2,,,,
@@ -37,8 +37,8 @@ fight_id,date,a,b,winner,result,model_pick,model_odds,our_pick,our_odds,expert_l
 2026-11-14|Caio Borralho|Yousri Belgaroui,2026-11-14,Caio Borralho,Yousri Belgaroui,Caio Borralho,a,Caio Borralho,-155.0,,,,2026-11-15T03:29Z,0.645,,,,,,,,2,,,,
 2026-11-14|Kayla Harrison|Amanda Nunes,2026-11-14,Kayla Harrison,Amanda Nunes,Kayla Harrison,a,Kayla Harrison,-166.0,,,,2026-11-15T04:08Z,0.602,,,,,,,,2,,,,
 2026-11-14|Ciryl Gane|Josh Hokit,2026-11-14,Ciryl Gane,Josh Hokit,Ciryl Gane,a,Ciryl Gane,-238.0,,,,2026-11-15T04:53Z,0.42,,,,Josh Hokit,195.0,-1.0,,2,,180.0,,-1.82
-2026-11-14|Uros Medic|Kevin Holland,2026-11-14,Uros Medic,Kevin Holland,,draw,Uros Medic,-162.0,Uros Medic,-162.0,Uros Medic,2026-11-15T02:48Z,0.0,0.0,1.5,0.0,,,,experts,2,-155.0,,1.05,
-2026-11-21|Aljamain Sterling|Kevin Vallejos,2026-11-21,Aljamain Sterling,Kevin Vallejos,Kevin Vallejos,b,Kevin Vallejos,-130.0,Kevin Vallejos,-130.0,Kevin Vallejos,2026-11-21T03:58Z,0.769,0.769,1.5,1.153,,,,experts,2,-130.0,,0.0,
+2026-11-14|Uros Medic|Kevin Holland,2026-11-14,Uros Medic,Kevin Holland,,draw,Uros Medic,-162.0,Uros Medic,-162.0,Uros Medic,2026-11-15T02:48Z,0.0,0.0,0.75,0.0,,,,experts,2,-155.0,,1.05,
+2026-11-21|Aljamain Sterling|Kevin Vallejos,2026-11-21,Aljamain Sterling,Kevin Vallejos,Kevin Vallejos,b,Kevin Vallejos,-130.0,Kevin Vallejos,-130.0,Kevin Vallejos,2026-11-21T03:58Z,0.769,0.769,0.75,0.577,,,,experts,2,-130.0,,0.0,
 2026-11-21|Dan Hooker|Brian Ortega,2026-11-21,Dan Hooker,Brian Ortega,Dan Hooker,a,Dan Hooker,-185.0,Dan Hooker,-185.0,,2026-11-21T03:58Z,0.541,0.541,0.75,0.406,Dan Hooker,-185.0,0.541,model,2,-162.0,-162.0,3.08,3.08
 2026-11-21|Nikolas Motta|Dom Mar Fan,2026-11-21,Nikolas Motta,Dom Mar Fan,Dom Mar Fan,b,Dom Mar Fan,-180.0,Dom Mar Fan,-180.0,,2026-11-21T03:58Z,0.556,0.556,0.75,0.417,Dom Mar Fan,-180.0,0.556,model,2,-175.0,-175.0,0.65,0.65
 2026-11-21|Kyoji Horiguchi|Asu Almabayev,2026-11-21,Kyoji Horiguchi,Asu Almabayev,Kyoji Horiguchi,a,Kyoji Horiguchi,-192.0,,,,2026-11-21T03:58Z,0.521,,,,,,,,2,,,,
@@ -49,25 +49,25 @@ fight_id,date,a,b,winner,result,model_pick,model_odds,our_pick,our_odds,expert_l
 2026-11-21|Jake Matthews|Tahir Abdullayev,2026-11-21,Jake Matthews,Tahir Abdullayev,Tahir Abdullayev,b,Jake Matthews,-245.0,,,,2026-11-21T03:58Z,-1.0,,,,,,,,2,,,,
 2026-11-21|Diyar Nurgozhay|Alik Lorenz,2026-11-21,Diyar Nurgozhay,Alik Lorenz,Diyar Nurgozhay,a,Diyar Nurgozhay,-258.0,,,,2026-11-21T03:58Z,0.388,,,,,,,,2,,,,
 2026-11-21|Shoaib Yousaf|John Mitchell,2026-11-21,Shoaib Yousaf,John Mitchell,John Mitchell,b,John Mitchell,-142.0,,,,2026-11-21T03:58Z,0.704,,,,,,,,2,,,,
-2026-11-21|Jiri Prochazka|Navajo Stirling,2026-11-21,Jiri Prochazka,Navajo Stirling,Navajo Stirling,b,Navajo Stirling,-180.0,Navajo Stirling,-180.0,Navajo Stirling,2026-11-21T03:58Z,0.556,0.556,1.5,0.834,Jiri Prochazka,150.0,-1.0,experts,2,-155.0,124.0,3.5,-4.64
+2026-11-21|Jiri Prochazka|Navajo Stirling,2026-11-21,Jiri Prochazka,Navajo Stirling,Navajo Stirling,b,Navajo Stirling,-180.0,Navajo Stirling,-180.0,Navajo Stirling,2026-11-21T03:58Z,0.556,0.556,0.75,0.417,Jiri Prochazka,150.0,-1.0,experts,2,-155.0,124.0,3.5,-4.64
 2026-12-05|Marco Tulio|JunYong Park,2026-12-05,Marco Tulio,JunYong Park,Jun Yong Park,b,JunYong Park,,,,,2026-12-05T04:21Z,0.0,,,,,,,,2,,,,
 2026-12-05|Anvarbek Daniyalbekov|Robert Bryczek,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,Anvarbek Daniyalbekov,a,Anvarbek Daniyalbekov,-290.0,,,,2026-12-05T04:21Z,0.345,,,,,,,,2,,,,
 2026-12-05|Pavel Andrusca|Mehemmedeli Osmanli,2026-12-05,Pavel Andrusca,Mehemmedeli Osmanli,Pavel Andrusca,a,Pavel Andrusca,-130.0,Pavel Andrusca,-130.0,Pavel Andrusca,2026-12-05T04:21Z,0.769,0.769,0.75,0.577,Pavel Andrusca,-130.0,0.769,model,2,-135.0,-135.0,-0.93,-0.93
 2026-12-05|Bruno Silva|Jafel Filho,2026-12-05,Bruno Silva,Jafel Filho,Jafel Filho,b,Jafel Filho,,,,,2026-12-05T16:13Z,0.0,,,,,,,,2,,,,
-2026-12-05|Modestino Rodrigues|Matthieu Letho Duclos,2026-12-05,Modestino Rodrigues,Matthieu Letho Duclos,Matthieu Letho Duclos,b,Matthieu Letho Duclos,-110.0,Matthieu Letho Duclos,-110.0,Matthieu Letho Duclos,2026-12-05T16:26Z,0.909,0.909,1.5,1.364,,,,experts,2,-130.0,,-4.14,
-2026-12-05|Mateusz Rebecki|Elves Brener,2026-12-05,Mateusz Rebecki,Elves Brener,Elves Brener,b,Mateusz Rebecki,-148.0,Mateusz Rebecki,-148.0,Mateusz Rebecki,2026-12-05T16:52Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,-130.0,,3.16,
+2026-12-05|Modestino Rodrigues|Matthieu Letho Duclos,2026-12-05,Modestino Rodrigues,Matthieu Letho Duclos,Matthieu Letho Duclos,b,Matthieu Letho Duclos,-110.0,Matthieu Letho Duclos,-110.0,Matthieu Letho Duclos,2026-12-05T16:26Z,0.909,0.909,0.75,0.682,,,,experts,2,-130.0,,-4.14,
+2026-12-05|Mateusz Rebecki|Elves Brener,2026-12-05,Mateusz Rebecki,Elves Brener,Elves Brener,b,Mateusz Rebecki,-148.0,Mateusz Rebecki,-148.0,Mateusz Rebecki,2026-12-05T16:52Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,-130.0,,3.16,
 2026-12-05|Abdul Hussein|Hecher Sosa,2026-12-05,Abdul Hussein,Hecher Sosa,Abdul Hussein,a,Abdul Hussein,-205.0,,,,2026-12-05T17:12Z,0.488,,,,,,,,2,,,,
-2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy,2026-12-05,Uran Satybaldiev,Ivan Gnizditskiy,Uran Satybaldiev,a,Ivan Gnizditskiy,130.0,Ivan Gnizditskiy,130.0,Ivan Gnizditskiy,2026-12-05T17:42Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,114.0,,-3.25,
+2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy,2026-12-05,Uran Satybaldiev,Ivan Gnizditskiy,Uran Satybaldiev,a,Ivan Gnizditskiy,130.0,Ivan Gnizditskiy,130.0,Ivan Gnizditskiy,2026-12-05T17:42Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,114.0,,-3.25,
 2026-12-05|Magomed Tuchalov|Ion Cutelaba,2026-12-05,Magomed Tuchalov,Ion Cutelaba,Magomed Tuchalov,a,Magomed Tuchalov,-218.0,Magomed Tuchalov,-218.0,,2026-12-05T17:59Z,0.459,0.459,0.75,0.344,Magomed Tuchalov,-218.0,0.459,model,2,-192.0,-192.0,2.8,2.8
 2026-12-05|Mairon Santos|Akbar Abdullaev,2026-12-05,Mairon Santos,Akbar Abdullaev,Mairon Santos,a,Akbar Abdullaev,-278.0,,,,2026-12-05T18:39Z,-1.0,,,,Mairon Santos,225.0,2.25,,2,,245.0,,1.78
 2026-12-05|Levan Chokheli|Islam Dulatov,2026-12-05,Levan Chokheli,Islam Dulatov,Levan Chokheli,a,Levan Chokheli,130.0,,,,2026-12-05T19:08Z,1.3,,,,Levan Chokheli,130.0,1.3,,2,,180.0,,7.76
 2026-12-05|Luke Riley|Gabriel Santos,2026-12-05,Luke Riley,Gabriel Santos,Luke Riley,a,Luke Riley,-122.0,Luke Riley,-122.0,Luke Riley,2026-12-05T19:37Z,0.82,0.82,1.5,1.23,Luke Riley,-122.0,0.82,model,2,-148.0,-148.0,-4.72,-4.72
-2026-12-05|Ian Machado Garry|Yaroslav Amosov,2026-12-05,Ian Machado Garry,Yaroslav Amosov,Ian Machado Garry,a,Ian Machado Garry,-135.0,Ian Machado Garry,-135.0,Ian Machado Garry,2026-12-05T20:16Z,0.741,0.741,1.5,1.111,,,,experts,2,-170.0,,-5.52,
-2026-12-05|Israel Adesanya|Roman Kopylov,2026-12-05,Israel Adesanya,Roman Kopylov,Roman Kopylov,b,Israel Adesanya,-155.0,Israel Adesanya,-155.0,Israel Adesanya,2026-12-05T20:49Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,-166.0,,-1.62,
+2026-12-05|Ian Machado Garry|Yaroslav Amosov,2026-12-05,Ian Machado Garry,Yaroslav Amosov,Ian Machado Garry,a,Ian Machado Garry,-135.0,Ian Machado Garry,-135.0,Ian Machado Garry,2026-12-05T20:16Z,0.741,0.741,0.75,0.556,,,,experts,2,-170.0,,-5.52,
+2026-12-05|Israel Adesanya|Roman Kopylov,2026-12-05,Israel Adesanya,Roman Kopylov,Roman Kopylov,b,Israel Adesanya,-155.0,Israel Adesanya,-155.0,Israel Adesanya,2026-12-05T20:49Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,-166.0,,-1.62,
 2026-12-12|Roque Conceição|Nilson Rojas,2026-12-12,Roque Conceição,Nilson Rojas,Roque Conceição,a,Roque Conceição,-218.0,,,,2026-12-12T12:19Z,0.459,,,,,,,,2,,,,
 2026-12-12|Angela Hill|Shanelle Dyer,2026-12-12,Angela Hill,Shanelle Dyer,Angela Hill,a,Shanelle Dyer,-298.0,Shanelle Dyer,-298.0,,2026-12-12T22:32Z,-1.0,-1.0,0.5,-0.5,Shanelle Dyer,-298.0,-1.0,model,2,-245.0,-245.0,3.86,3.86
-2026-12-12|Malcolm Wellmaker|John Yannis,2026-12-12,Malcolm Wellmaker,John Yannis,John Yannis,b,Malcolm Wellmaker,-155.0,Malcolm Wellmaker,-155.0,Malcolm Wellmaker,2026-12-12T23:03Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,-155.0,,0.0,
-2026-12-12|Jacqueline Cavalcanti|Michelle Montague,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,Michelle Montague,b,Michelle Montague,-162.0,Michelle Montague,-162.0,Michelle Montague,2026-12-12T23:31Z,0.617,0.617,1.5,0.925,,,,experts,2,-162.0,,0.0,
+2026-12-12|Malcolm Wellmaker|John Yannis,2026-12-12,Malcolm Wellmaker,John Yannis,John Yannis,b,Malcolm Wellmaker,-155.0,Malcolm Wellmaker,-155.0,Malcolm Wellmaker,2026-12-12T23:03Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,-155.0,,0.0,
+2026-12-12|Jacqueline Cavalcanti|Michelle Montague,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,Michelle Montague,b,Michelle Montague,-162.0,Michelle Montague,-162.0,Michelle Montague,2026-12-12T23:31Z,0.617,0.617,0.75,0.463,,,,experts,2,-162.0,,0.0,
 2026-12-12|Quentin Pasley|Junior Tafa,2026-12-12,Quentin Pasley,Junior Tafa,Junior Tafa,b,Quentin Pasley,-395.0,,,,2026-12-12T23:59Z,-1.0,,,,,,,,2,,,,
 2026-12-12|Chris Gutierrez|Cody Haddon,2026-12-12,Chris Gutierrez,Cody Haddon,Cody Haddon,b,Cody Haddon,-410.0,,,,2026-12-13T00:13Z,0.244,,,,,,,,2,,,,
 2026-12-12|Kyler Phillips|Ethyn Ewing,2026-12-12,Kyler Phillips,Ethyn Ewing,Ethyn Ewing,b,Ethyn Ewing,-265.0,,,,2026-12-13T01:23Z,0.377,,,,,,,,2,,,,
@@ -75,4 +75,4 @@ fight_id,date,a,b,winner,result,model_pick,model_odds,our_pick,our_odds,expert_l
 2026-12-12|King Green|Jared Gordon,2026-12-12,King Green,Jared Gordon,Jared Gordon,b,King Green,-218.0,,,,2026-12-13T02:28Z,-1.0,,,,,,,,2,,,,
 2026-12-12|Brandon Moreno|Charles Johnson,2026-12-12,Brandon Moreno,Charles Johnson,Brandon Moreno,a,Brandon Moreno,-270.0,Brandon Moreno,-270.0,,2026-12-13T03:14Z,0.37,0.37,0.5,0.185,Brandon Moreno,-270.0,0.37,model,2,-205.0,-205.0,5.76,5.76
 2026-12-12|Alex Pereira|Sergei Pavlovich,2026-12-12,Alex Pereira,Sergei Pavlovich,Alex Pereira,a,Sergei Pavlovich,-175.0,,,,2026-12-13T03:52Z,-1.0,,,,Alex Pereira,145.0,1.45,,2,,180.0,,5.1
-2026-12-12|Charles Oliveira|Diego Lopes,2026-12-12,Charles Oliveira,Diego Lopes,Diego Lopes,b,Charles Oliveira,-166.0,Charles Oliveira,-166.0,Charles Oliveira,2026-12-13T04:23Z,-1.0,-1.0,1.5,-1.5,,,,experts,2,-148.0,,2.73,
+2026-12-12|Charles Oliveira|Diego Lopes,2026-12-12,Charles Oliveira,Diego Lopes,Diego Lopes,b,Charles Oliveira,-166.0,Charles Oliveira,-166.0,Charles Oliveira,2026-12-13T04:23Z,-1.0,-1.0,0.75,-0.75,,,,experts,2,-148.0,,2.73,
