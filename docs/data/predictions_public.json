@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:23Z",
+ "updated": "2026-12-13T01:30Z",
  "event": "UFC 335: Oliveira vs. Lopes",
  "date": "2026-12-12",
  "location": "Las Vegas, NV, USA",
@@ -265,11 +265,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T07:02Z",
-     "a": -155.0,
-     "b": 130.0
-    },
-    {
      "t": "2026-12-12T10:18Z",
      "a": -162.0,
      "b": 136.0
@@ -461,6 +456,11 @@
     },
     {
      "t": "2026-12-13T01:23Z",
+     "a": -162.0,
+     "b": 136.0
+    },
+    {
+     "t": "2026-12-13T01:30Z",
      "a": -162.0,
      "b": 136.0
     }
@@ -715,11 +715,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T07:02Z",
-     "a": 154.0,
-     "b": -185.0
-    },
-    {
      "t": "2026-12-12T10:18Z",
      "a": 154.0,
      "b": -185.0
@@ -911,6 +906,11 @@
     },
     {
      "t": "2026-12-13T01:23Z",
+     "a": 160.0,
+     "b": -192.0
+    },
+    {
+     "t": "2026-12-13T01:30Z",
      "a": 160.0,
      "b": -192.0
     }
@@ -1142,11 +1142,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T07:02Z",
-     "a": -245.0,
-     "b": 200.0
-    },
-    {
      "t": "2026-12-12T10:18Z",
      "a": -245.0,
      "b": 200.0
@@ -1338,6 +1333,11 @@
     },
     {
      "t": "2026-12-13T01:23Z",
+     "a": -265.0,
+     "b": 215.0
+    },
+    {
+     "t": "2026-12-13T01:30Z",
      "a": -265.0,
      "b": 215.0
     }
@@ -1560,11 +1560,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T07:02Z",
-     "a": -230.0,
-     "b": 190.0
-    },
-    {
      "t": "2026-12-12T10:18Z",
      "a": -230.0,
      "b": 190.0
@@ -1756,6 +1751,11 @@
     },
     {
      "t": "2026-12-13T01:23Z",
+     "a": -225.0,
+     "b": 180.0
+    },
+    {
+     "t": "2026-12-13T01:30Z",
      "a": -225.0,
      "b": 180.0
     }
@@ -1978,11 +1978,6 @@
    ],
    "line_history": [
     {
-     "t": "2026-12-12T07:02Z",
-     "a": -1200.0,
-     "b": 750.0
-    },
-    {
      "t": "2026-12-12T10:18Z",
      "a": -1200.0,
      "b": 750.0
@@ -2174,6 +2169,11 @@
     },
     {
      "t": "2026-12-13T01:23Z",
+     "a": -1000.0,
+     "b": 650.0
+    },
+    {
+     "t": "2026-12-13T01:30Z",
      "a": -1000.0,
      "b": 650.0
     }
@@ -2379,8 +2379,8 @@
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "pre",
-   "status": "Sat, December 12th at 7:00 PM EST",
+   "state": "in",
+   "status": "Pre-fight",
    "result": null,
    "rating_a": 1636,
    "rating_b": 1671,
@@ -2389,20 +2389,14 @@
    "market_p_a": 0.304,
    "odds_a": 215.0,
    "odds_b": -265.0,
-   "best_a": 215.0,
-   "best_b": -265.0,
+   "best_a": null,
+   "best_b": null,
    "open_a": 225.0,
    "open_b": -278.0,
-   "books": 1.0,
-   "best_book_a": "DraftKings",
-   "best_book_b": "DraftKings",
-   "book_prices": [
-    {
-     "book": "DraftKings",
-     "a": 215.0,
-     "b": -265.0
-    }
-   ],
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
    "line_history": [
     {
      "t": "2026-12-12T07:02Z",
@@ -2629,7 +2623,7 @@
     "high_b": 11,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 3,
     "analysts": [
      {
       "name": "SplitAces_",
@@ -2638,7 +2632,7 @@
       "method": "KO/TKO",
       "record": "234-130",
       "units": 16.9,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Lucrative James",
@@ -2647,7 +2641,7 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Bedtime MMA",
@@ -2656,7 +2650,7 @@
       "method": "KO/TKO",
       "record": "227-133",
       "units": 3.6,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Sideswipe MMA",
@@ -2802,17 +2796,29 @@
     "bets_b": 0.69,
     "at": "2026-12-12T12:19Z"
    },
+   "why": [],
    "weight_class": "Lightweight",
    "rounds": 3,
    "segment": "",
    "start": "2026-12-13T00:00Z",
-   "state": "in",
-   "status": "R2, 3:31",
-   "result": null,
+   "state": "post",
+   "status": "Final",
+   "result": {
+    "winner": null,
+    "draw": false,
+    "detail": "Final",
+    "pick_won": false
+   },
    "rating_a": 1592,
    "rating_b": 1699,
    "debut_a": false,
    "debut_b": false,
+   "p_model_a": 0.399,
+   "p_a": 0.403,
+   "model_pick": "Chris Padilla",
+   "tier": "Medium",
+   "fair_odds_a": 148,
+   "fair_odds_b": -148,
    "market_p_a": 0.4,
    "odds_a": 140.0,
    "odds_b": -166.0,
@@ -3026,13 +3032,33 @@
      "b": -166.0
     }
    ],
-   "locked": true,
-   "hidden": true,
-   "our_pick": null,
+   "edge_a": 0.003,
    "pick": null,
+   "our_pick": null,
+   "bet_to": null,
    "stake": null,
-   "why": null,
-   "expert_lean": null
+   "expert_lean": "Chris Padilla",
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.447,
+    "KO": 0.374,
+    "SUB": 0.179
+   },
+   "how": {
+    "a": {
+     "DEC": 0.199,
+     "KO": 0.115,
+     "SUB": 0.084
+    },
+    "b": {
+     "DEC": 0.247,
+     "KO": 0.259,
+     "SUB": 0.095
+    }
+   },
+   "sample": false
   },
   {
    "a": "Chris Gutierrez",
@@ -5466,5 +5492,5 @@
  "final": true,
  "final_at": null,
  "gated": true,
- "locked_count": 3
+ "locked_count": 2
 }
