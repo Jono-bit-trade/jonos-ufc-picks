@@ -2598,17 +2598,17 @@
       }
      ],
      "status": {
-      "clock": 241.0,
-      "displayClock": "4:01",
-      "period": 2,
+      "clock": 176.0,
+      "displayClock": "2:56",
+      "period": 3,
       "type": {
        "id": "31",
        "name": "STATUS_IN_PROGRESS_2",
        "state": "in",
        "completed": false,
        "description": "In Progress",
-       "detail": "R2, 4:01",
-       "shortDetail": "R2, 4:01"
+       "detail": "R3, 2:56",
+       "shortDetail": "R3, 2:56"
       }
      },
      "broadcasts": [
@@ -2620,6 +2620,55 @@
       }
      ],
      "details": [
+      {
+       "id": "27917",
+       "type": {
+        "id": "13",
+        "text": "Takedown"
+       }
+      },
+      {
+       "id": "27916",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27915",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27914",
+       "type": {
+        "id": "5",
+        "text": "Round Start"
+       }
+      },
+      {
+       "id": "27913",
+       "type": {
+        "id": "18",
+        "text": "Round End"
+       }
+      },
+      {
+       "id": "27912",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
+      {
+       "id": "27911",
+       "type": {
+        "id": "12",
+        "text": "Takedown Attempt"
+       }
+      },
       {
        "id": "27934",
        "type": {
@@ -2639,55 +2688,6 @@
        "type": {
         "id": "5",
         "text": "Round Start"
-       }
-      },
-      {
-       "id": "27931",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27930",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27909",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27908",
-       "type": {
-        "id": "11",
-        "text": "Round Unpause"
-       }
-      },
-      {
-       "id": "27907",
-       "type": {
-        "id": "9",
-        "text": "Pause Reason Generic"
-       }
-      },
-      {
-       "id": "27906",
-       "type": {
-        "id": "6",
-        "text": "Round Pause"
-       }
-      },
-      {
-       "id": "27905",
-       "type": {
-        "id": "11",
-        "text": "Round Unpause"
        }
       }
      ],
