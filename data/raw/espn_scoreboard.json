@@ -1732,7 +1732,7 @@
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "9-1-0"
+         "summary": "10-1-0"
         }
        ]
       }
@@ -1761,6 +1761,13 @@
       }
      ],
      "details": [
+      {
+       "id": "27863",
+       "type": {
+        "id": "23",
+        "text": "Results"
+       }
+      },
       {
        "id": "27862",
        "type": {
@@ -1822,13 +1829,6 @@
        "type": {
         "id": "13",
         "text": "Takedown"
-       }
-      },
-      {
-       "id": "27853",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
        }
       }
      ],
