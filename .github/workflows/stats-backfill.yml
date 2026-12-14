@@ -1,0 +1,43 @@
+name: stats-backfill
+# Fight-by-fight stats from UFCStats.com (src/ufcstats.py): one request a second, resumes where it stopped.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long to collect (minutes)"
+        default: "300"
+      sample:
+        description: "Only parse the newest event and print it (true/false)"
+        default: "false"
+permissions:
+  contents: write
+concurrency:
+  group: stats-backfill
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests beautifulsoup4 pandas
+      - name: Collect
+        run: |
+          if [ "${{ inputs.sample }}" = "true" ]; then python src/ufcstats.py --sample; exit 0; fi
+          python src/ufcstats.py --minutes "${{ inputs.minutes }}"
+      - name: Save
+        if: inputs.sample != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/ufcstats_fights.csv data/ufcstats_done.txt /tmp/ 2>/dev/null || exit 0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/ufcstats_fights.csv /tmp/ufcstats_done.txt data/
+            git add data/ufcstats_fights.csv data/ufcstats_done.txt
+            git commit -q -m "UFCStats fight stats $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+            git push -q && exit 0 || sleep 10
+          done
