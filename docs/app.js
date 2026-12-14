@@ -1986,7 +1986,7 @@ async function viewCredits() {
 }
 
 // ---------------- rankings, record, how it works ----------------
-const rkTabs = on => `<div class="filters rk-tabs">${[["divisions", "#/rankings", "UFC divisions"], ["ratings", "#/rankings?view=ratings", "Our ratings"], ["alltime", "#/rankings?view=alltime", "All-time"],
+const rkTabs = on => `<div class="filters rk-tabs">${[["divisions", "#/rankings", "UFC divisions"], ["ratings", "#/rankings?view=ratings", "Our ratings"], ["alltime", "#/rankings?view=alltime", "All-time"], ["profit", "#/rankings?view=profit", "Most profitable"],
   ["movers", "#/movers", "Movers"], ["compare", "#/compare", "Who wins?"]].map(([k, h, t]) => `<a href="${h}" class="${k === on ? "on" : ""}">${t}</a>`).join("")}</div>`;
 // ---- Rankings: one snapshot card per UFC division (official ranks, our ratings) ----
 const DIV_ORDER = ["Heavyweight", "Light Heavyweight", "Middleweight", "Welterweight", "Lightweight", "Featherweight",
@@ -2128,6 +2128,7 @@ async function viewRankings(q) {
   const tabs = rkTabs(view);
   if (view === "divisions") return `<h1>Rankings</h1>${tabs}${divisionCards(fx)}`;
   if (view === "alltime") return `<h1>Rankings</h1>${tabs}${allTime(fx, q && q.get("w") === "1")}`;
+  if (view === "profit") return `<h1>Rankings</h1>${tabs}${await profitTable(q)}`;
   return `<h1>Rankings</h1>${tabs}
     <div class="filters">${chip("", "Pound for pound")}${(r.divisions || []).map(x => chip(x.division, x.division.replace("Women's ", "W ").replace("Light Heavyweight", "Light Heavy"))).join("")}</div>
     <h2>${esc(d ? d.division : "Pound for pound")}</h2>
@@ -2135,6 +2136,27 @@ async function viewRankings(q) {
     ${list.map((f, i) => { const x = ix[f.fighter] || {}, lo = 1500, hi = Math.max(...list.map(y => y.rating));
       return `<tr class="${i === 0 ? "top1" : ""}"><td class="n rk">${i + 1}</td><td><span class="rkname">${photo(x.espn_id, f.fighter, "sm")}${flagOf(x.slug)}${fighterLink(f.fighter, x.slug)}</span></td>${d ? "" : `<td class="hide-sm">${esc(f.division || "")}</td>`}<td class="n">${esc(f.record || "")}</td>
         <td class="rbar"><span><i style="width:${Math.max(4, (f.rating - lo) / Math.max(1, hi - lo) * 100)}%"></i></span><b>${f.rating}</b></td><td class="n hide-sm">±${f.rd}</td><td class="n hide-sm">${esc(f.last_fight)}</td></tr>`; }).join("")}</tbody></table></div>`;
+}
+
+// ---- most profitable fighters: 1u on the fighter in every UFC fight with a closing line ----
+async function profitTable(q) {
+  const P = await get("profit.json");
+  if (!P || !P.length) return `<div class="empty">Not available yet.</div>`;
+  const who = q && q.get("who") || "active", order = q && q.get("order") || "most", min = 5;
+  const cut = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
+  let L = P.filter(x => x.bets >= min && (who === "all" || (x.last_fight || "") >= cut));
+  L = order === "least" ? L.slice().sort((x, y) => x.units - y.units) : L;
+  L = L.slice(0, 50);
+  const link = (k, v, t) => { const u = new URLSearchParams({view: "profit", who, order}); u.set(k, v); return `<a href="#/rankings?${u}" class="${(k === "who" ? who : order) === v ? "on" : ""}">${t}</a>`; };
+  const odd = o => o > 0 ? "+" + o : String(o);
+  return `<p class="where">What you'd have made betting 1 unit on a fighter in every UFC fight they've had with a closing line, at that line, whether or not we picked them. Draws and no contests aren't counted. ${min}+ fights with a line. It's a look back, not a pick: past profit doesn't carry forward on its own, because the line adjusts.</p>
+    <div class="filters">${link("who", "active", "Active (fought in last 2 years)")}${link("who", "all", "All-time")}<span class="fsep"></span>${link("order", "most", "Most profitable")}${link("order", "least", "Least profitable")}</div>
+    <div class="tablewrap"><table class="profit-t"><thead><tr><th class="n">#</th><th>Fighter</th><th class="hide-sm">Division</th><th class="n">Record</th><th class="n">Units</th><th class="n hide-sm">Per bet</th><th class="n hide-sm">Underdog wins</th><th class="n hide-sm">Typical price</th></tr></thead><tbody>
+    ${L.map((x, i) => `<tr><td class="n rk">${i + 1}</td><td><span class="rkname">${photo(x.espn_id, x.name, "sm")}${flagOf(x.slug)}${fighterLink(x.name, x.slug)}</span></td>
+      <td class="hide-sm">${esc(x.weight_class || "")}</td><td class="n">${x.won}-${x.bets - x.won}</td>
+      <td class="n ${x.units >= 0 ? "won" : "lost"}"><b>${units(x.units)}</b></td><td class="n hide-sm ${x.roi >= 0 ? "won" : "lost"}">${x.roi > 0 ? "+" : ""}${x.roi.toFixed(0)}%</td>
+      <td class="n hide-sm">${x.dog_wins}</td><td class="n hide-sm">${odd(x.avg_odds)}</td></tr>`).join("")}
+    </tbody></table></div>`;
 }
 
 function yearTable(mr) {

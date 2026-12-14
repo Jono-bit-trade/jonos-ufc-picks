@@ -674,7 +674,7 @@ def main():
     for name, g in long.groupby("name", sort=False):
         w = g[g["result"] == "W"]
         labels[norm(name)] = style_label(styles.get(norm(name)), w["method"].value_counts().to_dict(), len(w))
-    index, grap_all, mv_src = [], {}, []
+    index, grap_all, mv_src, profit_src = [], {}, [], []
     gsrc = grappling_sources()
     today = dt.date.today()
     for name, g in long.groupby("name", sort=False):
@@ -740,6 +740,15 @@ def main():
                       "rating": prof["rating"], "weight_class": prof["weight_class"], "last_fight": prof["last_fight"],
                       "peak": prof["peak_rating"], "peak_date": g.loc[g["after"].idxmax(), "date"] if len(g) else None,
                       "ufc_fights": int(len(g)), "titles": prof["title_fights"], "held_title": prof["held_title"]})
+        # betting record: 1u on this fighter in every UFC fight with a closing line (draws and no contests left out)
+        bet = [h_ for h_ in hist if h_.get("odds") is not None and h_.get("result") in ("W", "L")]
+        if bet:
+            pu = [payout(float(h_["odds"])) if h_["result"] == "W" else -1.0 for h_ in bet]
+            profit_src.append({"name": name, "slug": prof["slug"], "espn_id": prof["espn_id"], "weight_class": prof["weight_class"],
+                               "last_fight": prof["last_fight"], "bets": len(bet), "won": sum(1 for h_ in bet if h_["result"] == "W"),
+                               "units": round(sum(pu), 2), "roi": round(100 * sum(pu) / len(bet), 1),
+                               "dog_wins": sum(1 for h_ in bet if h_["result"] == "W" and float(h_["odds"]) > 0),
+                               "avg_odds": round(sum(float(h_["odds"]) for h_ in bet) / len(bet))})
         mv_src.append({"name": name, "slug": prof["slug"], "espn_id": prof["espn_id"], "rating": prof["rating"],
                        "peak": prof["peak_rating"], "age": prof["age"], "streak": prof["streak"], "record": prof["ufc_record"],
                        "finish_rate": prof["finish_rate"], "weight_class": prof["weight_class"], "last_fight": prof["last_fight"],
@@ -749,6 +758,8 @@ def main():
     write("movers.json", movers(mv_src))
     write("fighters/index.json", index)
     write("grappling_flags.json", grap_all)   # slug -> flags, for the fight cards
+    profit_src.sort(key=lambda x: -x["units"])
+    write("profit.json", [x for x in profit_src if x["bets"] >= 3])   # most profitable fighters to bet on
     # freely licensed photos (src/photos.py) and how the site should use them
     from config import PHOTO_MODE
     ph = read("photos_commons.csv")
