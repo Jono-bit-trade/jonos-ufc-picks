@@ -1,13 +1,78 @@
 [
  {
-  "name": "UFC 335: Oliveira vs. Lopes",
-  "start": "2026-12-13T01:00Z",
-  "date": "2026-12-12",
-  "main_a": "Charles Oliveira",
-  "main_b": "Diego Lopes",
+  "name": "UFC Fight Night: Rodriguez vs. Garcia",
+  "start": "2027-01-17T01:00Z",
+  "date": "2027-01-16",
+  "main_a": "Yair Rodriguez",
+  "main_b": "Steve Garcia",
   "main_ids": [
-   "2504169",
-   "4881999"
+   "3155420",
+   "3023804"
   ]
+ },
+ {
+  "name": "UFC Fight Night: Brady vs. Bonfim",
+  "start": "2027-01-24T01:00Z",
+  "date": "2027-01-23",
+  "main_a": "Sean Brady",
+  "main_b": "Gabriel Bonfim",
+  "main_ids": [
+   "4295192",
+   "4921516"
+  ]
+ },
+ {
+  "name": "UFC 336: Van vs. Kape",
+  "start": "2027-01-31T00:00Z",
+  "date": "2027-01-30",
+  "main_a": "Joshua Van",
+  "main_b": "Manel Kape",
+  "main_ids": [
+   "5120301",
+   "4236504"
+  ]
+ },
+ {
+  "name": "UFC Fight Night: Salkilld vs. Saint Denis",
+  "start": "2027-02-06T22:00Z",
+  "date": "2027-02-06",
+  "main_a": "Quillan Salkilld",
+  "main_b": "Beno\u00eet Saint Denis",
+  "main_ids": [
+   "5157667",
+   "4895362"
+  ]
+ },
+ {
+  "name": "UFC Fight Night: Pyfer vs. Nickal",
+  "start": "2027-02-14T01:00Z",
+  "date": "2027-02-13",
+  "main_a": "Joe Pyfer",
+  "main_b": "Bo Nickal",
+  "main_ids": [
+   "4684135",
+   "5061870"
+  ]
+ },
+ {
+  "name": "UFC 337: Strickland vs. Imavov 2",
+  "start": "2027-02-21T01:00Z",
+  "date": "2027-02-20",
+  "main_a": "Sean Strickland",
+  "main_b": "Nassourdine Imavov",
+  "main_ids": [
+   "3093653",
+   "4690539"
+  ]
+ },
+ {
+  "name": "UFC Fight Night: Vegas",
+  "start": "2027-02-28T01:00Z",
+  "date": "2027-02-27"
+ },
+ {
+  "name": "UFC Fight Night: Japan",
+  "start": "2027-03-27T15:00Z",
+  "date": "2027-03-27"
  }
 ]
