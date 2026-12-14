@@ -715,7 +715,8 @@ function tape(a, b, rounds) {
 }
 
 async function viewCard() {
-  const [p] = await Promise.all([getPred(), loadGrap()]);
+  const [p, K] = await Promise.all([getPred(), get("kalshi.json", true).catch(() => null), loadGrap()]);
+  KALSHI = K;
   if (!p) return `<div class="empty">No predictions yet: the first scheduled run fills this in.</div>`;
   livePoll(p);
   setTimeout(revealPicks, 300);
@@ -787,12 +788,15 @@ function unitSize() { try { const v = +localStorage.getItem("unitUsd"); return v
 function feeC() { try { const v = localStorage.getItem("feeCents"); return v != null && +v >= 0 ? +v : 2; } catch (e) { return 2; } }
 function setFee(v) { v = +v; if (v >= 0 && v < 20) { try { localStorage.setItem("feeCents", v); } catch (e) {} } setUnit(unitSize()); }
 function setUnit(v) { v = Math.round(+v * 100) / 100; if (v > 0) { try { localStorage.setItem("unitUsd", v); } catch (e) {} } requestAnimationFrame(() => { const el = $("#betslip"); if (el && el.isConnected && el.parentNode) try { el.outerHTML = unitSlip(window._slipP); } catch (e) {} }); }
+let KALSHI = null;   // live Kalshi prices (src/kalshi.py): fighter -> ask/bid/last in cents
 function slipRows(p) {
-  const U = unitSize();
+  const U = unitSize(), K = (KALSHI && KALSHI.fighters) || {};
   return p.fights.filter(f => f.our_pick && f.stake && (!f.state || f.state === "pre")).map(f => {
     // "max" is the most to pay before fees: the bet-to price in cents, less the fee per contract
     const isA = f.our_pick === f.a, o = isA ? f.odds_a : f.odds_b, usd = f.stake * U, c = cents(o), fee = feeC(), mx0 = cents(f.bet_to), mx = mx0 == null ? null : mx0 - fee;
-    return {f, name: f.our_pick, opp: isA ? f.b : f.a, o, usd, c, n: c ? Math.floor(usd / ((c + fee) / 100)) : null, mx, over: c != null && mx != null && c > mx + 0.01};
+    // Kalshi's ask (the price to buy Yes now, the same market Robinhood shows) when it lists the fight; else the books in cents
+    const k = K[f.our_pick], kc = k && k.ask != null ? k.ask : null, px = kc ?? c;
+    return {f, name: f.our_pick, opp: isA ? f.b : f.a, o, usd, c, kc, n: px ? Math.floor(usd / ((px + fee) / 100)) : null, mx, over: px != null && mx != null && px > mx + 0.01};
   }).sort((x, y) => y.usd - x.usd || (x.c || 0) - (y.c || 0));
 }
 function unitSlip(p) {
@@ -807,15 +811,15 @@ function unitSlip(p) {
       <label>Fees ¢ per contract <input type="number" min="0" max="10" step="0.5" value="${feeC()}" inputmode="decimal" onchange="setFee(this.value)" style="width:56px"></label>
       <button type="button" class="pill" onclick="copySlip()">Copy slip</button></div>
     <div class="tablewrap"><table class="bs-t"><thead><tr><th>Bet</th><th>Spend</th><th>Price now</th><th>Contracts</th><th>Don't pay over<span class="sm-only">Max</span></th></tr></thead><tbody>
-    ${R.map(r => `<tr class="${r.over ? "bs-over" : ""}"><td><b>${esc(r.name)}</b><small>vs ${esc(r.opp)} · ${odds(r.o)}</small></td><td>${money(r.usd)}<small>${r.f.stake}u</small></td>
-      <td>${r.c == null ? "–" : Math.round(r.c) + "¢"}</td><td>${r.n ?? "–"}</td><td>${r.mx == null ? "–" : Math.floor(r.mx) + "¢"}<small>${r.f.bet_to != null ? odds(r.f.bet_to) : ""}</small>${r.over ? `<small class="lost">Books are past this. Bet only if the app shows Max or less</small>` : ""}</td></tr>`).join("")}
+    ${R.map(r => `<tr class="${r.over ? "bs-over" : ""}"><td><b>${esc(r.name)}</b><small>vs ${esc(r.opp)} · ${odds(r.o)}</small></td><td>${money(r.usd)}<small>${r.f.stake}u<span class="sm-only">${r.n ? ` · ${r.n} contracts` : ""}</span></small></td>
+      <td>${r.kc != null ? `<b class="${r.over ? "lost" : "won"}">${Math.round(r.kc)}¢</b><small>Kalshi</small>` : r.c == null ? "–" : `${Math.round(r.c)}¢<small>books</small>`}</td><td>${r.n ?? "–"}</td><td>${r.mx == null ? "–" : Math.floor(r.mx) + "¢"}<small>${r.f.bet_to != null ? odds(r.f.bet_to) : ""}</small>${r.over ? `<small class="lost"><span class="lg-only">${r.kc != null ? "Kalshi is past this: skip unless it drops" : "Books are past this. Bet only if the app shows Max or less"}</span><span class="sm-only">Over max</span></small>` : ""}</td></tr>`).join("")}
     </tbody><tfoot><tr><td>Total</td><td>${money(tot)}</td><td colspan="3"></td></tr></tfoot></table></div>
-    <p class="note">On Robinhood or Kalshi, buy Yes on the fighter. "Price now" is the sportsbook line in cents; the app's price will differ a little. <b>Compare the app's price with Max</b>: Max is the most to pay, with the fees already taken off, so if the app shows more than Max, skip it. Contracts = spend ÷ (price + fees). ${p.final ? "Final picks." : "Early picks: check back on fight day for anything added or pulled."}</p>
+    <p class="note">On Robinhood or Kalshi, buy Yes on the fighter. "Price now" is Kalshi's price to buy Yes${KALSHI && KALSHI.updated ? ` (as of ${esc(new Date(KALSHI.updated.replace("Z", ":00Z")).toLocaleTimeString([], {hour: "numeric", minute: "2-digit"}))})` : ""} when it lists the fight, otherwise the sportsbook line in cents. <b>Compare the app's price with Max</b>: Max is the most to pay, with the fees already taken off, so if the app shows more than Max, skip it. Contracts = spend ÷ (price + fees). ${p.final ? "Final picks." : "Early picks: check back on fight day for anything added or pulled."}</p>
   </details>`;
 }
 function copySlip() {
   const p = window._slipP, R = slipRows(p), U = unitSize();
-  const t = [`${p.event} — bet slip ($${U} a unit)`, ...R.map(r => `${r.name}: $${r.usd.toFixed(2).replace(/\.00$/, "")} (${r.f.stake}u) at ${odds(r.o)} / ${r.c == null ? "-" : Math.round(r.c) + "c"}${r.n ? `, ${r.n} contracts` : ""}${r.mx != null ? `, don't pay over ${Math.floor(r.mx)}c` : ""}${r.over ? " (books are past this: only if the app shows the max or less)" : ""}`),
+  const t = [`${p.event} — bet slip ($${U} a unit)`, ...R.map(r => `${r.name}: $${r.usd.toFixed(2).replace(/\.00$/, "")} (${r.f.stake}u) at ${odds(r.o)} / ${r.kc != null ? Math.round(r.kc) + "c on Kalshi" : r.c == null ? "-" : Math.round(r.c) + "c"}${r.n ? `, ${r.n} contracts` : ""}${r.mx != null ? `, don't pay over ${Math.floor(r.mx)}c` : ""}${r.over ? " (past the max now: only if the app shows the max or less)" : ""}`),
     `Max prices allow ${feeC()}c a contract in fees.`,
     `Total: $${R.filter(r => !r.over).reduce((a, r) => a + r.usd, 0).toFixed(2).replace(/\.00$/, "")}`].join("\n");
   const btn = document.querySelector("#betslip .bs-unit .pill");

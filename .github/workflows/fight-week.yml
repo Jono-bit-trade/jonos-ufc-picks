@@ -96,6 +96,7 @@ jobs:
         continue-on-error: true
         run: |
           python src/dk_splits.py
+          python src/kalshi.py || true
           python src/card_log.py
 
       - name: Grappling numbers (UFC.com athlete pages, 15 seconds apart)
@@ -160,7 +161,7 @@ jobs:
           sig() { python -c "import pandas as pd; c = pd.read_csv('data/espn_card.csv'); print(c.reindex(columns=['espn_fight','state','winner','method','end_round']).to_csv(index=False))" 2>/dev/null | md5sum; }
           rebuild() { python src/get_data.py --offline && python src/predict.py && python src/site_data.py || true; }
           refresh_lines() {   # same sources as a lines run
-            python src/espn.py || true; python src/get_odds.py || true; python src/dk_splits.py || true
+            python src/espn.py || true; python src/get_odds.py || true; python src/dk_splits.py || true; python src/kalshi.py || true
             rebuild; bash .github/save.sh "Update lines" || true; last_lines=$(date +%s)
           }
           end=$(( $(date +%s) + 300*60 )); n=0; last_lines=$(date +%s)
@@ -173,6 +174,7 @@ jobs:
               sleep 120
               before=$(sig); python src/espn.py || true; after=$(sig); n=$((n + 1))
               if [ "$before" != "$after" ] || [ $((n % 4)) -eq 0 ]; then
+                python src/kalshi.py || true     # prices for the fights still to come
                 rebuild; bash .github/save.sh "Update live" || true
               fi
             else
