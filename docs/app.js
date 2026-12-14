@@ -2140,22 +2140,37 @@ async function viewRankings(q) {
 
 // ---- most profitable fighters: 1u on the fighter in every UFC fight with a closing line ----
 async function profitTable(q) {
-  const P = await get("profit.json");
-  if (!P || !P.length) return `<div class="empty">Not available yet.</div>`;
-  const who = q && q.get("who") || "active", order = q && q.get("order") || "most", min = 5;
+  const basis = q && q.get("basis") || "all", who = q && q.get("who") || "active", order = q && q.get("order") || "most";
+  const [P, O, fx] = await Promise.all([get("profit.json"), get("profit_ours.json"), get("fighters/index.json")]);
+  const ix = {}; (fx || []).forEach(x => { ix[x.slug] = x; });
   const cut = new Date(Date.now() - 2 * 365 * 864e5).toISOString().slice(0, 10);
-  let L = P.filter(x => x.bets >= min && (who === "all" || (x.last_fight || "") >= cut));
-  L = order === "least" ? L.slice().sort((x, y) => x.units - y.units) : L;
+  const ours = basis === "ours", min = ours ? 2 : 5, src = ours ? O : P;
+  if (!src || !src.length) return `<div class="empty">Not available yet.</div>`;
+  const val = x => ours ? x.staked : x.units;
+  let L = src.map(x => ({...x, weight_class: x.weight_class || (ix[x.slug] || {}).weight_class, last_fight: x.last_fight || (ix[x.slug] || {}).last_fight}))
+    .filter(x => x.bets >= min && (who === "all" || (x.last_fight || "") >= cut));
+  L.sort((x, y) => order === "least" ? val(x) - val(y) : val(y) - val(x));
   L = L.slice(0, 50);
-  const link = (k, v, t) => { const u = new URLSearchParams({view: "profit", who, order}); u.set(k, v); return `<a href="#/rankings?${u}" class="${(k === "who" ? who : order) === v ? "on" : ""}">${t}</a>`; };
-  const odd = o => o > 0 ? "+" + o : String(o);
-  return `<p class="where">What you'd have made betting 1 unit on a fighter in every UFC fight they've had with a closing line, at that line, whether or not we picked them. Draws and no contests aren't counted. ${min}+ fights with a line. It's a look back, not a pick: past profit doesn't carry forward on its own, because the line adjusts.</p>
+  const link = (k, v, t) => { const u = new URLSearchParams({view: "profit", basis, who, order}); u.set(k, v);
+    return `<a href="#/rankings?${u}" class="${({basis, who, order})[k] === v ? "on" : ""}">${t}</a>`; };
+  const odd = o => o > 0 ? "+" + o : String(o), pct = v => (v > 0 ? "+" : "") + v.toFixed(0) + "%";
+  const note = ours
+    ? `How our picks on each fighter have done: every pick on the official record since 2020, live picks included, at our suggested stakes. ${min}+ picks on the fighter.`
+    : `What you'd have made betting 1 unit on a fighter in every UFC fight they've had with a closing line, at that line, whether or not we picked them. Draws and no contests aren't counted. ${min}+ fights with a line.`;
+  const head = ours
+    ? `<th class="n">Our picks</th><th class="n">Units</th><th class="n hide-sm">Per unit risked</th><th class="n hide-sm">At 1u flat</th>`
+    : `<th class="n">Record</th><th class="n">Units</th><th class="n hide-sm">Per bet</th><th class="n hide-sm">Underdog wins</th><th class="n hide-sm">Typical price</th>`;
+  const cells = x => ours
+    ? `<td class="n">${x.won}-${x.bets - x.won}</td><td class="n ${x.staked >= 0 ? "won" : "lost"}"><b>${units(x.staked)}</b></td>
+       <td class="n hide-sm ${x.staked >= 0 ? "won" : "lost"}">${x.risked ? pct(100 * x.staked / x.risked) : "–"}</td><td class="n hide-sm ${x.units >= 0 ? "won" : "lost"}">${units(x.units)}</td>`
+    : `<td class="n">${x.won}-${x.bets - x.won}</td><td class="n ${x.units >= 0 ? "won" : "lost"}"><b>${units(x.units)}</b></td>
+       <td class="n hide-sm ${x.roi >= 0 ? "won" : "lost"}">${pct(x.roi)}</td><td class="n hide-sm">${x.dog_wins}</td><td class="n hide-sm">${odd(x.avg_odds)}</td>`;
+  return `<div class="filters">${link("basis", "all", "Every fight")}${link("basis", "ours", "Our picks only")}</div>
+    <p class="where">${note} It's a look back, not a pick: past profit doesn't carry forward on its own, because the line adjusts.</p>
     <div class="filters">${link("who", "active", "Active (fought in last 2 years)")}${link("who", "all", "All-time")}<span class="fsep"></span>${link("order", "most", "Most profitable")}${link("order", "least", "Least profitable")}</div>
-    <div class="tablewrap"><table class="profit-t"><thead><tr><th class="n">#</th><th>Fighter</th><th class="hide-sm">Division</th><th class="n">Record</th><th class="n">Units</th><th class="n hide-sm">Per bet</th><th class="n hide-sm">Underdog wins</th><th class="n hide-sm">Typical price</th></tr></thead><tbody>
+    <div class="tablewrap"><table class="profit-t"><thead><tr><th class="n">#</th><th>Fighter</th><th class="hide-sm">Division</th>${head}</tr></thead><tbody>
     ${L.map((x, i) => `<tr><td class="n rk">${i + 1}</td><td><span class="rkname">${photo(x.espn_id, x.name, "sm")}${flagOf(x.slug)}${fighterLink(x.name, x.slug)}</span></td>
-      <td class="hide-sm">${esc(x.weight_class || "")}</td><td class="n">${x.won}-${x.bets - x.won}</td>
-      <td class="n ${x.units >= 0 ? "won" : "lost"}"><b>${units(x.units)}</b></td><td class="n hide-sm ${x.roi >= 0 ? "won" : "lost"}">${x.roi > 0 ? "+" : ""}${x.roi.toFixed(0)}%</td>
-      <td class="n hide-sm">${x.dog_wins}</td><td class="n hide-sm">${odd(x.avg_odds)}</td></tr>`).join("")}
+      <td class="hide-sm">${esc(x.weight_class || "")}</td>${cells(x)}</tr>`).join("")}
     </tbody></table></div>`;
 }
 

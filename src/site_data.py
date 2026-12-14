@@ -435,6 +435,7 @@ def main():
         .groupby("n")["date"].min().to_dict()
     fights["event_name"] = [e if isinstance(e, str) and e else ev_names.get(d, "") for e, d in zip(fights["event"], fights["date"])]
     moves = line_moves()
+    ours_by = {}   # fighter -> how our picks on them have done (the official record, since RECORD_FROM)
     for (date, ), card in fights.groupby(["date"], sort=False):
         name = next((n for n in card["event_name"] if n), "") or "UFC card"
         loc = next((l for l in card["location"] if isinstance(l, str) and l), "")
@@ -574,6 +575,16 @@ def main():
                                      "line": line_call(b.get("line_p_a"), b["winner"], b.get("odds_a"), b.get("odds_b"),
                                                        b["model_pick"]["side"] if b["model_pick"] else None)}
                                     for b in bouts if b["winner"] in ("a", "b")]
+        if date >= RECORD_FROM:
+            for b_ in bouts:
+                o_ = b_.get("our_pick")
+                if o_ and not o_.get("push") and b_.get("winner") in ("a", "b") and o_.get("side") in ("a", "b"):
+                    sd = o_["side"]
+                    x_ = ours_by.setdefault(b_[sd], {"name": b_[sd], "slug": b_.get(f"{sd}_slug"), "espn_id": b_.get(f"{sd}_id"),
+                                                     "bets": 0, "won": 0, "units": 0.0, "staked": 0.0, "risked": 0.0, "last_pick": None})
+                    x_["bets"] += 1; x_["won"] += int(bool(o_.get("right")))
+                    x_["units"] += o_.get("units") or 0; x_["staked"] += o_.get("staked_units") or 0; x_["risked"] += o_.get("stake") or 0
+                    x_["last_pick"] = max(x_["last_pick"] or "", date)
         rec["units"], rec["value_units"], rec["our_units"] = round(rec["units"], 2), round(rec["value_units"], 2), round(rec["our_units"], 2)
         rec["our_staked"] = round(rec["our_staked"], 2)
         main = f"{bouts[0]['a']} vs {bouts[0]['b']}"
@@ -589,6 +600,8 @@ def main():
     # every graded fight since the record starts, compact, for the Record page's timeframe filters
     from config import LEDGER_FROM
     rr = []
+    ob = [dict(x, units=round(x["units"], 2), staked=round(x["staked"], 2), risked=round(x["risked"], 2)) for x in ours_by.values()]
+    write("profit_ours.json", sorted(ob, key=lambda x: -x["staked"]))   # most profitable fighters to have picked
     for r in graded_rows:
         if r["date"] < RECORD_FROM or not r.get("pick"):
             continue
