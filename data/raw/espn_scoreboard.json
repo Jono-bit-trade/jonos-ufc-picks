@@ -478,168 +478,116 @@
  ],
  "season": {
   "type": 2,
-  "year": 2026
+  "year": 2027
  },
  "day": {
-  "date": "2026-12-12"
+  "date": "2027-01-16"
  },
  "events": [
   {
-   "id": "600061401",
-   "uid": "s:3301~l:3321~e:600061401",
-   "date": "2026-12-12T22:00Z",
-   "name": "UFC 335: Oliveira vs. Lopes",
-   "shortName": "UFC 335",
+   "id": "600062421",
+   "uid": "s:3301~l:3321~e:600062421",
+   "date": "2027-01-16T22:00Z",
+   "name": "UFC Fight Night: Rodriguez vs. Garcia",
+   "shortName": "UFC Fight Night",
    "season": {
-    "year": 2026,
+    "year": 2027,
     "type": 2,
     "slug": "regular-season"
    },
    "competitions": [
     {
-     "id": "401936140",
-     "uid": "s:3301~l:3321~e:600061401~c:401936140",
-     "date": "2026-12-12T22:00Z",
-     "endDate": "2026-12-12T22:00Z",
+     "id": "401936041",
+     "uid": "s:3301~l:3321~e:600062421~c:401936041",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
      "type": {
-      "id": "956",
-      "abbreviation": "Flyweight"
+      "id": "1006",
+      "abbreviation": "W Strawweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": true,
+     "playByPlayAvailable": false,
      "recent": false,
      "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
+      "id": "516",
+      "fullName": "American Airlines Center",
       "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
+       "city": "Dallas",
+       "state": "TX",
        "country": "USA"
       },
       "indoor": true
      },
      "competitors": [
       {
-       "id": "5310567",
-       "uid": "s:3301~a:5310567",
-       "type": "athlete",
-       "order": 1,
-       "winner": true,
-       "athlete": {
-        "fullName": "Roque Concei\u00e7\u00e3o",
-        "displayName": "Roque Concei\u00e7\u00e3o",
-        "shortName": "R. Concei\u00e7\u00e3o",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 88.0,
-         "displayValue": "88.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 30.0,
-           "displayValue": "30",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "13-3-0"
-        }
-       ]
-      },
-      {
-       "id": "5399264",
-       "uid": "s:3301~a:5399264",
+       "id": "3102702",
+       "uid": "s:3301~a:3102702",
        "type": "athlete",
        "order": 2,
        "winner": false,
        "athlete": {
-        "fullName": "Nilson Rojas",
-        "displayName": "Nilson Rojas",
-        "shortName": "N. Rojas",
+        "fullName": "Karolina Kowalkiewicz",
+        "displayName": "Karolina Kowalkiewicz",
+        "shortName": "K. Kowalkiewicz",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
-         "alt": "Chile",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
+         "alt": "Poland",
          "rel": [
           "country-flag"
          ]
         }
        },
-       "linescores": [
-        {
-         "value": 81.0,
-         "displayValue": "81.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          },
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          },
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "9-2-0"
+         "summary": "16-10-0"
+        }
+       ]
+      },
+      {
+       "id": "4348673",
+       "uid": "s:3301~a:4348673",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Sam Hughes",
+        "displayName": "Sam Hughes",
+        "shortName": "S. Hughes",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "11-7-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
       "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
      },
      "broadcasts": [
       {
@@ -649,84 +597,12 @@
        ]
       }
      ],
-     "details": [
-      {
-       "id": "27736",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27735",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27734",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27733",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27763",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27762",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27761",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27760",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27759",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27758",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      }
-     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T22:00Z",
+     "startDate": "2027-01-16T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -748,40 +624,66 @@
      "highlights": []
     },
     {
-     "id": "401938971",
-     "uid": "s:3301~l:3321~e:600061401~c:401938971",
-     "date": "2026-12-12T22:00Z",
-     "endDate": "2026-12-12T22:00Z",
+     "id": "401936040",
+     "uid": "s:3301~l:3321~e:600062421~c:401936040",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
      "type": {
-      "id": "1006",
-      "abbreviation": "W Strawweight"
+      "id": "982",
+      "abbreviation": "Heavyweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": true,
+     "playByPlayAvailable": false,
      "recent": false,
      "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
+      "id": "516",
+      "fullName": "American Airlines Center",
       "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
+       "city": "Dallas",
+       "state": "TX",
        "country": "USA"
       },
       "indoor": true
      },
      "competitors": [
       {
-       "id": "3115931",
-       "uid": "s:3301~a:3115931",
+       "id": "4588192",
+       "uid": "s:3301~a:4588192",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Gokhan Saricam",
+        "displayName": "Gokhan Saricam",
+        "shortName": "G. Saricam",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
+         "alt": "T\u00fcrkiye",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "12-2-0"
+        }
+       ]
+      },
+      {
+       "id": "5239615",
+       "uid": "s:3301~a:5239615",
        "type": "athlete",
        "order": 1,
-       "winner": true,
+       "winner": false,
        "athlete": {
-        "fullName": "Angela Hill",
-        "displayName": "Angela Hill",
-        "shortName": "A. Hill",
+        "fullName": "Steven Asplund",
+        "displayName": "Steven Asplund",
+        "shortName": "S. Asplund",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
          "alt": "USA",
@@ -790,83 +692,6 @@
          ]
         }
        },
-       "linescores": [
-        {
-         "value": 87.0,
-         "displayValue": "87.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "20-16-0"
-        }
-       ]
-      },
-      {
-       "id": "5157674",
-       "uid": "s:3301~a:5157674",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Shanelle Dyer",
-        "displayName": "Shanelle Dyer",
-        "shortName": "S. Dyer",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-         "alt": "England",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 84.0,
-         "displayValue": "84.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -878,19 +703,18 @@
       }
      ],
      "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
       "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
      },
      "broadcasts": [
       {
@@ -900,84 +724,12 @@
        ]
       }
      ],
-     "details": [
-      {
-       "id": "27776",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27775",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27774",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27773",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27772",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27771",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27770",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27749",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27748",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27747",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      }
-     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T22:00Z",
+     "startDate": "2027-01-16T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -999,73 +751,47 @@
      "highlights": []
     },
     {
-     "id": "401938970",
-     "uid": "s:3301~l:3321~e:600061401~c:401938970",
-     "date": "2026-12-12T22:00Z",
-     "endDate": "2026-12-12T22:00Z",
+     "id": "401936039",
+     "uid": "s:3301~l:3321~e:600062421~c:401936039",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
      "type": {
-      "id": "999",
-      "abbreviation": "Featherweight"
+      "id": "970",
+      "abbreviation": "Bantamweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": true,
+     "playByPlayAvailable": false,
      "recent": false,
      "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
+      "id": "516",
+      "fullName": "American Airlines Center",
       "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
+       "city": "Dallas",
+       "state": "TX",
        "country": "USA"
       },
       "indoor": true
      },
      "competitors": [
       {
-       "id": "5145575",
-       "uid": "s:3301~a:5145575",
+       "id": "5068617",
+       "uid": "s:3301~a:5068617",
        "type": "athlete",
        "order": 2,
-       "winner": true,
+       "winner": false,
        "athlete": {
-        "fullName": "John Yannis",
-        "displayName": "John Yannis",
-        "shortName": "J. Yannis",
+        "fullName": "Toshiomi Kazama",
+        "displayName": "Toshiomi Kazama",
+        "shortName": "T. Kazama",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
+         "alt": "Japan",
          "rel": [
           "country-flag"
          ]
         }
        },
-       "linescores": [
-        {
-         "value": 86.0,
-         "displayValue": "86.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
        "records": [
         {
          "name": "overall",
@@ -1076,15 +802,15 @@
        ]
       },
       {
-       "id": "5212854",
-       "uid": "s:3301~a:5212854",
+       "id": "5369414",
+       "uid": "s:3301~a:5369414",
        "type": "athlete",
        "order": 1,
        "winner": false,
        "athlete": {
-        "fullName": "Malcolm Wellmaker",
-        "displayName": "Malcolm Wellmaker",
-        "shortName": "M. Wellmaker",
+        "fullName": "John Garza",
+        "displayName": "John Garza",
+        "shortName": "J. Garza",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
          "alt": "USA",
@@ -1093,55 +819,29 @@
          ]
         }
        },
-       "linescores": [
-        {
-         "value": 85.0,
-         "displayValue": "85.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "10-4-0"
+         "summary": "6-2-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
       "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": true
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
      },
      "broadcasts": [
       {
@@ -1151,84 +851,12 @@
        ]
       }
      ],
-     "details": [
-      {
-       "id": "27767",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27766",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27765",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27764",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27791",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27790",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27789",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27788",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27787",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27786",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      }
-     ],
      "format": {
       "regulation": {
        "periods": 3
       }
      },
-     "startDate": "2026-12-12T22:00Z",
+     "startDate": "2027-01-16T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -1250,1808 +878,39 @@
      "highlights": []
     },
     {
-     "id": "401936998",
-     "uid": "s:3301~l:3321~e:600061401~c:401936998",
-     "date": "2026-12-12T22:00Z",
-     "endDate": "2026-12-12T22:00Z",
-     "type": {
-      "id": "1003",
-      "abbreviation": "W Bantamweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4916251",
-       "uid": "s:3301~a:4916251",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Jacqueline Cavalcanti",
-        "displayName": "Jacqueline Cavalcanti",
-        "shortName": "J. Cavalcanti",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-         "alt": "Portugal",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "10-3-0"
-        }
-       ]
-      },
-      {
-       "id": "4916259",
-       "uid": "s:3301~a:4916259",
-       "type": "athlete",
-       "order": 2,
-       "winner": true,
-       "athlete": {
-        "fullName": "Michelle Montague",
-        "displayName": "Michelle Montague",
-        "shortName": "M. Montague",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
-         "alt": "New Zealand",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "9-0-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 140.0,
-      "displayClock": "2:20",
-      "period": 2,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27817",
-       "type": {
-        "id": "21",
-        "text": "Unofficial Winner Kotko"
-       }
-      },
-      {
-       "id": "27816",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27815",
-       "type": {
-        "id": "20",
-        "text": "Unofficial Winner Submission"
-       }
-      },
-      {
-       "id": "27814",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27813",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27812",
-       "type": {
-        "id": "16",
-        "text": "Submission Attempt"
-       }
-      },
-      {
-       "id": "27811",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27810",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27769",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27768",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-12T22:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401930356",
-     "uid": "s:3301~l:3321~e:600061401~c:401930356",
-     "date": "2026-12-13T00:00Z",
-     "endDate": "2026-12-13T00:00Z",
-     "type": {
-      "id": "1002",
-      "abbreviation": "Catch Weight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "5122234",
-       "uid": "s:3301~a:5122234",
-       "type": "athlete",
-       "order": 2,
-       "winner": true,
-       "athlete": {
-        "fullName": "Junior Tafa",
-        "displayName": "Junior Tafa",
-        "shortName": "J. Tafa",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-         "alt": "Australia",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "8-6-0"
-        }
-       ]
-      },
-      {
-       "id": "5307124",
-       "uid": "s:3301~a:5307124",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Quentin Pasley",
-        "displayName": "Quentin Pasley",
-        "shortName": "Q. Pasley",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "4-1-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 234.0,
-      "displayClock": "3:54",
-      "period": 1,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27806",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27805",
-       "type": {
-        "id": "21",
-        "text": "Unofficial Winner Kotko"
-       }
-      },
-      {
-       "id": "27804",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27803",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27802",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27824",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27823",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27822",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27821",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27820",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T00:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401937588",
-     "uid": "s:3301~l:3321~e:600061401~c:401937588",
-     "date": "2026-12-13T00:00Z",
-     "endDate": "2026-12-13T00:00Z",
-     "type": {
-      "id": "970",
-      "abbreviation": "Bantamweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "3961293",
-       "uid": "s:3301~a:3961293",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Chris Gutierrez",
-        "displayName": "Chris Gutierrez",
-        "shortName": "C. Gutierrez",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "22-8-2"
-        }
-       ]
-      },
-      {
-       "id": "5001014",
-       "uid": "s:3301~a:5001014",
-       "type": "athlete",
-       "order": 2,
-       "winner": true,
-       "athlete": {
-        "fullName": "Cody Haddon",
-        "displayName": "Cody Haddon",
-        "shortName": "C. Haddon",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-         "alt": "Australia",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "10-1-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 96.0,
-      "displayClock": "1:36",
-      "period": 2,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27863",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27862",
-       "type": {
-        "id": "20",
-        "text": "Unofficial Winner Submission"
-       }
-      },
-      {
-       "id": "27861",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27860",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27859",
-       "type": {
-        "id": "16",
-        "text": "Submission Attempt"
-       }
-      },
-      {
-       "id": "27858",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27857",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27856",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27855",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27854",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T00:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401937587",
-     "uid": "s:3301~l:3321~e:600061401~c:401937587",
-     "date": "2026-12-13T00:00Z",
-     "endDate": "2026-12-13T00:00Z",
+     "id": "401936038",
+     "uid": "s:3301~l:3321~e:600062421~c:401936038",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
      "type": {
       "id": "986",
       "abbreviation": "Lightweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": true,
+     "playByPlayAvailable": false,
      "recent": false,
      "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
+      "id": "516",
+      "fullName": "American Airlines Center",
       "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
+       "city": "Dallas",
+       "state": "TX",
        "country": "USA"
       },
       "indoor": true
      },
      "competitors": [
       {
-       "id": "3163772",
-       "uid": "s:3301~a:3163772",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Chris Padilla",
-        "displayName": "Chris Padilla",
-        "shortName": "C. Padilla",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "18-6-1"
-        }
-       ]
-      },
-      {
-       "id": "4354421",
-       "uid": "s:3301~a:4354421",
+       "id": "5311034",
+       "uid": "s:3301~a:5311034",
        "type": "athlete",
        "order": 1,
        "winner": false,
        "athlete": {
-        "fullName": "Chase Hooper",
-        "displayName": "Chase Hooper",
-        "shortName": "C. Hooper",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "17-5-1"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 88.0,
-      "displayClock": "1:28",
-      "period": 2,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27873",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27872",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27871",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27870",
-       "type": {
-        "id": "8",
-        "text": "Pause Reason Low Blow"
-       }
-      },
-      {
-       "id": "27869",
-       "type": {
-        "id": "6",
-        "text": "Round Pause"
-       }
-      },
-      {
-       "id": "27868",
-       "type": {
-        "id": "11",
-        "text": "Round Unpause"
-       }
-      },
-      {
-       "id": "27867",
-       "type": {
-        "id": "8",
-        "text": "Pause Reason Low Blow"
-       }
-      },
-      {
-       "id": "27866",
-       "type": {
-        "id": "6",
-        "text": "Round Pause"
-       }
-      },
-      {
-       "id": "27865",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27864",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T00:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401936138",
-     "uid": "s:3301~l:3321~e:600061401~c:401936138",
-     "date": "2026-12-13T00:00Z",
-     "endDate": "2026-12-13T00:00Z",
-     "type": {
-      "id": "970",
-      "abbreviation": "Bantamweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4237015",
-       "uid": "s:3301~a:4237015",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "Kyler Phillips",
-        "displayName": "Kyler Phillips",
-        "shortName": "K. Phillips",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 83.0,
-         "displayValue": "83.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "12-6-0"
-        }
-       ]
-      },
-      {
-       "id": "4917037",
-       "uid": "s:3301~a:4917037",
-       "type": "athlete",
-       "order": 2,
-       "winner": true,
-       "athlete": {
-        "fullName": "Ethyn Ewing",
-        "displayName": "Ethyn Ewing",
-        "shortName": "E. Ewing",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 88.0,
-         "displayValue": "88.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 30.0,
-           "displayValue": "30",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "11-2-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27845",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27844",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27843",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27842",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27890",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27889",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27888",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27887",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27886",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27885",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T00:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401938150",
-     "uid": "s:3301~l:3321~e:600061401~c:401938150",
-     "date": "2026-12-13T02:00Z",
-     "endDate": "2026-12-13T02:00Z",
-     "type": {
-      "id": "990",
-      "abbreviation": "Light Heavyweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "5282842",
-       "uid": "s:3301~a:5282842",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Chris Ewert",
-        "displayName": "Chris Ewert",
-        "shortName": "C. Ewert",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
-         "alt": "Chile",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "9-3-0"
-        }
-       ]
-      },
-      {
-       "id": "5292022",
-       "uid": "s:3301~a:5292022",
-       "type": "athlete",
-       "order": 1,
-       "winner": true,
-       "athlete": {
-        "fullName": "Damian Pinas",
-        "displayName": "Damian Pinas",
-        "shortName": "D. Pinas",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/aru.png",
-         "alt": "Aruba",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "12-1-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 151.0,
-      "displayClock": "2:31",
-      "period": 1,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27910",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27849",
-       "type": {
-        "id": "21",
-        "text": "Unofficial Winner Kotko"
-       }
-      },
-      {
-       "id": "27848",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27847",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27846",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27896",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27895",
-       "type": {
-        "id": "4",
-        "text": "Staredown"
-       }
-      },
-      {
-       "id": "27894",
-       "type": {
-        "id": "3",
-        "text": "Tale of the tape"
-       }
-      },
-      {
-       "id": "27893",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      },
-      {
-       "id": "27892",
-       "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T02:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401938585",
-     "uid": "s:3301~l:3321~e:600061401~c:401938585",
-     "date": "2026-12-13T02:00Z",
-     "endDate": "2026-12-13T02:00Z",
-     "type": {
-      "id": "1002",
-      "abbreviation": "Catch Weight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "2502364",
-       "uid": "s:3301~a:2502364",
-       "type": "athlete",
-       "order": 1,
-       "winner": false,
-       "athlete": {
-        "fullName": "King Green",
-        "displayName": "King Green",
-        "shortName": "K. Green",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 81.0,
-         "displayValue": "81.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          },
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          },
-          {
-           "value": 27.0,
-           "displayValue": "27",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "36-19-1"
-        }
-       ]
-      },
-      {
-       "id": "3894823",
-       "uid": "s:3301~a:3894823",
-       "type": "athlete",
-       "order": 2,
-       "winner": true,
-       "athlete": {
-        "fullName": "Jared Gordon",
-        "displayName": "Jared Gordon",
-        "shortName": "J. Gordon",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 87.0,
-         "displayValue": "87.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "22-10-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27924",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27923",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27922",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27921",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27920",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27919",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27918",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27917",
-       "type": {
-        "id": "13",
-        "text": "Takedown"
-       }
-      },
-      {
-       "id": "27916",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27915",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T02:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401913651",
-     "uid": "s:3301~l:3321~e:600061401~c:401913651",
-     "date": "2026-12-13T02:00Z",
-     "endDate": "2026-12-13T02:00Z",
-     "type": {
-      "id": "956",
-      "abbreviation": "Flyweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "3027545",
-       "uid": "s:3301~a:3027545",
-       "type": "athlete",
-       "order": 1,
-       "winner": true,
-       "athlete": {
-        "fullName": "Brandon Moreno",
-        "displayName": "Brandon Moreno",
-        "shortName": "B. Moreno",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-         "alt": "Mexico",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 87.0,
-         "displayValue": "87.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          },
-          {
-           "value": 29.0,
-           "displayValue": "29",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "25-10-2"
-        }
-       ]
-      },
-      {
-       "id": "4375156",
-       "uid": "s:3301~a:4375156",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Charles Johnson",
-        "displayName": "Charles Johnson",
-        "shortName": "C. Johnson",
-        "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-         "alt": "USA",
-         "rel": [
-          "country-flag"
-         ]
-        }
-       },
-       "linescores": [
-        {
-         "value": 84.0,
-         "displayValue": "84.0",
-         "period": 0,
-         "linescores": [
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          },
-          {
-           "value": 28.0,
-           "displayValue": "28",
-           "period": 0
-          }
-         ]
-        }
-       ],
-       "statistics": [],
-       "records": [
-        {
-         "name": "overall",
-         "abbreviation": "TOT",
-         "type": "total",
-         "summary": "20-10-0"
-        }
-       ]
-      }
-     ],
-     "status": {
-      "clock": 300.0,
-      "displayClock": "5:00",
-      "period": 3,
-      "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
-     },
-     "broadcasts": [
-      {
-       "market": "national",
-       "names": [
-        "Paramount+"
-       ]
-      }
-     ],
-     "details": [
-      {
-       "id": "27965",
-       "type": {
-        "id": "22",
-        "text": "Unofficial Winner Decision"
-       }
-      },
-      {
-       "id": "27964",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27963",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27962",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27961",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27960",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27940",
-       "type": {
-        "id": "11",
-        "text": "Round Unpause"
-       }
-      },
-      {
-       "id": "27939",
-       "type": {
-        "id": "7",
-        "text": "Pause Reason Eye Poke"
-       }
-      },
-      {
-       "id": "27938",
-       "type": {
-        "id": "6",
-        "text": "Round Pause"
-       }
-      },
-      {
-       "id": "27937",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      }
-     ],
-     "format": {
-      "regulation": {
-       "periods": 3
-      }
-     },
-     "startDate": "2026-12-13T02:00Z",
-     "broadcast": "Paramount+",
-     "geoBroadcasts": [
-      {
-       "type": {
-        "id": "4",
-        "shortName": "Streaming"
-       },
-       "market": {
-        "id": "1",
-        "type": "National"
-       },
-       "media": {
-        "shortName": "Paramount+"
-       },
-       "lang": "en",
-       "region": "us"
-      }
-     ],
-     "highlights": []
-    },
-    {
-     "id": "401928327",
-     "uid": "s:3301~l:3321~e:600061401~c:401928327",
-     "date": "2026-12-13T02:00Z",
-     "endDate": "2026-12-13T02:00Z",
-     "type": {
-      "id": "982",
-      "abbreviation": "Heavyweight"
-     },
-     "timeValid": true,
-     "neutralSite": false,
-     "playByPlayAvailable": true,
-     "recent": false,
-     "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
-      "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
-       "country": "USA"
-      },
-      "indoor": true
-     },
-     "competitors": [
-      {
-       "id": "4217395",
-       "uid": "s:3301~a:4217395",
-       "type": "athlete",
-       "order": 2,
-       "winner": false,
-       "athlete": {
-        "fullName": "Sergei Pavlovich",
-        "displayName": "Sergei Pavlovich",
-        "shortName": "S. Pavlovich",
+        "fullName": "Magomed Zaynukov",
+        "displayName": "Magomed Zaynukov",
+        "shortName": "M. Zaynukov",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
          "alt": "Russia",
@@ -3060,59 +919,56 @@
          ]
         }
        },
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "21-4-0"
+         "summary": "9-0-0"
         }
        ]
       },
       {
-       "id": "4705658",
-       "uid": "s:3301~a:4705658",
+       "id": "5369736",
+       "uid": "s:3301~a:5369736",
        "type": "athlete",
-       "order": 1,
-       "winner": true,
+       "order": 2,
+       "winner": false,
        "athlete": {
-        "fullName": "Alex Pereira",
-        "displayName": "Alex Pereira",
-        "shortName": "A. Pereira",
+        "fullName": "Piero Guaylupo",
+        "displayName": "Piero Guaylupo",
+        "shortName": "P. Guaylupo",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+         "alt": "Peru",
          "rel": [
           "country-flag"
          ]
         }
        },
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "14-4-0"
+         "summary": "12-0-0"
         }
        ]
       }
      ],
      "status": {
-      "clock": 148.0,
-      "displayClock": "2:28",
-      "period": 2,
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
       "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
      },
      "broadcasts": [
       {
@@ -3122,84 +978,12 @@
        ]
       }
      ],
-     "details": [
-      {
-       "id": "27976",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27975",
-       "type": {
-        "id": "21",
-        "text": "Unofficial Winner Kotko"
-       }
-      },
-      {
-       "id": "27974",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27973",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27972",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27971",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27970",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27969",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27968",
-       "type": {
-        "id": "12",
-        "text": "Takedown Attempt"
-       }
-      },
-      {
-       "id": "27967",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      }
-     ],
      "format": {
       "regulation": {
-       "periods": 5
+       "periods": 3
       }
      },
-     "startDate": "2026-12-13T02:00Z",
+     "startDate": "2027-01-16T22:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -3221,40 +1005,39 @@
      "highlights": []
     },
     {
-     "id": "401913649",
-     "uid": "s:3301~l:3321~e:600061401~c:401913649",
-     "date": "2026-12-13T02:00Z",
-     "endDate": "2026-12-13T02:00Z",
+     "id": "401936037",
+     "uid": "s:3301~l:3321~e:600062421~c:401936037",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
      "type": {
       "id": "986",
       "abbreviation": "Lightweight"
      },
      "timeValid": true,
      "neutralSite": false,
-     "playByPlayAvailable": true,
+     "playByPlayAvailable": false,
      "recent": false,
      "venue": {
-      "id": "5060",
-      "fullName": "T-Mobile Arena",
+      "id": "516",
+      "fullName": "American Airlines Center",
       "address": {
-       "city": "Las Vegas",
-       "state": "NV",
-       "address1": "3780 South Las Vegas Boulevard",
+       "city": "Dallas",
+       "state": "TX",
        "country": "USA"
       },
       "indoor": true
      },
      "competitors": [
       {
-       "id": "2504169",
-       "uid": "s:3301~a:2504169",
+       "id": "3026133",
+       "uid": "s:3301~a:3026133",
        "type": "athlete",
        "order": 1,
        "winner": false,
        "athlete": {
-        "fullName": "Charles Oliveira",
-        "displayName": "Charles Oliveira",
-        "shortName": "C. Oliveira",
+        "fullName": "Diego Ferreira",
+        "displayName": "Diego Ferreira",
+        "shortName": "D. Ferreira",
         "flag": {
          "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
          "alt": "Brazil",
@@ -3263,59 +1046,56 @@
          ]
         }
        },
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "37-12-0"
+         "summary": "20-7-0"
         }
        ]
       },
       {
-       "id": "4881999",
-       "uid": "s:3301~a:4881999",
+       "id": "5157668",
+       "uid": "s:3301~a:5157668",
        "type": "athlete",
        "order": 2,
-       "winner": true,
+       "winner": false,
        "athlete": {
-        "fullName": "Diego Lopes",
-        "displayName": "Diego Lopes",
-        "shortName": "D. Lopes",
+        "fullName": "MarQuel Mederos",
+        "displayName": "MarQuel Mederos",
+        "shortName": "M. Mederos",
         "flag": {
-         "href": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-         "alt": "Brazil",
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
          "rel": [
           "country-flag"
          ]
         }
        },
-       "statistics": [],
        "records": [
         {
          "name": "overall",
          "abbreviation": "TOT",
          "type": "total",
-         "summary": "29-8-0"
+         "summary": "12-1-1"
         }
        ]
       }
      ],
      "status": {
-      "clock": 58.0,
-      "displayClock": "0:58",
-      "period": 1,
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
       "type": {
-       "id": "3",
-       "name": "STATUS_FINAL",
-       "state": "post",
-       "completed": true,
-       "description": "Final",
-       "detail": "Final",
-       "shortDetail": "Final"
-      },
-      "featured": false
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
      },
      "broadcasts": [
       {
@@ -3325,76 +1105,1020 @@
        ]
       }
      ],
-     "details": [
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-16T22:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
       {
-       "id": "27946",
-       "type": {
-        "id": "23",
-        "text": "Results"
-       }
-      },
-      {
-       "id": "27985",
-       "type": {
-        "id": "21",
-        "text": "Unofficial Winner Kotko"
-       }
-      },
-      {
-       "id": "27984",
-       "type": {
-        "id": "19",
-        "text": "Fight Over"
-       }
-      },
-      {
-       "id": "27983",
-       "type": {
-        "id": "18",
-        "text": "Round End"
-       }
-      },
-      {
-       "id": "27982",
-       "type": {
-        "id": "17",
-        "text": "Knockdown"
-       }
-      },
-      {
-       "id": "27981",
-       "type": {
-        "id": "5",
-        "text": "Round Start"
-       }
-      },
-      {
-       "id": "27980",
        "type": {
         "id": "4",
-        "text": "Staredown"
-       }
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401936036",
+     "uid": "s:3301~l:3321~e:600062421~c:401936036",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
+     "type": {
+      "id": "956",
+      "abbreviation": "Flyweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "5099732",
+       "uid": "s:3301~a:5099732",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Alden Coria",
+        "displayName": "Alden Coria",
+        "shortName": "A. Coria",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "13-4-0"
+        }
+       ]
       },
       {
-       "id": "27979",
+       "id": "5142304",
+       "uid": "s:3301~a:5142304",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Michael Aljarouj",
+        "displayName": "Michael Aljarouj",
+        "shortName": "M. Aljarouj",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+         "alt": "France",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "13-4-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-16T22:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
        "type": {
-        "id": "3",
-        "text": "Tale of the tape"
-       }
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401936035",
+     "uid": "s:3301~l:3321~e:600062421~c:401936035",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
+     "type": {
+      "id": "972",
+      "abbreviation": "Middleweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4375574",
+       "uid": "s:3301~a:4375574",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Gilbert Urbina",
+        "displayName": "Gilbert Urbina",
+        "shortName": "G. Urbina",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "8-5-0"
+        }
+       ]
       },
       {
-       "id": "27978",
+       "id": "4686237",
+       "uid": "s:3301~a:4686237",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Robert Valentin",
+        "displayName": "Robert Valentin",
+        "shortName": "R. Valentin",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+         "alt": "Switzerland",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "13-6-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-16T22:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
        "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401932035",
+     "uid": "s:3301~l:3321~e:600062421~c:401932035",
+     "date": "2027-01-16T22:00Z",
+     "endDate": "2027-01-16T22:00Z",
+     "type": {
+      "id": "982",
+      "abbreviation": "Heavyweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4245094",
+       "uid": "s:3301~a:4245094",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Kennedy Nzechukwu",
+        "displayName": "Kennedy Nzechukwu",
+        "shortName": "K. Nzechukwu",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/ngr.png",
+         "alt": "Nigeria",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "14-7-1"
+        }
+       ]
       },
       {
-       "id": "27977",
+       "id": "5293987",
+       "uid": "s:3301~a:5293987",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Elisha Ellison",
+        "displayName": "Elisha Ellison",
+        "shortName": "E. Ellison",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "5-3-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 5:00 PM EST",
+       "shortDetail": "1/16 - 5:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-16T22:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
        "type": {
-        "id": "2",
-        "text": "Walkout"
-       }
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401936034",
+     "uid": "s:3301~l:3321~e:600062421~c:401936034",
+     "date": "2027-01-17T01:00Z",
+     "endDate": "2027-01-17T01:00Z",
+     "type": {
+      "id": "982",
+      "abbreviation": "Heavyweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "3887606",
+       "uid": "s:3301~a:3887606",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Ryan Spann",
+        "displayName": "Ryan Spann",
+        "shortName": "R. Spann",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "24-12-0"
+        }
+       ]
+      },
+      {
+       "id": "5080572",
+       "uid": "s:3301~a:5080572",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Louie Sutherland",
+        "displayName": "Louie Sutherland",
+        "shortName": "L. Sutherland",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+         "alt": "England",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "11-6-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 8:00 PM EST",
+       "shortDetail": "1/16 - 8:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-17T01:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401934436",
+     "uid": "s:3301~l:3321~e:600062421~c:401934436",
+     "date": "2027-01-17T01:00Z",
+     "endDate": "2027-01-17T01:00Z",
+     "type": {
+      "id": "969",
+      "abbreviation": "Welterweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "2959422",
+       "uid": "s:3301~a:2959422",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Chidi Njokuani",
+        "displayName": "Chidi Njokuani",
+        "shortName": "C. Njokuani",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "26-12-0"
+        }
+       ]
+      },
+      {
+       "id": "4038116",
+       "uid": "s:3301~a:4038116",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Ignacio Bahamondes",
+        "displayName": "Ignacio Bahamondes",
+        "shortName": "I. Bahamondes",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+         "alt": "Chile",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "18-7-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 8:00 PM EST",
+       "shortDetail": "1/16 - 8:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-17T01:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401936033",
+     "uid": "s:3301~l:3321~e:600062421~c:401936033",
+     "date": "2027-01-17T01:00Z",
+     "endDate": "2027-01-17T01:00Z",
+     "type": {
+      "id": "969",
+      "abbreviation": "Welterweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "2984770",
+       "uid": "s:3301~a:2984770",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Chris Curtis",
+        "displayName": "Chris Curtis",
+        "shortName": "C. Curtis",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "32-13-0"
+        }
+       ]
+      },
+      {
+       "id": "3111997",
+       "uid": "s:3301~a:3111997",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Geoff Neal",
+        "displayName": "Geoff Neal",
+        "shortName": "G. Neal",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "16-8-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 8:00 PM EST",
+       "shortDetail": "1/16 - 8:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-17T01:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401934435",
+     "uid": "s:3301~l:3321~e:600062421~c:401934435",
+     "date": "2027-01-17T01:00Z",
+     "endDate": "2027-01-17T01:00Z",
+     "type": {
+      "id": "969",
+      "abbreviation": "Welterweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "4274796",
+       "uid": "s:3301~a:4274796",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Roberto Soldi\u0107",
+        "displayName": "Roberto Soldi\u0107",
+        "shortName": "R. Soldi\u0107",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png",
+         "alt": "Croatia",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "22-4-0"
+        }
+       ]
+      },
+      {
+       "id": "4426312",
+       "uid": "s:3301~a:4426312",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Daniel Rodriguez",
+        "displayName": "Daniel Rodriguez",
+        "shortName": "D. Rodriguez",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "20-6-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 8:00 PM EST",
+       "shortDetail": "1/16 - 8:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 3
+      }
+     },
+     "startDate": "2027-01-17T01:00Z",
+     "broadcast": "Paramount+",
+     "geoBroadcasts": [
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "1",
+        "type": "National"
+       },
+       "media": {
+        "shortName": "Paramount+"
+       },
+       "lang": "en",
+       "region": "us"
+      }
+     ],
+     "highlights": []
+    },
+    {
+     "id": "401932014",
+     "uid": "s:3301~l:3321~e:600062421~c:401932014",
+     "date": "2027-01-17T01:00Z",
+     "endDate": "2027-01-17T01:00Z",
+     "type": {
+      "id": "999",
+      "abbreviation": "Featherweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": false,
+     "recent": false,
+     "venue": {
+      "id": "516",
+      "fullName": "American Airlines Center",
+      "address": {
+       "city": "Dallas",
+       "state": "TX",
+       "country": "USA"
+      },
+      "indoor": true
+     },
+     "competitors": [
+      {
+       "id": "3023804",
+       "uid": "s:3301~a:3023804",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "fullName": "Steve Garcia",
+        "displayName": "Steve Garcia",
+        "shortName": "S. Garcia",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+         "alt": "USA",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "19-6-0"
+        }
+       ]
+      },
+      {
+       "id": "3155420",
+       "uid": "s:3301~a:3155420",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "fullName": "Yair Rodriguez",
+        "displayName": "Yair Rodriguez",
+        "shortName": "Y. Rodriguez",
+        "flag": {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
+         "alt": "Mexico",
+         "rel": [
+          "country-flag"
+         ]
+        }
+       },
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "21-5-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "-",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, January 16th at 8:00 PM EST",
+       "shortDetail": "1/16 - 8:00 PM EST"
+      }
+     },
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
       }
      ],
      "format": {
@@ -3402,7 +2126,7 @@
        "periods": 5
       }
      },
-     "startDate": "2026-12-13T02:00Z",
+     "startDate": "2027-01-17T01:00Z",
      "broadcast": "Paramount+",
      "geoBroadcasts": [
       {
@@ -3432,7 +2156,7 @@
       "desktop",
       "event"
      ],
-     "href": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
+     "href": "https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc",
      "text": "Gamecast",
      "shortText": "Gamecast",
      "isExternal": false,
@@ -3441,25 +2165,24 @@
    ],
    "venues": [
     {
-     "id": "5060",
-     "fullName": "T-Mobile Arena",
+     "id": "516",
+     "fullName": "American Airlines Center",
      "address": {
-      "city": "Las Vegas",
-      "state": "NV",
-      "address1": "3780 South Las Vegas Boulevard",
+      "city": "Dallas",
+      "state": "TX",
       "country": "USA"
      }
     }
    ],
    "status": {
     "type": {
-     "id": "3",
-     "name": "STATUS_FINAL",
-     "state": "post",
-     "completed": true,
-     "description": "Final",
-     "detail": "Final",
-     "shortDetail": "Final"
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Scheduled",
+     "shortDetail": "Scheduled"
     }
    }
   }
