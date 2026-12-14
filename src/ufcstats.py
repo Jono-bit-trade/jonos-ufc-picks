@@ -119,6 +119,12 @@ def main():
     t_end = time.time() + 60 * a.minutes
     ev = events()
     print(f"UFCStats: {len(ev)} completed events listed")
+    if a.sample and not ev:
+        r = S.get(f"{BASE}/statistics/events/completed?page=all", headers=HEAD, timeout=30)
+        print("status", r.status_code, "final url", r.url, "length", len(r.text))
+        print(r.text[:1500])
+        print("event links seen:", len(re.findall(r"event-details/", r.text)))
+        return
     if a.sample:
         url, name, d = ev[0]
         fl = fight_links(url) or []
