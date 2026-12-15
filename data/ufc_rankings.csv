@@ -42,13 +42,13 @@ Bantamweight,8,David Martinez,david-martinez,2026-12-15
 Bantamweight,9,Aiemann Zahabi,aiemann-zahabi,2026-12-15
 Bantamweight,10,Raul Rosas Jr.,raul-rosas-jr,2026-12-15
 Bantamweight,11,Marlon Vera,marlon-vera,2026-12-15
-Bantamweight,12,Marcus McGhee,marcus-mcghee,2026-12-15
 Bantamweight,12,Deiveson Figueiredo,deiveson-figueiredo,2026-12-15
+Bantamweight,12,Marcus McGhee,marcus-mcghee,2026-12-15
 Bantamweight,14,Raoni Barcelos,raoni-barcelos,2026-12-15
 Bantamweight,15,Bryce Mitchell,bryce-mitchell,2026-12-15
 Featherweight,0,Alexander Volkanovski,alexander-volkanovski,2026-12-15
-Featherweight,1,Movsar Evloev,movsar-evloev,2026-12-15
 Featherweight,1,Diego Lopes,diego-lopes,2026-12-15
+Featherweight,1,Movsar Evloev,movsar-evloev,2026-12-15
 Featherweight,3,Lerone Murphy,lerone-murphy,2026-12-15
 Featherweight,4,Jean Silva,jean-silva,2026-12-15
 Featherweight,5,Kevin Vallejos,kevin-vallejos,2026-12-15
@@ -191,8 +191,8 @@ Women's Flyweight,14,Regina Tarin,regina-malpica-rivera,2026-12-15
 Women's Flyweight,15,Gabriella Fernandes,gabriella-fernandes,2026-12-15
 Women's Bantamweight,0,Kayla Harrison,kayla-harrison,2026-12-15
 Women's Bantamweight,1,Amanda Nunes,amanda-nunes,2026-12-15
-Women's Bantamweight,2,Julianna Peña,julianna-pena,2026-12-15
 Women's Bantamweight,2,Joselyne Edwards,joselyne-edwards,2026-12-15
+Women's Bantamweight,2,Julianna Peña,julianna-pena,2026-12-15
 Women's Bantamweight,4,Ailin Perez,ailin-perez,2026-12-15
 Women's Bantamweight,5,Luana Santos,luana-santos,2026-12-15
 Women's Bantamweight,6,Yana Santos,yana-santos,2026-12-15
@@ -209,8 +209,7 @@ Flyweight,2,Alexandre Pantoja,alexandre-pantoja,2026-12-15
 Flyweight,5,Lone’er Kavanagh,loneer-kavanagh,2026-12-15
 Flyweight,6,Kyoji Horiguchi,kyoji-horiguchi,2026-12-15
 Flyweight,7,Amir Albazi,amir-albazi,2026-12-15
-Flyweight,8,Asu Almabayev,asu-almabayev,2026-12-15
-Flyweight,9,Brandon Moreno,brandon-moreno,2026-12-15
+Flyweight,9,Asu Almabayev,asu-almabayev,2026-12-15
 Flyweight,11,Sumudaerji,su-mudaerji,2026-12-15
 Flyweight,12,Mitch Raposo,mitch-raposo,2026-12-15
 Flyweight,13,Imanol Rodriguez,imanol-rodriguez,2026-12-15
@@ -240,16 +239,18 @@ Featherweight,12,Steve Garcia,steve-garcia,2026-12-15
 Featherweight,13,Jamall Emmers,jamall-emmers,2026-12-15
 Featherweight,14,Patricio Pitbull,patricio-freire,2026-12-15
 Featherweight,15,Nathaniel Wood,nathaniel-wood,2026-12-15
-Lightweight,6,Quillan Salkilld,quillan-salkilld,2026-12-15
-Lightweight,7,Tom Nolan,tom-nolan,2026-12-15
-Lightweight,8,Benoît Saint Denis,benoit-saint-denis,2026-12-15
-Lightweight,9,Mateusz Gamrot,mateusz-gamrot,2026-12-15
-Lightweight,10,Mauricio Ruffy,mauricio-ruffy,2026-12-15
-Lightweight,11,Grant Dawson,grant-dawson,2026-12-15
-Lightweight,12,Tofiq Musayev,tofiq-musayev,2026-12-15
-Lightweight,13,Rafael Fiziev,rafael-fiziev,2026-12-15
-Lightweight,14,Renato Moicano,renato-moicano,2026-12-15
-Lightweight,15,Esteban Ribovics,esteban-ribovics,2026-12-15
+Lightweight,1,Diego Lopes,diego-lopes,2026-12-15
+Lightweight,2,Ilia Topuria,ilia-topuria,2026-12-15
+Lightweight,3,Arman Tsarukyan,arman-tsarukyan,2026-12-15
+Lightweight,5,Charles Oliveira,charles-oliveira,2026-12-15
+Lightweight,6,Paddy Pimblett,paddy-pimblett,2026-12-15
+Lightweight,8,Tom Nolan,tom-nolan,2026-12-15
+Lightweight,9,Benoît Saint Denis,benoit-saint-denis,2026-12-15
+Lightweight,11,Mauricio Ruffy,mauricio-ruffy,2026-12-15
+Lightweight,12,Grant Dawson,grant-dawson,2026-12-15
+Lightweight,13,Tofiq Musayev,tofiq-musayev,2026-12-15
+Lightweight,14,Rafael Fiziev,rafael-fiziev,2026-12-15
+Lightweight,15,Renato Moicano,renato-moicano,2026-12-15
 Welterweight,1,Carlos Prates,carlos-prates,2026-12-15
 Welterweight,2,Ian Machado Garry,ian-machado-garry,2026-12-15
 Welterweight,5,Sean Brady,sean-brady,2026-12-15
@@ -280,7 +281,8 @@ Light Heavyweight,12,Muhammad Saidov,muhammad-said,2026-12-15
 Light Heavyweight,13,Abdul Rakhman Yakhyaev,abdulrakhman-yakhyaev,2026-12-15
 Light Heavyweight,14,Azamat Murzakanov,azamat-murzakanov,2026-12-15
 Light Heavyweight,15,Modestas Bukauskas,modestas-bukauskas,2026-12-15
-Heavyweight,3,Alex Pereira,alex-pereira,2026-12-15
+Heavyweight,2,Alex Pereira,alex-pereira,2026-12-15
+Heavyweight,3,Alexander Volkov,alexander-volkov,2026-12-15
 Heavyweight,4,Sergei Pavlovich,sergei-pavlovich,2026-12-15
 Heavyweight,5,Josh Hokit,josh-hokit,2026-12-15
 Heavyweight,6,Rizvan Kuniev,rizvan-kuniev,2026-12-15
@@ -316,12 +318,13 @@ Women's Flyweight,15,Carli Judice,carli-judice,2026-12-15
 Women's Bantamweight,1,Joselyne Edwards,joselyne-edwards,2026-12-15
 Women's Bantamweight,2,Ailin Perez,ailin-perez,2026-12-15
 Women's Bantamweight,3,Luana Santos,luana-santos,2026-12-15
-Women's Bantamweight,4,Julianna Peña,julianna-pena,2026-12-15
-Women's Bantamweight,5,Bia Mesquita,bia-mesquita,2026-12-15
-Women's Bantamweight,6,Jacqueline Cavalcanti,jacqueline-cavalcanti,2026-12-15
-Women's Bantamweight,7,Michelle Montague,michelle-montague,2026-12-15
-Women's Bantamweight,8,Yana Santos,yana-santos,2026-12-15
-Women's Bantamweight,9,Chelsea Chandler,chelsea-chandler,2026-12-15
+Women's Bantamweight,4,Michelle Montague,michelle-montague,2026-12-15
+Women's Bantamweight,5,Julianna Peña,julianna-pena,2026-12-15
+Women's Bantamweight,6,Bia Mesquita,bia-mesquita,2026-12-15
+Women's Bantamweight,7,Yana Santos,yana-santos,2026-12-15
+Women's Bantamweight,8,Chelsea Chandler,chelsea-chandler,2026-12-15
+Women's Bantamweight,9,Karol Rosa,karol-rosa,2026-12-15
+Women's Bantamweight,10,Jacqueline Cavalcanti,jacqueline-cavalcanti,2026-12-15
 Women's Bantamweight,11,Alice Pereira,alice-pereira,2026-12-15
 Women's Bantamweight,13,Melissa Croden,melissa-croden,2026-12-15
 Women's Bantamweight,14,Nina Milošević,nina-milosevic,2026-12-15
