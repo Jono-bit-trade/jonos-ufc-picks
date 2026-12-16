@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:48Z",
+ "updated": "2026-12-16T00:16Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -236,7 +236,7 @@
   {
    "fighter": "Quillan Salkilld",
    "rating": 1812,
-   "rd": 125,
+   "rd": 126,
    "last_fight": "2026-08-08",
    "division": "Lightweight",
    "record": "6-0"
@@ -949,7 +949,7 @@
     {
      "fighter": "Quillan Salkilld",
      "rating": 1812,
-     "rd": 125,
+     "rd": 126,
      "last_fight": "2026-08-08",
      "division": "Lightweight",
      "record": "6-0"
