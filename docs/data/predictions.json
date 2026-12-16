@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:59Z",
+ "updated": "2026-12-16T18:06Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -93,6 +93,11 @@
     },
     {
      "t": "2026-12-16T08:59Z",
+     "a": -105.0,
+     "b": -115.0
+    },
+    {
+     "t": "2026-12-16T18:06Z",
      "a": -105.0,
      "b": -115.0
     }

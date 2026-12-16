@@ -50,9 +50,9 @@
   {
    "features": "all",
    "learner": "boost",
-   "log_loss": 0.6584,
-   "brier": 0.233,
-   "accuracy": 0.6106
+   "log_loss": 0.6582,
+   "brier": 0.2329,
+   "accuracy": 0.6132
   },
   {
    "features": "all",
