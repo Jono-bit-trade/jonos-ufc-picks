@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:57Z",
+ "updated": "2026-12-17T23:02Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -53,16 +53,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.527,
-   "p_a": 0.45,
+   "p_a": 0.438,
    "model_pick": "Steve Garcia",
    "tier": "Low",
-   "fair_odds_a": 122,
-   "fair_odds_b": -122,
-   "market_p_a": 0.468,
-   "odds_a": 105.0,
-   "odds_b": -125.0,
-   "best_a": 105.0,
-   "best_b": -125.0,
+   "fair_odds_a": 128,
+   "fair_odds_b": -128,
+   "market_p_a": 0.449,
+   "odds_a": 114.0,
+   "odds_b": -135.0,
+   "best_a": 114.0,
+   "best_b": -135.0,
    "open_a": -115.0,
    "open_b": -105.0,
    "books": 1.0,
@@ -71,8 +71,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 105.0,
-     "b": -125.0
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "line_history": [
@@ -125,9 +125,14 @@
      "t": "2026-12-17T18:57Z",
      "a": 105.0,
      "b": -125.0
+    },
+    {
+     "t": "2026-12-17T23:02Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
-   "edge_a": -0.017,
+   "edge_a": -0.01,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -137,20 +142,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.353,
-    "KO": 0.476,
-    "SUB": 0.171
+    "DEC": 0.351,
+    "KO": 0.479,
+    "SUB": 0.169
    },
    "how": {
     "a": {
-     "DEC": 0.183,
-     "KO": 0.152,
-     "SUB": 0.115
+     "DEC": 0.178,
+     "KO": 0.148,
+     "SUB": 0.112
     },
     "b": {
-     "DEC": 0.169,
-     "KO": 0.325,
-     "SUB": 0.056
+     "DEC": 0.173,
+     "KO": 0.332,
+     "SUB": 0.057
     }
    }
   },

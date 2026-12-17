@@ -6,11 +6,11 @@
   "name": "DraftKings",
   "priority": 1
  },
- "details": "S. Garcia -125",
+ "details": "S. Garcia -135",
  "awayAthleteOdds": {
   "favorite": true,
   "underdog": false,
-  "moneyLine": -125,
+  "moneyLine": -135,
   "open": {
    "favorite": false,
    "moneyLine": {
@@ -24,12 +24,12 @@
   },
   "current": {
    "moneyLine": {
-    "value": 1.8,
-    "displayValue": "4/5",
-    "alternateDisplayValue": "-125",
-    "decimal": 1.8,
-    "fraction": "4/5",
-    "american": "-125"
+    "value": 1.74,
+    "displayValue": "20/27",
+    "alternateDisplayValue": "-135",
+    "decimal": 1.74,
+    "fraction": "20/27",
+    "american": "-135"
    }
   },
   "athlete": {
@@ -39,7 +39,7 @@
  "homeAthleteOdds": {
   "favorite": false,
   "underdog": true,
-  "moneyLine": 105,
+  "moneyLine": 114,
   "open": {
    "favorite": false,
    "moneyLine": {
@@ -53,12 +53,12 @@
   },
   "current": {
    "moneyLine": {
-    "value": 2.05,
-    "displayValue": "21/20",
-    "alternateDisplayValue": "+105",
-    "decimal": 2.05,
-    "fraction": "21/20",
-    "american": "+105"
+    "value": 2.14,
+    "displayValue": "57/50",
+    "alternateDisplayValue": "+114",
+    "decimal": 2.14,
+    "fraction": "57/50",
+    "american": "+114"
    }
   },
   "athlete": {
