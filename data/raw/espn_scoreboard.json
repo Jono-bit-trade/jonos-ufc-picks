@@ -106,6 +106,14 @@
      }
     },
     {
+     "label": "UFC Fight Night: London",
+     "startDate": "2027-03-20T20:00Z",
+     "endDate": "2027-03-21T06:59Z",
+     "event": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/mma/leagues/ufc/events/600063764?lang=en&region=us"
+     }
+    },
+    {
      "label": "UFC Fight Night: Japan",
      "startDate": "2027-03-27T15:00Z",
      "endDate": "2027-03-28T06:59Z",
