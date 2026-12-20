@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:16Z",
+ "updated": "2026-12-20T22:46Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -45,7 +45,7 @@
     "high_b": 0,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -81,7 +81,7 @@
     "handle_b": 0.14,
     "bets_a": 0.2,
     "bets_b": 0.8,
-    "at": "2026-12-20T18:15Z"
+    "at": "2026-12-20T22:46Z"
    },
    "why": [],
    "weight_class": "Featherweight",
@@ -253,6 +253,11 @@
      "t": "2026-12-20T18:16Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-20T22:46Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "edge_a": -0.01,
@@ -298,7 +303,7 @@
     "high_b": 2,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -403,7 +408,7 @@
     "high_b": 0,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -507,7 +512,7 @@
     "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -612,7 +617,7 @@
     "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -717,7 +722,7 @@
     "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -823,7 +828,7 @@
     "high_b": 0,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -927,7 +932,7 @@
     "high_a": 1,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -1033,7 +1038,7 @@
     "high_b": 0,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -1137,7 +1142,7 @@
     "high_a": 1,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -1242,7 +1247,7 @@
     "high_a": 2,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -1347,7 +1352,7 @@
     "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {
@@ -1452,7 +1457,7 @@
     "high_a": 1,
     "high_b": 0,
     "url": null,
-    "win_a": 0,
+    "win_a": 1,
     "win_b": 0,
     "analysts": [
      {

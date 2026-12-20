@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:16Z",
+ "updated": "2026-12-20T22:46Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -81,7 +81,7 @@
     "handle_b": 0.14,
     "bets_a": 0.2,
     "bets_b": 0.8,
-    "at": "2026-12-20T18:15Z"
+    "at": "2026-12-20T22:46Z"
    },
    "weight_class": "Featherweight",
    "rounds": 5,
@@ -244,6 +244,11 @@
     },
     {
      "t": "2026-12-20T18:16Z",
+     "a": 114.0,
+     "b": -135.0
+    },
+    {
+     "t": "2026-12-20T22:46Z",
      "a": 114.0,
      "b": -135.0
     }
