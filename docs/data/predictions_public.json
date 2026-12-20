@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:26Z",
+ "updated": "2026-12-20T18:16Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -40,13 +40,31 @@
    "record_b": "19-6-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 1,
+    "picks_b": 3,
     "high_a": 0,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Low",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -59,11 +77,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.0,
-    "handle_b": 1.0,
-    "bets_a": 0.0,
-    "bets_b": 1.0,
-    "at": "2026-12-19T22:31Z"
+    "handle_a": 0.86,
+    "handle_b": 0.14,
+    "bets_a": 0.2,
+    "bets_b": 0.8,
+    "at": "2026-12-20T18:15Z"
    },
    "weight_class": "Featherweight",
    "rounds": 5,
@@ -223,6 +241,11 @@
      "t": "2026-12-20T10:26Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-20T18:16Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "locked": false,
@@ -244,13 +267,31 @@
    "record_b": "22-4-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 1,
+    "picks_b": 3,
     "high_a": 0,
-    "high_b": 0,
+    "high_b": 2,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -305,7 +346,7 @@
    "record_b": "32-13-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 1,
+    "picks_b": 3,
     "high_a": 0,
     "high_b": 0,
     "url": null,
@@ -313,12 +354,30 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
       "name": "We Want Picks",
       "side": "b",
       "conf": "Med",
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
@@ -365,14 +424,32 @@
    "record_a": "26-12-0",
    "record_b": "18-7-0",
    "experts": {
-    "picks_a": 0,
-    "picks_b": 1,
+    "picks_a": 1,
+    "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -426,7 +503,7 @@
    "record_a": "24-12-0",
    "record_b": "11-6-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
     "high_a": 0,
     "high_b": 0,
@@ -434,6 +511,24 @@
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "a",
@@ -487,7 +582,7 @@
    "record_a": "14-7-1",
    "record_b": "5-3-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
     "high_a": 0,
     "high_b": 0,
@@ -495,6 +590,24 @@
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "a",
@@ -549,13 +662,31 @@
    "record_b": "13-6-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 1,
+    "picks_b": 3,
     "high_a": 0,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Low",
+      "method": "Submission",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": "Submission",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -609,14 +740,32 @@
    "record_a": "13-4-0",
    "record_b": "13-4-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
-    "high_a": 0,
+    "high_a": 1,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "High",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "a",
@@ -671,13 +820,31 @@
    "record_b": "12-1-1",
    "experts": {
     "picks_a": 0,
-    "picks_b": 1,
+    "picks_b": 3,
     "high_a": 0,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -731,7 +898,7 @@
    "record_a": "9-0-0",
    "record_b": "12-0-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
     "high_a": 1,
     "high_b": 0,
@@ -740,12 +907,30 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
       "name": "We Want Picks",
       "side": "a",
       "conf": "High",
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
@@ -792,14 +977,32 @@
    "record_a": "6-2-0",
    "record_b": "11-5-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
-    "high_a": 0,
+    "high_a": 2,
     "high_b": 0,
     "url": null,
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "a",
@@ -853,7 +1056,7 @@
    "record_a": "8-2-0",
    "record_b": "12-2-0",
    "experts": {
-    "picks_a": 0,
+    "picks_a": 2,
     "picks_b": 1,
     "high_a": 0,
     "high_b": 0,
@@ -861,6 +1064,24 @@
     "win_a": 0,
     "win_b": 0,
     "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
      {
       "name": "We Want Picks",
       "side": "b",
@@ -914,7 +1135,7 @@
    "record_a": "11-7-0",
    "record_b": "16-10-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 3,
     "picks_b": 0,
     "high_a": 1,
     "high_b": 0,
@@ -923,12 +1144,30 @@
     "win_b": 0,
     "analysts": [
      {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": false
+     },
+     {
       "name": "We Want Picks",
       "side": "a",
       "conf": "High",
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
