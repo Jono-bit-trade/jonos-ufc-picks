@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:49Z",
+ "updated": "2026-12-20T04:44Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -364,7 +364,7 @@
   {
    "fighter": "Sean Strickland",
    "rating": 1791,
-   "rd": 89,
+   "rd": 90,
    "last_fight": "2026-05-09",
    "division": "Middleweight",
    "record": "18-7"
@@ -715,7 +715,7 @@
     {
      "fighter": "Sean Strickland",
      "rating": 1791,
-     "rd": 89,
+     "rd": 90,
      "last_fight": "2026-05-09",
      "division": "Middleweight",
      "record": "18-7"
