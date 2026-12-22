@@ -57,9 +57,9 @@
   {
    "features": "all",
    "learner": "blend",
-   "log_loss": 0.6513,
-   "brier": 0.2297,
-   "accuracy": 0.6202
+   "log_loss": 0.6514,
+   "brier": 0.2298,
+   "accuracy": 0.6206
   }
  ],
  "stage2": [
