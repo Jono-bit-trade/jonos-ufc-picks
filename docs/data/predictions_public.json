@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:01Z",
+ "updated": "2026-12-23T19:54Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -39,7 +39,7 @@
    "record_a": "21-5-0",
    "record_b": "19-6-0",
    "experts": {
-    "picks_a": 0,
+    "picks_a": 1,
     "picks_b": 3,
     "high_a": 0,
     "high_b": 0,
@@ -54,6 +54,15 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -77,11 +86,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.77,
-    "handle_b": 0.23,
-    "bets_a": 0.31,
-    "bets_b": 0.69,
-    "at": "2026-12-22T23:57Z"
+    "handle_a": 0.9,
+    "handle_b": 0.1,
+    "bets_a": 0.4,
+    "bets_b": 0.6,
+    "at": "2026-12-23T19:54Z"
    },
    "weight_class": "Featherweight",
    "rounds": 5,
@@ -296,6 +305,11 @@
      "t": "2026-12-23T15:01Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-23T19:54Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "locked": false,
@@ -317,9 +331,9 @@
    "record_b": "22-4-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 3,
+    "picks_b": 4,
     "high_a": 0,
-    "high_b": 2,
+    "high_b": 3,
     "url": null,
     "win_a": 0,
     "win_b": 0,
@@ -331,6 +345,15 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -396,7 +419,7 @@
    "record_b": "32-13-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 3,
+    "picks_b": 4,
     "high_a": 0,
     "high_b": 0,
     "url": null,
@@ -410,6 +433,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -474,7 +506,7 @@
    "record_a": "26-12-0",
    "record_b": "18-7-0",
    "experts": {
-    "picks_a": 1,
+    "picks_a": 2,
     "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
@@ -498,6 +530,15 @@
       "method": "Decision",
       "record": "227-129",
       "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -553,9 +594,9 @@
    "record_a": "24-12-0",
    "record_b": "11-6-0",
    "experts": {
-    "picks_a": 3,
+    "picks_a": 4,
     "picks_b": 0,
-    "high_a": 0,
+    "high_a": 1,
     "high_b": 0,
     "url": null,
     "win_a": 0,
@@ -568,6 +609,15 @@
       "method": "Submission",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "High",
+      "method": "Submission",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -632,7 +682,7 @@
    "record_a": "14-7-1",
    "record_b": "5-3-0",
    "experts": {
-    "picks_a": 3,
+    "picks_a": 4,
     "picks_b": 0,
     "high_a": 0,
     "high_b": 0,
@@ -647,6 +697,15 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -712,9 +771,9 @@
    "record_b": "13-6-0",
    "experts": {
     "picks_a": 0,
-    "picks_b": 3,
+    "picks_b": 4,
     "high_a": 0,
-    "high_b": 0,
+    "high_b": 1,
     "url": null,
     "win_a": 0,
     "win_b": 0,
@@ -726,6 +785,15 @@
       "method": "Submission",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "High",
+      "method": "Submission",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -790,7 +858,7 @@
    "record_a": "13-4-0",
    "record_b": "13-4-0",
    "experts": {
-    "picks_a": 3,
+    "picks_a": 4,
     "picks_b": 0,
     "high_a": 1,
     "high_b": 0,
@@ -805,6 +873,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -870,9 +947,9 @@
    "record_b": "12-1-1",
    "experts": {
     "picks_a": 0,
-    "picks_b": 3,
+    "picks_b": 4,
     "high_a": 0,
-    "high_b": 0,
+    "high_b": 1,
     "url": null,
     "win_a": 0,
     "win_b": 0,
@@ -884,6 +961,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "High",
+      "method": null,
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -949,7 +1035,7 @@
    "record_b": "12-0-0",
    "experts": {
     "picks_a": 3,
-    "picks_b": 0,
+    "picks_b": 1,
     "high_a": 1,
     "high_b": 0,
     "url": null,
@@ -972,6 +1058,15 @@
       "method": null,
       "record": "222-134",
       "units": -12.13,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -1027,9 +1122,9 @@
    "record_a": "6-2-0",
    "record_b": "11-5-0",
    "experts": {
-    "picks_a": 3,
+    "picks_a": 4,
     "picks_b": 0,
-    "high_a": 2,
+    "high_a": 3,
     "high_b": 0,
     "url": null,
     "win_a": 0,
@@ -1042,6 +1137,15 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -1107,7 +1211,7 @@
    "record_b": "12-2-0",
    "experts": {
     "picks_a": 2,
-    "picks_b": 1,
+    "picks_b": 2,
     "high_a": 0,
     "high_b": 0,
     "url": null,
@@ -1121,6 +1225,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "b",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
@@ -1185,9 +1298,9 @@
    "record_a": "11-7-0",
    "record_b": "16-10-0",
    "experts": {
-    "picks_a": 3,
+    "picks_a": 4,
     "picks_b": 0,
-    "high_a": 1,
+    "high_a": 2,
     "high_b": 0,
     "url": null,
     "win_a": 0,
@@ -1200,6 +1313,15 @@
       "method": "Decision",
       "record": "224-121",
       "units": 3.8,
+      "winning": false
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "High",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
       "winning": false
      },
      {
