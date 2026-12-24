@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:51Z",
+ "updated": "2026-12-24T03:14Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -628,14 +628,6 @@
      "record": "4-0"
     },
     {
-     "fighter": "Jamahal Hill",
-     "rating": 1680,
-     "rd": 109,
-     "last_fight": "2025-06-21",
-     "division": "Light Heavyweight",
-     "record": "7-4"
-    },
-    {
      "fighter": "Volkan Oezdemir",
      "rating": 1680,
      "rd": 101,
@@ -650,6 +642,14 @@
      "last_fight": "2026-07-25",
      "division": "Light Heavyweight",
      "record": "4-2"
+    },
+    {
+     "fighter": "Roman Dolidze",
+     "rating": 1662,
+     "rd": 97,
+     "last_fight": "2026-08-22",
+     "division": "Light Heavyweight",
+     "record": "9-6"
     }
    ]
   },
@@ -739,7 +739,7 @@
     {
      "fighter": "Michael Page",
      "rating": 1768,
-     "rd": 128,
+     "rd": 129,
      "last_fight": "2026-09-05",
      "division": "Middleweight",
      "record": "5-1"
@@ -1558,7 +1558,7 @@
     {
      "fighter": "Erin Blanchfield",
      "rating": 1768,
-     "rd": 110,
+     "rd": 111,
      "last_fight": "2026-10-17",
      "division": "Women's Flyweight",
      "record": "8-2"
@@ -1598,7 +1598,7 @@
     {
      "fighter": "Maycee Barber",
      "rating": 1697,
-     "rd": 105,
+     "rd": 106,
      "last_fight": "2026-03-28",
      "division": "Women's Flyweight",
      "record": "10-3"
