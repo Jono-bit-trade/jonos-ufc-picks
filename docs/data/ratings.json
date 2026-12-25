@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:45Z",
+ "updated": "2026-12-25T03:12Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -1114,7 +1114,7 @@
     {
      "fighter": "Marcus McGhee",
      "rating": 1718,
-     "rd": 127,
+     "rd": 128,
      "last_fight": "2026-10-03",
      "division": "Featherweight",
      "record": "6-1"
@@ -1763,7 +1763,7 @@
     {
      "fighter": "Tabatha Ricci",
      "rating": 1618,
-     "rd": 103,
+     "rd": 104,
      "last_fight": "2026-07-18",
      "division": "Women's Strawweight",
      "record": "7-5"
