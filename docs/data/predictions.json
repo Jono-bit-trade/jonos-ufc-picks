@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:51Z",
+ "updated": "2026-12-25T23:33Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -14,7 +14,7 @@
   {
    "segment": "Prelims",
    "start": "2027-01-16T22:00Z",
-   "bouts": 8,
+   "bouts": 7,
    "tv": [
     "Paramount+"
    ]
@@ -22,7 +22,7 @@
   {
    "segment": "Main card",
    "start": "2027-01-17T01:00Z",
-   "bouts": 5,
+   "bouts": 6,
    "tv": [
     "Paramount+"
    ]
@@ -86,11 +86,11 @@
     ]
    },
    "splits": {
-    "handle_a": 0.96,
-    "handle_b": 0.04,
-    "bets_a": 0.38,
-    "bets_b": 0.62,
-    "at": "2026-12-25T19:43Z"
+    "handle_a": 0.95,
+    "handle_b": 0.05,
+    "bets_a": 0.37,
+    "bets_b": 0.63,
+    "at": "2026-12-25T23:33Z"
    },
    "why": [],
    "weight_class": "Featherweight",
@@ -128,11 +128,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-17T01:02Z",
-     "a": 105.0,
-     "b": -125.0
-    },
     {
      "t": "2026-12-17T03:15Z",
      "a": 105.0,
@@ -327,6 +322,11 @@
      "t": "2026-12-25T19:51Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-25T23:33Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "edge_a": -0.01,
@@ -471,120 +471,6 @@
    }
   },
   {
-   "a": "Geoff Neal",
-   "b": "Chris Curtis",
-   "a_slug": "geoff-neal",
-   "b_slug": "chris-curtis",
-   "a_id": "3111997",
-   "b_id": "2984770",
-   "record_a": "16-8-0",
-   "record_b": "32-13-0",
-   "experts": {
-    "picks_a": 0,
-    "picks_b": 4,
-    "high_a": 0,
-    "high_b": 0,
-    "url": null,
-    "win_a": 0,
-    "win_b": 1,
-    "analysts": [
-     {
-      "name": "Lucrative James",
-      "side": "b",
-      "conf": "Low",
-      "method": "Decision",
-      "record": "224-121",
-      "units": 3.8,
-      "winning": true
-     },
-     {
-      "name": "Kunath",
-      "side": "b",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "202-129",
-      "units": -10.83,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "b",
-      "conf": "Med",
-      "method": null,
-      "record": "222-134",
-      "units": -12.13,
-      "winning": false
-     },
-     {
-      "name": "Artem MMA",
-      "side": "b",
-      "conf": "Low",
-      "method": "Decision",
-      "record": "227-129",
-      "units": -12.05,
-      "winning": false
-     }
-    ]
-   },
-   "splits": null,
-   "why": [],
-   "weight_class": "Welterweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2027-01-17T01:00Z",
-   "state": "pre",
-   "status": "Sat, January 16th at 8:00 PM EST",
-   "result": null,
-   "rating_a": 1682,
-   "rating_b": 1624,
-   "debut_a": false,
-   "debut_b": false,
-   "p_model_a": 0.61,
-   "p_a": 0.61,
-   "model_pick": "Geoff Neal",
-   "tier": "Medium",
-   "fair_odds_a": -157,
-   "fair_odds_b": 157,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": null,
-   "method": {
-    "DEC": 0.568,
-    "KO": 0.277,
-    "SUB": 0.155
-   },
-   "how": {
-    "a": {
-     "DEC": 0.343,
-     "KO": 0.16,
-     "SUB": 0.107
-    },
-    "b": {
-     "DEC": 0.225,
-     "KO": 0.117,
-     "SUB": 0.047
-    }
-   }
-  },
-  {
    "a": "Chidi Njokuani",
    "b": "Ignacio Bahamondes",
    "a_slug": "chidi-njokuani",
@@ -699,80 +585,80 @@
    }
   },
   {
-   "a": "Ryan Spann",
-   "b": "Louie Sutherland",
-   "a_slug": "ryan-spann",
-   "b_slug": "louie-sutherland",
-   "a_id": "3887606",
-   "b_id": "5080572",
-   "record_a": "24-12-0",
-   "record_b": "11-6-0",
+   "a": "Geoff Neal",
+   "b": "Chris Curtis",
+   "a_slug": "geoff-neal",
+   "b_slug": "chris-curtis",
+   "a_id": "3111997",
+   "b_id": "2984770",
+   "record_a": "16-8-0",
+   "record_b": "32-13-0",
    "experts": {
-    "picks_a": 4,
-    "picks_b": 0,
-    "high_a": 1,
+    "picks_a": 0,
+    "picks_b": 4,
+    "high_a": 0,
     "high_b": 0,
     "url": null,
-    "win_a": 1,
-    "win_b": 0,
+    "win_a": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
-      "side": "a",
-      "conf": "Med",
-      "method": "Submission",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
       "record": "224-121",
       "units": 3.8,
       "winning": true
      },
      {
       "name": "Kunath",
-      "side": "a",
-      "conf": "High",
-      "method": "Submission",
+      "side": "b",
+      "conf": "Med",
+      "method": "Decision",
       "record": "202-129",
       "units": -10.83,
       "winning": false
      },
      {
-      "name": "Artem MMA",
-      "side": "a",
+      "name": "We Want Picks",
+      "side": "b",
       "conf": "Med",
-      "method": "Submission",
-      "record": "227-129",
-      "units": -12.05,
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
       "winning": false
      },
      {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "222-134",
-      "units": -12.13,
+      "name": "Artem MMA",
+      "side": "b",
+      "conf": "Low",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
       "winning": false
      }
     ]
    },
    "splits": null,
    "why": [],
-   "weight_class": "Heavyweight",
+   "weight_class": "Welterweight",
    "rounds": 3,
    "segment": "",
    "start": "2027-01-17T01:00Z",
    "state": "pre",
    "status": "Sat, January 16th at 8:00 PM EST",
    "result": null,
-   "rating_a": 1620,
-   "rating_b": 1429,
+   "rating_a": 1682,
+   "rating_b": 1624,
    "debut_a": false,
    "debut_b": false,
-   "p_model_a": 0.666,
-   "p_a": 0.666,
-   "model_pick": "Ryan Spann",
+   "p_model_a": 0.61,
+   "p_a": 0.61,
+   "model_pick": "Geoff Neal",
    "tier": "Medium",
-   "fair_odds_a": -199,
-   "fair_odds_b": 199,
+   "fair_odds_a": -157,
+   "fair_odds_b": 157,
    "market_p_a": null,
    "odds_a": null,
    "odds_b": null,
@@ -795,316 +681,20 @@
    "moved_against": false,
    "posted": null,
    "method": {
-    "DEC": 0.29,
-    "KO": 0.53,
-    "SUB": 0.18
+    "DEC": 0.568,
+    "KO": 0.277,
+    "SUB": 0.155
    },
    "how": {
     "a": {
-     "DEC": 0.181,
-     "KO": 0.333,
-     "SUB": 0.152
+     "DEC": 0.343,
+     "KO": 0.16,
+     "SUB": 0.107
     },
     "b": {
-     "DEC": 0.109,
-     "KO": 0.197,
-     "SUB": 0.028
-    }
-   }
-  },
-  {
-   "a": "Kennedy Nzechukwu",
-   "b": "Elisha Ellison",
-   "a_slug": "kennedy-nzechukwu",
-   "b_slug": "elisha-ellison",
-   "a_id": "4245094",
-   "b_id": "5293987",
-   "record_a": "14-7-1",
-   "record_b": "5-3-0",
-   "experts": {
-    "picks_a": 4,
-    "picks_b": 0,
-    "high_a": 0,
-    "high_b": 0,
-    "url": null,
-    "win_a": 1,
-    "win_b": 0,
-    "analysts": [
-     {
-      "name": "Lucrative James",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "224-121",
-      "units": 3.8,
-      "winning": true
-     },
-     {
-      "name": "Kunath",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "202-129",
-      "units": -10.83,
-      "winning": false
-     },
-     {
-      "name": "Artem MMA",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "227-129",
-      "units": -12.05,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": "KO/TKO",
-      "record": "222-134",
-      "units": -12.13,
-      "winning": false
-     }
-    ]
-   },
-   "splits": null,
-   "why": [],
-   "weight_class": "Heavyweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2027-01-16T22:00Z",
-   "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
-   "result": null,
-   "rating_a": 1561,
-   "rating_b": 1367,
-   "debut_a": false,
-   "debut_b": false,
-   "p_model_a": 0.647,
-   "p_a": 0.647,
-   "model_pick": "Kennedy Nzechukwu",
-   "tier": "Medium",
-   "fair_odds_a": -183,
-   "fair_odds_b": 183,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": null,
-   "method": {
-    "DEC": 0.274,
-    "KO": 0.589,
-    "SUB": 0.138
-   },
-   "how": {
-    "a": {
-     "DEC": 0.125,
-     "KO": 0.45,
-     "SUB": 0.071
-    },
-    "b": {
-     "DEC": 0.149,
-     "KO": 0.138,
-     "SUB": 0.066
-    }
-   }
-  },
-  {
-   "a": "Gilbert Urbina",
-   "b": "Robert Valentin",
-   "a_slug": "gilbert-urbina",
-   "b_slug": "robert-valentin",
-   "a_id": "4375574",
-   "b_id": "4686237",
-   "record_a": "8-5-0",
-   "record_b": "13-6-0",
-   "experts": null,
-   "splits": null,
-   "why": [],
-   "weight_class": "Middleweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2027-01-16T22:00Z",
-   "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
-   "result": null,
-   "rating_a": 1465,
-   "rating_b": 1493,
-   "debut_a": false,
-   "debut_b": false,
-   "p_model_a": 0.433,
-   "p_a": 0.433,
-   "model_pick": "Robert Valentin",
-   "tier": "Low",
-   "fair_odds_a": 131,
-   "fair_odds_b": -131,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": null,
-   "method": {
-    "DEC": 0.322,
-    "KO": 0.392,
-    "SUB": 0.287
-   },
-   "how": {
-    "a": {
-     "DEC": 0.15,
-     "KO": 0.239,
-     "SUB": 0.044
-    },
-    "b": {
-     "DEC": 0.171,
-     "KO": 0.153,
-     "SUB": 0.243
-    }
-   }
-  },
-  {
-   "a": "Alden Coria",
-   "b": "Michael Aljarouj",
-   "a_slug": "alden-coria",
-   "b_slug": "michael-aljarouj",
-   "a_id": "5099732",
-   "b_id": "5142304",
-   "record_a": "13-4-0",
-   "record_b": "13-4-0",
-   "experts": {
-    "picks_a": 4,
-    "picks_b": 0,
-    "high_a": 1,
-    "high_b": 0,
-    "url": null,
-    "win_a": 1,
-    "win_b": 0,
-    "analysts": [
-     {
-      "name": "Lucrative James",
-      "side": "a",
-      "conf": "High",
-      "method": "Decision",
-      "record": "224-121",
-      "units": 3.8,
-      "winning": true
-     },
-     {
-      "name": "Kunath",
-      "side": "a",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "202-129",
-      "units": -10.83,
-      "winning": false
-     },
-     {
-      "name": "Artem MMA",
-      "side": "a",
-      "conf": "Med",
-      "method": "Decision",
-      "record": "227-129",
-      "units": -12.05,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "222-134",
-      "units": -12.13,
-      "winning": false
-     }
-    ]
-   },
-   "splits": null,
-   "why": [],
-   "weight_class": "Flyweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2027-01-16T22:00Z",
-   "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
-   "result": null,
-   "rating_a": 1558,
-   "rating_b": 1437,
-   "debut_a": false,
-   "debut_b": false,
-   "p_model_a": 0.554,
-   "p_a": 0.554,
-   "model_pick": "Alden Coria",
-   "tier": "Low",
-   "fair_odds_a": -124,
-   "fair_odds_b": 124,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": null,
-   "method": {
-    "DEC": 0.504,
-    "KO": 0.343,
-    "SUB": 0.153
-   },
-   "how": {
-    "a": {
-     "DEC": 0.298,
-     "KO": 0.169,
-     "SUB": 0.088
-    },
-    "b": {
-     "DEC": 0.206,
-     "KO": 0.175,
-     "SUB": 0.065
+     "DEC": 0.225,
+     "KO": 0.117,
+     "SUB": 0.047
     }
    }
   },
@@ -1169,9 +759,9 @@
    "weight_class": "Lightweight",
    "rounds": 3,
    "segment": "",
-   "start": "2027-01-16T22:00Z",
+   "start": "2027-01-17T01:00Z",
    "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
+   "status": "Sat, January 16th at 8:00 PM EST",
    "result": null,
    "rating_a": 1692,
    "rating_b": 1655,
@@ -1283,9 +873,9 @@
    "weight_class": "Lightweight",
    "rounds": 3,
    "segment": "",
-   "start": "2027-01-16T22:00Z",
+   "start": "2027-01-17T01:00Z",
    "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
+   "status": "Sat, January 16th at 8:00 PM EST",
    "result": null,
    "rating_a": 1563,
    "rating_b": 1500,
@@ -1333,120 +923,6 @@
      "DEC": 0.169,
      "KO": 0.141,
      "SUB": 0.061
-    }
-   }
-  },
-  {
-   "a": "John Garza",
-   "b": "Toshiomi Kazama",
-   "a_slug": "john-garza",
-   "b_slug": "toshiomi-kazama",
-   "a_id": "5369414",
-   "b_id": "5068617",
-   "record_a": "6-2-0",
-   "record_b": "11-5-0",
-   "experts": {
-    "picks_a": 4,
-    "picks_b": 0,
-    "high_a": 3,
-    "high_b": 0,
-    "url": null,
-    "win_a": 1,
-    "win_b": 0,
-    "analysts": [
-     {
-      "name": "Lucrative James",
-      "side": "a",
-      "conf": "High",
-      "method": "KO/TKO",
-      "record": "224-121",
-      "units": 3.8,
-      "winning": true
-     },
-     {
-      "name": "Kunath",
-      "side": "a",
-      "conf": "High",
-      "method": "KO/TKO",
-      "record": "202-129",
-      "units": -10.83,
-      "winning": false
-     },
-     {
-      "name": "Artem MMA",
-      "side": "a",
-      "conf": "High",
-      "method": "KO/TKO",
-      "record": "227-129",
-      "units": -12.05,
-      "winning": false
-     },
-     {
-      "name": "We Want Picks",
-      "side": "a",
-      "conf": "Med",
-      "method": null,
-      "record": "222-134",
-      "units": -12.13,
-      "winning": false
-     }
-    ]
-   },
-   "splits": null,
-   "why": [],
-   "weight_class": "Bantamweight",
-   "rounds": 3,
-   "segment": "",
-   "start": "2027-01-16T22:00Z",
-   "state": "pre",
-   "status": "Sat, January 16th at 5:00 PM EST",
-   "result": null,
-   "rating_a": 1479,
-   "rating_b": 1387,
-   "debut_a": false,
-   "debut_b": false,
-   "p_model_a": 0.703,
-   "p_a": 0.703,
-   "model_pick": "John Garza",
-   "tier": "High",
-   "fair_odds_a": -237,
-   "fair_odds_b": 237,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
-   "expert_lean": null,
-   "check_news": false,
-   "moved_against": false,
-   "posted": null,
-   "method": {
-    "DEC": 0.361,
-    "KO": 0.474,
-    "SUB": 0.165
-   },
-   "how": {
-    "a": {
-     "DEC": 0.22,
-     "KO": 0.396,
-     "SUB": 0.087
-    },
-    "b": {
-     "DEC": 0.142,
-     "KO": 0.078,
-     "SUB": 0.078
     }
    }
   },
@@ -1565,6 +1041,416 @@
    }
   },
   {
+   "a": "Gilbert Urbina",
+   "b": "Robert Valentin",
+   "a_slug": "gilbert-urbina",
+   "b_slug": "robert-valentin",
+   "a_id": "4375574",
+   "b_id": "4686237",
+   "record_a": "8-5-0",
+   "record_b": "13-6-0",
+   "experts": null,
+   "splits": null,
+   "why": [],
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2027-01-16T22:00Z",
+   "state": "pre",
+   "status": "Sat, January 16th at 5:00 PM EST",
+   "result": null,
+   "rating_a": 1465,
+   "rating_b": 1493,
+   "debut_a": false,
+   "debut_b": false,
+   "p_model_a": 0.433,
+   "p_a": 0.433,
+   "model_pick": "Robert Valentin",
+   "tier": "Low",
+   "fair_odds_a": 131,
+   "fair_odds_b": -131,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "edge_a": null,
+   "pick": null,
+   "our_pick": null,
+   "bet_to": null,
+   "stake": null,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.322,
+    "KO": 0.392,
+    "SUB": 0.287
+   },
+   "how": {
+    "a": {
+     "DEC": 0.15,
+     "KO": 0.239,
+     "SUB": 0.044
+    },
+    "b": {
+     "DEC": 0.171,
+     "KO": 0.153,
+     "SUB": 0.243
+    }
+   }
+  },
+  {
+   "a": "Ryan Spann",
+   "b": "Louie Sutherland",
+   "a_slug": "ryan-spann",
+   "b_slug": "louie-sutherland",
+   "a_id": "3887606",
+   "b_id": "5080572",
+   "record_a": "24-12-0",
+   "record_b": "11-6-0",
+   "experts": {
+    "picks_a": 4,
+    "picks_b": 0,
+    "high_a": 1,
+    "high_b": 0,
+    "url": null,
+    "win_a": 1,
+    "win_b": 0,
+    "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "High",
+      "method": "Submission",
+      "record": "202-129",
+      "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Submission",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     }
+    ]
+   },
+   "splits": null,
+   "why": [],
+   "weight_class": "Heavyweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2027-01-16T22:00Z",
+   "state": "pre",
+   "status": "Sat, January 16th at 5:00 PM EST",
+   "result": null,
+   "rating_a": 1620,
+   "rating_b": 1429,
+   "debut_a": false,
+   "debut_b": false,
+   "p_model_a": 0.666,
+   "p_a": 0.666,
+   "model_pick": "Ryan Spann",
+   "tier": "Medium",
+   "fair_odds_a": -199,
+   "fair_odds_b": 199,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "edge_a": null,
+   "pick": null,
+   "our_pick": null,
+   "bet_to": null,
+   "stake": null,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.29,
+    "KO": 0.53,
+    "SUB": 0.18
+   },
+   "how": {
+    "a": {
+     "DEC": 0.181,
+     "KO": 0.333,
+     "SUB": 0.152
+    },
+    "b": {
+     "DEC": 0.109,
+     "KO": 0.197,
+     "SUB": 0.028
+    }
+   }
+  },
+  {
+   "a": "Alden Coria",
+   "b": "Michael Aljarouj",
+   "a_slug": "alden-coria",
+   "b_slug": "michael-aljarouj",
+   "a_id": "5099732",
+   "b_id": "5142304",
+   "record_a": "13-4-0",
+   "record_b": "13-4-0",
+   "experts": {
+    "picks_a": 4,
+    "picks_b": 0,
+    "high_a": 1,
+    "high_b": 0,
+    "url": null,
+    "win_a": 1,
+    "win_b": 0,
+    "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "High",
+      "method": "Decision",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "202-129",
+      "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "Decision",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     }
+    ]
+   },
+   "splits": null,
+   "why": [],
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2027-01-16T22:00Z",
+   "state": "pre",
+   "status": "Sat, January 16th at 5:00 PM EST",
+   "result": null,
+   "rating_a": 1558,
+   "rating_b": 1437,
+   "debut_a": false,
+   "debut_b": false,
+   "p_model_a": 0.554,
+   "p_a": 0.554,
+   "model_pick": "Alden Coria",
+   "tier": "Low",
+   "fair_odds_a": -124,
+   "fair_odds_b": 124,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "edge_a": null,
+   "pick": null,
+   "our_pick": null,
+   "bet_to": null,
+   "stake": null,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.504,
+    "KO": 0.343,
+    "SUB": 0.153
+   },
+   "how": {
+    "a": {
+     "DEC": 0.298,
+     "KO": 0.169,
+     "SUB": 0.088
+    },
+    "b": {
+     "DEC": 0.206,
+     "KO": 0.175,
+     "SUB": 0.065
+    }
+   }
+  },
+  {
+   "a": "Kennedy Nzechukwu",
+   "b": "Elisha Ellison",
+   "a_slug": "kennedy-nzechukwu",
+   "b_slug": "elisha-ellison",
+   "a_id": "4245094",
+   "b_id": "5293987",
+   "record_a": "14-7-1",
+   "record_b": "5-3-0",
+   "experts": {
+    "picks_a": 4,
+    "picks_b": 0,
+    "high_a": 0,
+    "high_b": 0,
+    "url": null,
+    "win_a": 1,
+    "win_b": 0,
+    "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": "KO/TKO",
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     }
+    ]
+   },
+   "splits": null,
+   "why": [],
+   "weight_class": "Heavyweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2027-01-16T22:00Z",
+   "state": "pre",
+   "status": "Sat, January 16th at 5:00 PM EST",
+   "result": null,
+   "rating_a": 1561,
+   "rating_b": 1367,
+   "debut_a": false,
+   "debut_b": false,
+   "p_model_a": 0.647,
+   "p_a": 0.647,
+   "model_pick": "Kennedy Nzechukwu",
+   "tier": "Medium",
+   "fair_odds_a": -183,
+   "fair_odds_b": 183,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "edge_a": null,
+   "pick": null,
+   "our_pick": null,
+   "bet_to": null,
+   "stake": null,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.274,
+    "KO": 0.589,
+    "SUB": 0.138
+   },
+   "how": {
+    "a": {
+     "DEC": 0.125,
+     "KO": 0.45,
+     "SUB": 0.071
+    },
+    "b": {
+     "DEC": 0.149,
+     "KO": 0.138,
+     "SUB": 0.066
+    }
+   }
+  },
+  {
    "a": "Sam Hughes",
    "b": "Karolina Kowalkiewicz",
    "a_slug": "sam-hughes",
@@ -1675,6 +1561,120 @@
      "DEC": 0.247,
      "KO": 0.035,
      "SUB": 0.04
+    }
+   }
+  },
+  {
+   "a": "John Garza",
+   "b": "Toshiomi Kazama",
+   "a_slug": "john-garza",
+   "b_slug": "toshiomi-kazama",
+   "a_id": "5369414",
+   "b_id": "5068617",
+   "record_a": "6-2-0",
+   "record_b": "11-5-0",
+   "experts": {
+    "picks_a": 4,
+    "picks_b": 0,
+    "high_a": 3,
+    "high_b": 0,
+    "url": null,
+    "win_a": 1,
+    "win_b": 0,
+    "analysts": [
+     {
+      "name": "Lucrative James",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "224-121",
+      "units": 3.8,
+      "winning": true
+     },
+     {
+      "name": "Kunath",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "202-129",
+      "units": -10.83,
+      "winning": false
+     },
+     {
+      "name": "Artem MMA",
+      "side": "a",
+      "conf": "High",
+      "method": "KO/TKO",
+      "record": "227-129",
+      "units": -12.05,
+      "winning": false
+     },
+     {
+      "name": "We Want Picks",
+      "side": "a",
+      "conf": "Med",
+      "method": null,
+      "record": "222-134",
+      "units": -12.13,
+      "winning": false
+     }
+    ]
+   },
+   "splits": null,
+   "why": [],
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "segment": "",
+   "start": "2027-01-16T22:00Z",
+   "state": "pre",
+   "status": "Sat, January 16th at 5:00 PM EST",
+   "result": null,
+   "rating_a": 1479,
+   "rating_b": 1387,
+   "debut_a": false,
+   "debut_b": false,
+   "p_model_a": 0.703,
+   "p_a": 0.703,
+   "model_pick": "John Garza",
+   "tier": "High",
+   "fair_odds_a": -237,
+   "fair_odds_b": 237,
+   "market_p_a": null,
+   "odds_a": null,
+   "odds_b": null,
+   "best_a": null,
+   "best_b": null,
+   "open_a": null,
+   "open_b": null,
+   "books": null,
+   "best_book_a": null,
+   "best_book_b": null,
+   "book_prices": [],
+   "line_history": [],
+   "edge_a": null,
+   "pick": null,
+   "our_pick": null,
+   "bet_to": null,
+   "stake": null,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": null,
+   "method": {
+    "DEC": 0.361,
+    "KO": 0.474,
+    "SUB": 0.165
+   },
+   "how": {
+    "a": {
+     "DEC": 0.22,
+     "KO": 0.396,
+     "SUB": 0.087
+    },
+    "b": {
+     "DEC": 0.142,
+     "KO": 0.078,
+     "SUB": 0.078
     }
    }
   }
