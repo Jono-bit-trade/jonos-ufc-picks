@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:38Z",
+ "updated": "2026-12-26T19:50Z",
  "fighters": [
   {
    "fighter": "Islam Makhachev",
@@ -50,20 +50,20 @@
    "record": "12-2"
   },
   {
-   "fighter": "Kamaru Usman",
-   "rating": 1871,
-   "rd": 97,
-   "last_fight": "2026-07-18",
-   "division": "Middleweight",
-   "record": "16-4"
-  },
-  {
    "fighter": "Alex Pereira",
    "rating": 1871,
    "rd": 99,
    "last_fight": "2026-12-12",
    "division": "Heavyweight",
    "record": "11-3"
+  },
+  {
+   "fighter": "Kamaru Usman",
+   "rating": 1871,
+   "rd": 97,
+   "last_fight": "2026-07-18",
+   "division": "Middleweight",
+   "record": "16-4"
   },
   {
    "fighter": "Petr Yan",
@@ -202,20 +202,20 @@
    "record": "18-7"
   },
   {
-   "fighter": "Brendan Allen",
-   "rating": 1818,
-   "rd": 92,
-   "last_fight": "2026-10-10",
-   "division": "Middleweight",
-   "record": "16-4"
-  },
-  {
    "fighter": "Charles Oliveira",
    "rating": 1818,
    "rd": 84,
    "last_fight": "2026-12-12",
    "division": "Lightweight",
    "record": "25-12"
+  },
+  {
+   "fighter": "Brendan Allen",
+   "rating": 1818,
+   "rd": 92,
+   "last_fight": "2026-10-10",
+   "division": "Middleweight",
+   "record": "16-4"
   },
   {
    "fighter": "Sean Brady",
@@ -242,20 +242,20 @@
    "record": "6-0"
   },
   {
-   "fighter": "Movsar Evloev",
-   "rating": 1810,
-   "rd": 110,
-   "last_fight": "2026-10-24",
-   "division": "Featherweight",
-   "record": "10-1"
-  },
-  {
    "fighter": "Sean O'Malley",
    "rating": 1810,
    "rd": 100,
    "last_fight": "2026-06-14",
    "division": "Bantamweight",
    "record": "12-3"
+  },
+  {
+   "fighter": "Movsar Evloev",
+   "rating": 1810,
+   "rd": 110,
+   "last_fight": "2026-10-24",
+   "division": "Featherweight",
+   "record": "10-1"
   },
   {
    "fighter": "Paddy Pimblett",
@@ -306,12 +306,12 @@
    "record": "7-1"
   },
   {
-   "fighter": "Kevin Vallejos",
+   "fighter": "Joe Pyfer",
    "rating": 1795,
-   "rd": 131,
-   "last_fight": "2026-11-21",
-   "division": "Featherweight",
-   "record": "5-0"
+   "rd": 117,
+   "last_fight": "2026-03-28",
+   "division": "Middleweight",
+   "record": "7-1"
   },
   {
    "fighter": "Zhang Weili",
@@ -330,12 +330,12 @@
    "record": "22-9"
   },
   {
-   "fighter": "Joe Pyfer",
+   "fighter": "Kevin Vallejos",
    "rating": 1795,
-   "rd": 117,
-   "last_fight": "2026-03-28",
-   "division": "Middleweight",
-   "record": "7-1"
+   "rd": 131,
+   "last_fight": "2026-11-21",
+   "division": "Featherweight",
+   "record": "5-0"
   },
   {
    "fighter": "Leon Edwards",
@@ -362,6 +362,14 @@
    "record": "8-2"
   },
   {
+   "fighter": "Amanda Nunes",
+   "rating": 1791,
+   "rd": 104,
+   "last_fight": "2026-11-14",
+   "division": "Women's Bantamweight",
+   "record": "16-3"
+  },
+  {
    "fighter": "Sean Strickland",
    "rating": 1791,
    "rd": 90,
@@ -376,14 +384,6 @@
    "last_fight": "2026-10-17",
    "division": "Welterweight",
    "record": "8-1"
-  },
-  {
-   "fighter": "Amanda Nunes",
-   "rating": 1791,
-   "rd": 104,
-   "last_fight": "2026-11-14",
-   "division": "Women's Bantamweight",
-   "record": "16-3"
   },
   {
    "fighter": "Grant Dawson",
