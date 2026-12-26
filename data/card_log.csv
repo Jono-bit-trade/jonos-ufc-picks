@@ -91,71 +91,71 @@ key,date,event,a,b,first_seen,last_seen,wc_first,wc_last,record_a,record_b
 2026-12-12|angelahill|shanelledyer,2026-12-12,UFC 335: Oliveira vs. Lopes,Angela Hill,Shanelle Dyer,2026-12-08T03:28Z,2026-12-12T12:19Z,Women's Strawweight,Women's Strawweight,19-16-0,8-1-0
 2026-12-12|jaredgordon|kinggreen,2026-12-12,UFC 335: Oliveira vs. Lopes,King Green,Jared Gordon,2026-12-08T03:28Z,2026-12-12T12:19Z,Catch Weight,Catch Weight,36-18-1,21-10-0
 2026-12-12|johnyannis|malcolmwellmaker,2026-12-12,UFC 335: Oliveira vs. Lopes,Malcolm Wellmaker,John Yannis,2026-12-08T06:33Z,2026-12-12T12:19Z,Featherweight,Featherweight,10-3-0,10-5-0
-2027-01-16|karolinakowalkiewicz|samhughes,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Sam Hughes,Karolina Kowalkiewicz,2026-12-14T08:44Z,2026-12-26T23:00Z,Women's Strawweight,Women's Strawweight,11-7-0,16-10-0
-2027-01-16|gokhansaricam|stevenasplund,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Steven Asplund,Gokhan Saricam,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,8-2-0,12-2-0
-2027-01-16|johngarza|toshiomikazama,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,John Garza,Toshiomi Kazama,2026-12-14T08:44Z,2026-12-26T23:00Z,Bantamweight,Bantamweight,6-2-0,11-5-0
-2027-01-16|magomedzaynukov|pieroguaylupo,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Magomed Zaynukov,Piero Guaylupo,2026-12-14T08:44Z,2026-12-26T23:00Z,Lightweight,Lightweight,9-0-0,12-0-0
-2027-01-16|diegoferreira|marquelmederos,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Diego Ferreira,MarQuel Mederos,2026-12-14T08:44Z,2026-12-26T23:00Z,Lightweight,Lightweight,20-7-0,12-1-1
-2027-01-16|aldencoria|michaelaljarouj,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Alden Coria,Michael Aljarouj,2026-12-14T08:44Z,2026-12-26T23:00Z,Flyweight,Flyweight,13-4-0,13-4-0
-2027-01-16|gilberturbina|robertvalentin,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Gilbert Urbina,Robert Valentin,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,8-5-0,13-6-0
-2027-01-16|elishaellison|kennedynzechukwu,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Kennedy Nzechukwu,Elisha Ellison,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,14-7-1,5-3-0
-2027-01-16|louiesutherland|ryanspann,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Ryan Spann,Louie Sutherland,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,24-12-0,11-6-0
-2027-01-16|chidinjokuani|ignaciobahamondes,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Chidi Njokuani,Ignacio Bahamondes,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,26-12-0,18-7-0
-2027-01-16|chriscurtis|geoffneal,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Geoff Neal,Chris Curtis,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,16-8-0,32-13-0
-2027-01-16|danielrodriguez|robertosoldic,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Daniel Rodriguez,Roberto Soldić,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,20-6-0,22-4-0
-2027-01-16|stevegarcia|yairrodriguez,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Yair Rodriguez,Steve Garcia,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,21-5-0,19-6-0
-2027-01-23|melissamullins|smillasundell,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Smilla Sundell,Melissa Mullins,2026-12-14T08:44Z,2026-12-26T23:00Z,Women's Bantamweight,Women's Bantamweight,3-0-0,7-3-0
-2027-01-23|christopheralvidrez|tymiller,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Ty Miller,Christopher Alvidrez,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,8-0-0,7-1-0
-2027-01-23|annamelisano|marinaspasic,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Anna Melisano,Marina Spasić,2026-12-14T08:44Z,2026-12-26T23:00Z,Women's Strawweight,Women's Strawweight,6-2-0,7-2-0
-2027-01-23|jamallemmers|ramirojimenez,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Jamall Emmers,Ramiro Jimenez,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,23-8-0,11-0-0
-2027-01-23|ramontaveras|romanpuga,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Ramon Taveras,Roman Puga,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,10-4-0,6-1-0
-2027-01-23|nickklein|trentmiller,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Trent Miller,Nick Klein,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,10-3-0,6-4-0
-2027-01-23|ezraelliott|yadierdelvalle,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Yadier del Valle,Ezra Elliott,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,11-1-0,8-0-0
-2027-01-23|azamatbekoev|ericmcconico,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Azamat Bekoev,Eric McConico,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,20-5-0,11-5-1
-2027-01-23|daniildonchenko|neilmagny,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Neil Magny,Daniil Donchenko,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,32-15-0,16-2-0
-2027-01-23|patsabatini|viniciusoliveira,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Pat Sabatini,Vinicius Oliveira,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,22-5-0,24-4-0
-2027-01-23|gabrielbonfim|seanbrady,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Sean Brady,Gabriel Bonfim,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,19-2-0,20-1-0
-2027-01-30|julienleblanc|vlastocepo,2027-01-30,UFC 336: Van vs. Kape,Julien LeBlanc,Vlasto Čepo,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,10-4-0,14-4-0
-2027-01-30|josemontanha|tannerboser,2027-01-30,UFC 336: Van vs. Kape,Tanner Boser,José Montanha,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,23-11-1,7-1-0
-2027-01-30|camnelson|seanclancy,2027-01-30,UFC 336: Van vs. Kape,Cam Nelson,Sean Clancy Jr.,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,8-1-0,9-0-0
-2027-01-30|louisleescott|serhiysidey,2027-01-30,UFC 336: Van vs. Kape,Serhiy Sidey,Louis Lee Scott,2026-12-14T08:44Z,2026-12-26T23:00Z,Bantamweight,Bantamweight,12-2-0,10-0-0
-2027-01-30|marcandrebarriault|treseangore,2027-01-30,UFC 336: Van vs. Kape,Marc-Andre Barriault,Tresean Gore,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,18-11-0,8-4-0
-2027-01-30|lancegibson|michaeljohnson,2027-01-30,UFC 336: Van vs. Kape,Lance Gibson Jr.,Michael Johnson,2026-12-14T08:44Z,2026-12-26T23:00Z,Lightweight,Lightweight,10-2-0,25-20-0
-2027-01-30|gablesteveson|terrancechatman,2027-01-30,UFC 336: Van vs. Kape,Gable Steveson,Terrance Chatman,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,4-1-0,5-2-0
-2027-01-30|carlosprates|michaelmorales,2027-01-30,UFC 336: Van vs. Kape,Carlos Prates,Michael Morales,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,24-7-0,19-0-0
-2027-01-30|joshuavan|manelkape,2027-01-30,UFC 336: Van vs. Kape,Joshua Van,Manel Kape,2026-12-14T08:44Z,2026-12-26T23:00Z,Flyweight,Flyweight,18-2-0,23-7-0
-2027-02-06|jimmycrute|modestasbukauskas,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Modestas Bukauskas,Jimmy Crute,2026-12-14T08:44Z,2026-12-26T23:00Z,Light Heavyweight,Light Heavyweight,21-7-0,14-4-2
-2027-02-06|josianenunes|ninamilosevic,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Nina Milošević,Josiane Nunes,2026-12-14T08:44Z,2026-12-26T23:00Z,Women's Bantamweight,Women's Bantamweight,10-1-0,10-4-0
-2027-02-06|jonathanmicallef|sampatterson,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Jonathan Micallef,Sam Patterson,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,10-1-0,15-3-1
-2027-02-06|bohyunpark|mengbo,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Meng Bo,Bo Hyun Park,2026-12-14T08:44Z,2026-12-26T23:00Z,Women's Strawweight,Women's Strawweight,23-8-0,10-3-0
-2027-02-06|jiniushiyue|takayasuzuki,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Jiniushiyue,Takaya Suzuki,2026-12-14T08:44Z,2026-12-26T23:00Z,Flyweight,Flyweight,13-4-0,8-1-0
-2027-02-06|rabindradhant|ryotajima,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Rabindra Dhant,Ryo Tajima,2026-12-14T08:44Z,2026-12-26T23:00Z,Bantamweight,Bantamweight,10-1-0,12-3-0
-2027-02-06|dagiisurenchagnaadorj|georgemangos,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,George Mangos,Dagiisuren Chagnaadorj,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,7-1-0,11-2-0
-2027-02-06|joandersonbrito|kaanofli,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Kaan Ofli,Joanderson Brito,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,15-4-1,20-5-1
-2027-02-06|joosangyoo|marwanrahiki,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Marwan Rahiki,JooSang Yoo,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,9-1-0,9-2-0
-2027-02-06|bogdanguskov|robertwhittaker,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Bogdan Guskov,Robert Whittaker,2026-12-14T08:44Z,2026-12-26T23:00Z,Light Heavyweight,Light Heavyweight,18-4-1,28-9-0
-2027-02-06|benoitsaintdenis|quillansalkilld,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Quillan Salkilld,Benoît Saint Denis,2026-12-14T08:44Z,2026-12-26T23:00Z,Lightweight,Lightweight,13-1-0,17-4-0
-2027-02-13|cezaryoleksiejczuk|ryanloder,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Cezary Oleksiejczuk,Ryan Loder,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,17-3-0,8-3-0
-2027-02-13|ollieschmid|seankingiii,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Sean King III,Ollie Schmid,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,7-0-0,5-3-0
-2027-02-13|alexperez|mitchraposo,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Mitch Raposo,Alex Perez,2026-12-14T08:44Z,2026-12-26T23:00Z,Flyweight,Flyweight,12-3-0,26-11-0
-2027-02-13|manolozecchini|tanertrembley,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Taner Trembley,Manolo Zecchini,2026-12-14T08:44Z,2026-12-26T23:00Z,Featherweight,Featherweight,7-1-0,11-5-0
-2027-02-13|jovanleka|thomaspetersen,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Jovan Leka,Thomas Petersen,2026-12-14T08:44Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,14-2-0,12-5-0
-2027-02-13|carlosvera|codygarbrandt,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Cody Garbrandt,Carlos Vera,2026-12-14T08:44Z,2026-12-26T23:00Z,Bantamweight,Bantamweight,15-8-0,12-4-0
-2027-02-13|bonickal|joepyfer,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Joe Pyfer,Bo Nickal,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,16-3-0,9-1-0
+2027-01-16|karolinakowalkiewicz|samhughes,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Sam Hughes,Karolina Kowalkiewicz,2026-12-14T08:44Z,2026-12-26T23:48Z,Women's Strawweight,Women's Strawweight,11-7-0,16-10-0
+2027-01-16|gokhansaricam|stevenasplund,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Steven Asplund,Gokhan Saricam,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,8-2-0,12-2-0
+2027-01-16|johngarza|toshiomikazama,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,John Garza,Toshiomi Kazama,2026-12-14T08:44Z,2026-12-26T23:48Z,Bantamweight,Bantamweight,6-2-0,11-5-0
+2027-01-16|magomedzaynukov|pieroguaylupo,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Magomed Zaynukov,Piero Guaylupo,2026-12-14T08:44Z,2026-12-26T23:48Z,Lightweight,Lightweight,9-0-0,12-0-0
+2027-01-16|diegoferreira|marquelmederos,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Diego Ferreira,MarQuel Mederos,2026-12-14T08:44Z,2026-12-26T23:48Z,Lightweight,Lightweight,20-7-0,12-1-1
+2027-01-16|aldencoria|michaelaljarouj,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Alden Coria,Michael Aljarouj,2026-12-14T08:44Z,2026-12-26T23:48Z,Flyweight,Flyweight,13-4-0,13-4-0
+2027-01-16|gilberturbina|robertvalentin,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Gilbert Urbina,Robert Valentin,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,8-5-0,13-6-0
+2027-01-16|elishaellison|kennedynzechukwu,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Kennedy Nzechukwu,Elisha Ellison,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,14-7-1,5-3-0
+2027-01-16|louiesutherland|ryanspann,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Ryan Spann,Louie Sutherland,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,24-12-0,11-6-0
+2027-01-16|chidinjokuani|ignaciobahamondes,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Chidi Njokuani,Ignacio Bahamondes,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,26-12-0,18-7-0
+2027-01-16|chriscurtis|geoffneal,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Geoff Neal,Chris Curtis,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,16-8-0,32-13-0
+2027-01-16|danielrodriguez|robertosoldic,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Daniel Rodriguez,Roberto Soldić,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,20-6-0,22-4-0
+2027-01-16|stevegarcia|yairrodriguez,2027-01-16,UFC Fight Night: Rodriguez vs. Garcia,Yair Rodriguez,Steve Garcia,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,21-5-0,19-6-0
+2027-01-23|melissamullins|smillasundell,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Smilla Sundell,Melissa Mullins,2026-12-14T08:44Z,2026-12-26T23:48Z,Women's Bantamweight,Women's Bantamweight,3-0-0,7-3-0
+2027-01-23|christopheralvidrez|tymiller,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Ty Miller,Christopher Alvidrez,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,8-0-0,7-1-0
+2027-01-23|annamelisano|marinaspasic,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Anna Melisano,Marina Spasić,2026-12-14T08:44Z,2026-12-26T23:48Z,Women's Strawweight,Women's Strawweight,6-2-0,7-2-0
+2027-01-23|jamallemmers|ramirojimenez,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Jamall Emmers,Ramiro Jimenez,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,23-8-0,11-0-0
+2027-01-23|ramontaveras|romanpuga,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Ramon Taveras,Roman Puga,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,10-4-0,6-1-0
+2027-01-23|nickklein|trentmiller,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Trent Miller,Nick Klein,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,10-3-0,6-4-0
+2027-01-23|ezraelliott|yadierdelvalle,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Yadier del Valle,Ezra Elliott,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,11-1-0,8-0-0
+2027-01-23|azamatbekoev|ericmcconico,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Azamat Bekoev,Eric McConico,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,20-5-0,11-5-1
+2027-01-23|daniildonchenko|neilmagny,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Neil Magny,Daniil Donchenko,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,32-15-0,16-2-0
+2027-01-23|patsabatini|viniciusoliveira,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Pat Sabatini,Vinicius Oliveira,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,22-5-0,24-4-0
+2027-01-23|gabrielbonfim|seanbrady,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Sean Brady,Gabriel Bonfim,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,19-2-0,20-1-0
+2027-01-30|julienleblanc|vlastocepo,2027-01-30,UFC 336: Van vs. Kape,Julien LeBlanc,Vlasto Čepo,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,10-4-0,14-4-0
+2027-01-30|josemontanha|tannerboser,2027-01-30,UFC 336: Van vs. Kape,Tanner Boser,José Montanha,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,23-11-1,7-1-0
+2027-01-30|camnelson|seanclancy,2027-01-30,UFC 336: Van vs. Kape,Cam Nelson,Sean Clancy Jr.,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,8-1-0,9-0-0
+2027-01-30|louisleescott|serhiysidey,2027-01-30,UFC 336: Van vs. Kape,Serhiy Sidey,Louis Lee Scott,2026-12-14T08:44Z,2026-12-26T23:48Z,Bantamweight,Bantamweight,12-2-0,10-0-0
+2027-01-30|marcandrebarriault|treseangore,2027-01-30,UFC 336: Van vs. Kape,Marc-Andre Barriault,Tresean Gore,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,18-11-0,8-4-0
+2027-01-30|lancegibson|michaeljohnson,2027-01-30,UFC 336: Van vs. Kape,Lance Gibson Jr.,Michael Johnson,2026-12-14T08:44Z,2026-12-26T23:48Z,Lightweight,Lightweight,10-2-0,25-20-0
+2027-01-30|gablesteveson|terrancechatman,2027-01-30,UFC 336: Van vs. Kape,Gable Steveson,Terrance Chatman,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,4-1-0,5-2-0
+2027-01-30|carlosprates|michaelmorales,2027-01-30,UFC 336: Van vs. Kape,Carlos Prates,Michael Morales,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,24-7-0,19-0-0
+2027-01-30|joshuavan|manelkape,2027-01-30,UFC 336: Van vs. Kape,Joshua Van,Manel Kape,2026-12-14T08:44Z,2026-12-26T23:48Z,Flyweight,Flyweight,18-2-0,23-7-0
+2027-02-06|jimmycrute|modestasbukauskas,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Modestas Bukauskas,Jimmy Crute,2026-12-14T08:44Z,2026-12-26T23:48Z,Light Heavyweight,Light Heavyweight,21-7-0,14-4-2
+2027-02-06|josianenunes|ninamilosevic,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Nina Milošević,Josiane Nunes,2026-12-14T08:44Z,2026-12-26T23:48Z,Women's Bantamweight,Women's Bantamweight,10-1-0,10-4-0
+2027-02-06|jonathanmicallef|sampatterson,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Jonathan Micallef,Sam Patterson,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,10-1-0,15-3-1
+2027-02-06|bohyunpark|mengbo,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Meng Bo,Bo Hyun Park,2026-12-14T08:44Z,2026-12-26T23:48Z,Women's Strawweight,Women's Strawweight,23-8-0,10-3-0
+2027-02-06|jiniushiyue|takayasuzuki,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Jiniushiyue,Takaya Suzuki,2026-12-14T08:44Z,2026-12-26T23:48Z,Flyweight,Flyweight,13-4-0,8-1-0
+2027-02-06|rabindradhant|ryotajima,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Rabindra Dhant,Ryo Tajima,2026-12-14T08:44Z,2026-12-26T23:48Z,Bantamweight,Bantamweight,10-1-0,12-3-0
+2027-02-06|dagiisurenchagnaadorj|georgemangos,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,George Mangos,Dagiisuren Chagnaadorj,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,7-1-0,11-2-0
+2027-02-06|joandersonbrito|kaanofli,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Kaan Ofli,Joanderson Brito,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,15-4-1,20-5-1
+2027-02-06|joosangyoo|marwanrahiki,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Marwan Rahiki,JooSang Yoo,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,9-1-0,9-2-0
+2027-02-06|bogdanguskov|robertwhittaker,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Bogdan Guskov,Robert Whittaker,2026-12-14T08:44Z,2026-12-26T23:48Z,Light Heavyweight,Light Heavyweight,18-4-1,28-9-0
+2027-02-06|benoitsaintdenis|quillansalkilld,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Quillan Salkilld,Benoît Saint Denis,2026-12-14T08:44Z,2026-12-26T23:48Z,Lightweight,Lightweight,13-1-0,17-4-0
+2027-02-13|cezaryoleksiejczuk|ryanloder,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Cezary Oleksiejczuk,Ryan Loder,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,17-3-0,8-3-0
+2027-02-13|ollieschmid|seankingiii,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Sean King III,Ollie Schmid,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,7-0-0,5-3-0
+2027-02-13|alexperez|mitchraposo,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Mitch Raposo,Alex Perez,2026-12-14T08:44Z,2026-12-26T23:48Z,Flyweight,Flyweight,12-3-0,26-11-0
+2027-02-13|manolozecchini|tanertrembley,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Taner Trembley,Manolo Zecchini,2026-12-14T08:44Z,2026-12-26T23:48Z,Featherweight,Featherweight,7-1-0,11-5-0
+2027-02-13|jovanleka|thomaspetersen,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Jovan Leka,Thomas Petersen,2026-12-14T08:44Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,14-2-0,12-5-0
+2027-02-13|carlosvera|codygarbrandt,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Cody Garbrandt,Carlos Vera,2026-12-14T08:44Z,2026-12-26T23:48Z,Bantamweight,Bantamweight,15-8-0,12-4-0
+2027-02-13|bonickal|joepyfer,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Joe Pyfer,Bo Nickal,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,16-3-0,9-1-0
 2027-02-20|opponenttba|tba,2027-02-20,UFC 337: Strickland vs. Imavov 2,TBA,Opponent TBA,2026-12-14T08:44Z,2026-12-17T23:02Z,,,,
-2027-02-20|jorgemasvidal|mikeperry,2027-02-20,UFC 337: Strickland vs. Imavov 2,Jorge Masvidal,Mike Perry,2026-12-14T08:44Z,2026-12-26T23:00Z,Welterweight,Welterweight,35-17-0,15-9-0
-2027-02-20|nassourdineimavov|seanstrickland,2027-02-20,UFC 337: Strickland vs. Imavov 2,Sean Strickland,Nassourdine Imavov,2026-12-14T08:44Z,2026-12-26T23:00Z,Middleweight,Middleweight,31-7-0,17-4-0
-2027-02-13|manonfiorot|wangcong,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Manon Fiorot,Wang Cong,2026-12-16T00:15Z,2026-12-26T23:00Z,Women's Flyweight,Women's Flyweight,13-3-0,10-2-0
-2027-02-20|charlesjourdain|robfont,2027-02-20,UFC 337: Strickland vs. Imavov 2,Charles Jourdain,Rob Font,2026-12-16T00:15Z,2026-12-26T23:00Z,Bantamweight,Bantamweight,18-9-1,22-10-0
-2027-01-23|damianpiwowarczyk|felipefranco,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Damian Piwowarczyk,Felipe Franco,2026-12-17T23:02Z,2026-12-26T23:00Z,Light Heavyweight,Light Heavyweight,12-4-0,11-3-0
-2027-02-06|camrowston|ismailnaurdiev,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Cam Rowston,Ismail Naurdiev,2026-12-17T23:02Z,2026-12-26T23:00Z,Middleweight,Middleweight,15-4-0,26-8-0
-2027-02-06|benjohnston|prestonlagrange,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Ben Johnston,Preston LaGrange,2026-12-17T23:02Z,2026-12-26T23:00Z,Middleweight,Middleweight,5-2-0,7-1-0
-2027-02-20|mikedavis|richiemiranda,2027-02-20,UFC 337: Strickland vs. Imavov 2,Mike Davis,Richie Miranda,2026-12-18T02:17Z,2026-12-26T23:00Z,Lightweight,Lightweight,12-4-0,13-2-0
-2027-02-20|luishernandez|mickeygall,2027-02-20,UFC 337: Strickland vs. Imavov 2,Luis Hernandez,Mickey Gall,2026-12-18T02:17Z,2026-12-26T23:00Z,Middleweight,Middleweight,9-0-0,7-8-0
-2027-02-20|jessicaandrade|tinablack,2027-02-20,UFC 337: Strickland vs. Imavov 2,Jessica Andrade,Tina Black,2026-12-18T02:17Z,2026-12-26T23:00Z,Women's Strawweight,Women's Strawweight,26-15-0,16-4-0
-2027-02-20|brunnoferreira|ryangandra,2027-02-20,UFC 337: Strickland vs. Imavov 2,Ryan Gandra,Brunno Ferreira,2026-12-18T02:17Z,2026-12-26T23:00Z,Middleweight,Middleweight,11-1-0,15-5-0
-2027-02-20|adamlivingston|billyquarantillo,2027-02-20,UFC 337: Strickland vs. Imavov 2,Billy Quarantillo,Adam Livingston,2026-12-18T02:17Z,2026-12-26T23:00Z,Lightweight,Lightweight,18-8-0,8-1-0
-2027-02-20|allenfrye|anthonywint,2027-02-20,UFC 337: Strickland vs. Imavov 2,Anthony Wint,Allen Frye Jr.,2026-12-18T02:17Z,2026-12-26T23:00Z,Heavyweight,Heavyweight,9-0-0,7-1-0
-2027-02-20|carlijudice|mayceebarber,2027-02-20,UFC 337: Strickland vs. Imavov 2,Maycee Barber,Carli Judice,2026-12-18T02:17Z,2026-12-26T23:00Z,Women's Flyweight,Women's Flyweight,15-3-0,7-2-0
-2027-02-20|caioborralho|gregoryrodrigues,2027-02-20,UFC 337: Strickland vs. Imavov 2,Caio Borralho,Gregory Rodrigues,2026-12-18T02:17Z,2026-12-26T23:00Z,Middleweight,Middleweight,19-2-0,20-6-0
-2027-02-13|michaloleksiejczuk|vicenteluque,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Michal Oleksiejczuk,Vicente Luque,2026-12-19T22:20Z,2026-12-26T23:00Z,Middleweight,Middleweight,22-10-0,24-13-1
+2027-02-20|jorgemasvidal|mikeperry,2027-02-20,UFC 337: Strickland vs. Imavov 2,Jorge Masvidal,Mike Perry,2026-12-14T08:44Z,2026-12-26T23:48Z,Welterweight,Welterweight,35-17-0,15-9-0
+2027-02-20|nassourdineimavov|seanstrickland,2027-02-20,UFC 337: Strickland vs. Imavov 2,Sean Strickland,Nassourdine Imavov,2026-12-14T08:44Z,2026-12-26T23:48Z,Middleweight,Middleweight,31-7-0,17-4-0
+2027-02-13|manonfiorot|wangcong,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Manon Fiorot,Wang Cong,2026-12-16T00:15Z,2026-12-26T23:48Z,Women's Flyweight,Women's Flyweight,13-3-0,10-2-0
+2027-02-20|charlesjourdain|robfont,2027-02-20,UFC 337: Strickland vs. Imavov 2,Charles Jourdain,Rob Font,2026-12-16T00:15Z,2026-12-26T23:48Z,Bantamweight,Bantamweight,18-9-1,22-10-0
+2027-01-23|damianpiwowarczyk|felipefranco,2027-01-23,UFC Fight Night: Brady vs. Bonfim,Damian Piwowarczyk,Felipe Franco,2026-12-17T23:02Z,2026-12-26T23:48Z,Light Heavyweight,Light Heavyweight,12-4-0,11-3-0
+2027-02-06|camrowston|ismailnaurdiev,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Cam Rowston,Ismail Naurdiev,2026-12-17T23:02Z,2026-12-26T23:48Z,Middleweight,Middleweight,15-4-0,26-8-0
+2027-02-06|benjohnston|prestonlagrange,2027-02-06,UFC Fight Night: Salkilld vs. Saint Denis,Ben Johnston,Preston LaGrange,2026-12-17T23:02Z,2026-12-26T23:48Z,Middleweight,Middleweight,5-2-0,7-1-0
+2027-02-20|mikedavis|richiemiranda,2027-02-20,UFC 337: Strickland vs. Imavov 2,Mike Davis,Richie Miranda,2026-12-18T02:17Z,2026-12-26T23:48Z,Lightweight,Lightweight,12-4-0,13-2-0
+2027-02-20|luishernandez|mickeygall,2027-02-20,UFC 337: Strickland vs. Imavov 2,Luis Hernandez,Mickey Gall,2026-12-18T02:17Z,2026-12-26T23:48Z,Middleweight,Middleweight,9-0-0,7-8-0
+2027-02-20|jessicaandrade|tinablack,2027-02-20,UFC 337: Strickland vs. Imavov 2,Jessica Andrade,Tina Black,2026-12-18T02:17Z,2026-12-26T23:48Z,Women's Strawweight,Women's Strawweight,26-15-0,16-4-0
+2027-02-20|brunnoferreira|ryangandra,2027-02-20,UFC 337: Strickland vs. Imavov 2,Ryan Gandra,Brunno Ferreira,2026-12-18T02:17Z,2026-12-26T23:48Z,Middleweight,Middleweight,11-1-0,15-5-0
+2027-02-20|adamlivingston|billyquarantillo,2027-02-20,UFC 337: Strickland vs. Imavov 2,Billy Quarantillo,Adam Livingston,2026-12-18T02:17Z,2026-12-26T23:48Z,Lightweight,Lightweight,18-8-0,8-1-0
+2027-02-20|allenfrye|anthonywint,2027-02-20,UFC 337: Strickland vs. Imavov 2,Anthony Wint,Allen Frye Jr.,2026-12-18T02:17Z,2026-12-26T23:48Z,Heavyweight,Heavyweight,9-0-0,7-1-0
+2027-02-20|carlijudice|mayceebarber,2027-02-20,UFC 337: Strickland vs. Imavov 2,Maycee Barber,Carli Judice,2026-12-18T02:17Z,2026-12-26T23:48Z,Women's Flyweight,Women's Flyweight,15-3-0,7-2-0
+2027-02-20|caioborralho|gregoryrodrigues,2027-02-20,UFC 337: Strickland vs. Imavov 2,Caio Borralho,Gregory Rodrigues,2026-12-18T02:17Z,2026-12-26T23:48Z,Middleweight,Middleweight,19-2-0,20-6-0
+2027-02-13|michaloleksiejczuk|vicenteluque,2027-02-13,UFC Fight Night: Pyfer vs. Nickal,Michal Oleksiejczuk,Vicente Luque,2026-12-19T22:20Z,2026-12-26T23:48Z,Middleweight,Middleweight,22-10-0,24-13-1
