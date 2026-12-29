@@ -91,7 +91,7 @@
     },
     {
      "label": "UFC 337: Strickland vs. Imavov 2",
-     "startDate": "2027-02-21T01:00Z",
+     "startDate": "2027-02-21T00:00Z",
      "endDate": "2027-02-21T07:59Z",
      "event": {
       "$ref": "http://sports.core.api.espn.pvt/v2/sports/mma/leagues/ufc/events/600062902?lang=en&region=us"
