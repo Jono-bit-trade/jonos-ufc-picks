@@ -50,16 +50,16 @@
   {
    "features": "all",
    "learner": "boost",
-   "log_loss": 0.6585,
-   "brier": 0.2331,
-   "accuracy": 0.611
+   "log_loss": 0.6583,
+   "brier": 0.233,
+   "accuracy": 0.6089
   },
   {
    "features": "all",
    "learner": "blend",
-   "log_loss": 0.6512,
-   "brier": 0.2297,
-   "accuracy": 0.62
+   "log_loss": 0.6517,
+   "brier": 0.2299,
+   "accuracy": 0.6185
   }
  ],
  "stage2": [
