@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:09Z",
+ "updated": "2026-12-30T00:57Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -90,7 +90,7 @@
     "handle_b": 0.06,
     "bets_a": 0.37,
     "bets_b": 0.63,
-    "at": "2026-12-29T21:09Z"
+    "at": "2026-12-30T00:57Z"
    },
    "weight_class": "Featherweight",
    "rounds": 5,
@@ -121,11 +121,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-20T22:46Z",
-     "a": 114.0,
-     "b": -135.0
-    },
     {
      "t": "2026-12-21T16:58Z",
      "a": 114.0,
@@ -320,6 +315,11 @@
      "t": "2026-12-29T21:09Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-30T00:57Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "locked": false,
@@ -346,7 +346,7 @@
     "high_b": 3,
     "url": null,
     "win_a": 0,
-    "win_b": 0,
+    "win_b": 1,
     "analysts": [
      {
       "name": "Lucrative James",
@@ -355,7 +355,7 @@
       "method": "KO/TKO",
       "record": "224-121",
       "units": 3.8,
-      "winning": false
+      "winning": true
      },
      {
       "name": "Kunath",
@@ -386,7 +386,16 @@
      }
     ]
    },
-   "splits": null,
+   "splits": {
+    "handle_a": 0.0,
+    "handle_b": 1.0,
+    "bets_a": 0.0,
+    "bets_b": 1.0,
+    "at": "2026-12-30T00:57Z"
+   },
+   "why": [
+    "Our chance 86% vs the line's 81% (5 points of value)"
+   ],
    "weight_class": "Welterweight",
    "rounds": 3,
    "segment": "",
@@ -398,25 +407,66 @@
    "rating_b": 1605,
    "debut_a": false,
    "debut_b": false,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "locked": false,
-   "hidden": true,
-   "our_pick": null,
-   "pick": null,
-   "stake": null,
-   "why": null,
-   "expert_lean": null
+   "p_model_a": 0.329,
+   "p_a": 0.137,
+   "model_pick": "Roberto Soldi\u0107",
+   "tier": "High",
+   "fair_odds_a": 632,
+   "fair_odds_b": -632,
+   "market_p_a": 0.188,
+   "odds_a": 410.0,
+   "odds_b": -550.0,
+   "best_a": 410.0,
+   "best_b": -550.0,
+   "open_a": 410.0,
+   "open_b": -550.0,
+   "books": 1.0,
+   "best_book_a": "DraftKings",
+   "best_book_b": "DraftKings",
+   "book_prices": [
+    {
+     "book": "DraftKings",
+     "a": 410.0,
+     "b": -550.0
+    }
+   ],
+   "line_history": [
+    {
+     "t": "2026-12-30T00:57Z",
+     "a": 410.0,
+     "b": -550.0
+    }
+   ],
+   "edge_a": -0.052,
+   "pick": "Roberto Soldi\u0107",
+   "our_pick": "Roberto Soldi\u0107",
+   "bet_to": -660,
+   "stake": 0.5,
+   "expert_lean": null,
+   "check_news": false,
+   "moved_against": false,
+   "posted": {
+    "at": "2026-12-30T00:57Z",
+    "odds": -550.0
+   },
+   "method": {
+    "DEC": 0.541,
+    "KO": 0.32,
+    "SUB": 0.139
+   },
+   "how": {
+    "a": {
+     "DEC": 0.075,
+     "KO": 0.043,
+     "SUB": 0.018
+    },
+    "b": {
+     "DEC": 0.466,
+     "KO": 0.277,
+     "SUB": 0.12
+    }
+   },
+   "sample": true
   },
   {
    "a": "Chidi Njokuani",

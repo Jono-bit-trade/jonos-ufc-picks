@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:09Z",
+ "updated": "2026-12-30T00:57Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -90,7 +90,7 @@
     "handle_b": 0.06,
     "bets_a": 0.37,
     "bets_b": 0.63,
-    "at": "2026-12-29T21:09Z"
+    "at": "2026-12-30T00:57Z"
    },
    "why": [],
    "weight_class": "Featherweight",
@@ -128,11 +128,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-20T22:46Z",
-     "a": 114.0,
-     "b": -135.0
-    },
     {
      "t": "2026-12-21T16:58Z",
      "a": 114.0,
@@ -327,6 +322,11 @@
      "t": "2026-12-29T21:09Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2026-12-30T00:57Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "edge_a": -0.01,
@@ -412,8 +412,16 @@
      }
     ]
    },
-   "splits": null,
-   "why": [],
+   "splits": {
+    "handle_a": 0.0,
+    "handle_b": 1.0,
+    "bets_a": 0.0,
+    "bets_b": 1.0,
+    "at": "2026-12-30T00:57Z"
+   },
+   "why": [
+    "Our chance 86% vs the line's 81% (5 points of value)"
+   ],
    "weight_class": "Welterweight",
    "rounds": 3,
    "segment": "",
@@ -426,47 +434,62 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.329,
-   "p_a": 0.329,
+   "p_a": 0.137,
    "model_pick": "Roberto Soldi\u0107",
-   "tier": "Medium",
-   "fair_odds_a": 204,
-   "fair_odds_b": -204,
-   "market_p_a": null,
-   "odds_a": null,
-   "odds_b": null,
-   "best_a": null,
-   "best_b": null,
-   "open_a": null,
-   "open_b": null,
-   "books": null,
-   "best_book_a": null,
-   "best_book_b": null,
-   "book_prices": [],
-   "line_history": [],
-   "edge_a": null,
-   "pick": null,
-   "our_pick": null,
-   "bet_to": null,
-   "stake": null,
+   "tier": "High",
+   "fair_odds_a": 632,
+   "fair_odds_b": -632,
+   "market_p_a": 0.188,
+   "odds_a": 410.0,
+   "odds_b": -550.0,
+   "best_a": 410.0,
+   "best_b": -550.0,
+   "open_a": 410.0,
+   "open_b": -550.0,
+   "books": 1.0,
+   "best_book_a": "DraftKings",
+   "best_book_b": "DraftKings",
+   "book_prices": [
+    {
+     "book": "DraftKings",
+     "a": 410.0,
+     "b": -550.0
+    }
+   ],
+   "line_history": [
+    {
+     "t": "2026-12-30T00:57Z",
+     "a": 410.0,
+     "b": -550.0
+    }
+   ],
+   "edge_a": -0.052,
+   "pick": "Roberto Soldi\u0107",
+   "our_pick": "Roberto Soldi\u0107",
+   "bet_to": -660,
+   "stake": 0.5,
    "expert_lean": null,
    "check_news": false,
    "moved_against": false,
-   "posted": null,
+   "posted": {
+    "at": "2026-12-30T00:57Z",
+    "odds": -550.0
+   },
    "method": {
-    "DEC": 0.543,
-    "KO": 0.319,
-    "SUB": 0.138
+    "DEC": 0.541,
+    "KO": 0.32,
+    "SUB": 0.139
    },
    "how": {
     "a": {
-     "DEC": 0.18,
-     "KO": 0.104,
-     "SUB": 0.044
+     "DEC": 0.075,
+     "KO": 0.043,
+     "SUB": 0.018
     },
     "b": {
-     "DEC": 0.362,
-     "KO": 0.215,
-     "SUB": 0.094
+     "DEC": 0.466,
+     "KO": 0.277,
+     "SUB": 0.12
     }
    }
   },
