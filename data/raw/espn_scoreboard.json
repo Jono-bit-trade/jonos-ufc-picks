@@ -75,7 +75,7 @@
     },
     {
      "label": "UFC Fight Night: Salkilld vs. Saint Denis",
-     "startDate": "2027-02-06T22:00Z",
+     "startDate": "2027-02-07T01:00Z",
      "endDate": "2027-02-07T07:59Z",
      "event": {
       "$ref": "http://sports.core.api.espn.pvt/v2/sports/mma/leagues/ufc/events/600062420?lang=en&region=us"
@@ -123,7 +123,7 @@
     },
     {
      "label": "UFC Fight Night: Japan",
-     "startDate": "2027-03-27T15:00Z",
+     "startDate": "2027-03-28T02:00Z",
      "endDate": "2027-03-28T06:59Z",
      "event": {
       "$ref": "http://sports.core.api.espn.pvt/v2/sports/mma/leagues/ufc/events/600063640?lang=en&region=us"
