@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:27Z",
+ "updated": "2027-01-02T15:31Z",
  "event": "UFC Fight Night: Rodriguez vs. Garcia",
  "date": "2027-01-16",
  "location": "Dallas, TX, USA",
@@ -90,7 +90,7 @@
     "handle_b": 0.19,
     "bets_a": 0.39,
     "bets_b": 0.61,
-    "at": "2027-01-02T03:27Z"
+    "at": "2027-01-02T15:31Z"
    },
    "why": [],
    "weight_class": "Featherweight",
@@ -128,11 +128,6 @@
     }
    ],
    "line_history": [
-    {
-     "t": "2026-12-24T14:56Z",
-     "a": 114.0,
-     "b": -135.0
-    },
     {
      "t": "2026-12-24T19:55Z",
      "a": 114.0,
@@ -327,6 +322,11 @@
      "t": "2027-01-02T03:27Z",
      "a": 114.0,
      "b": -135.0
+    },
+    {
+     "t": "2027-01-02T15:31Z",
+     "a": 114.0,
+     "b": -135.0
     }
    ],
    "edge_a": -0.01,
@@ -417,7 +417,7 @@
     "handle_b": 0.99,
     "bets_a": 0.5,
     "bets_b": 0.5,
-    "at": "2027-01-02T03:27Z"
+    "at": "2027-01-02T15:31Z"
    },
    "why": [],
    "weight_class": "Welterweight",
@@ -432,16 +432,16 @@
    "debut_a": false,
    "debut_b": false,
    "p_model_a": 0.329,
-   "p_a": 0.125,
+   "p_a": 0.105,
    "model_pick": "Roberto Soldi\u0107",
    "tier": "High",
-   "fair_odds_a": 702,
-   "fair_odds_b": -702,
-   "market_p_a": 0.173,
-   "odds_a": 455.0,
-   "odds_b": -625.0,
-   "best_a": 455.0,
-   "best_b": -625.0,
+   "fair_odds_a": 850,
+   "fair_odds_b": -850,
+   "market_p_a": 0.148,
+   "odds_a": 550.0,
+   "odds_b": -800.0,
+   "best_a": 550.0,
+   "best_b": -800.0,
    "open_a": 410.0,
    "open_b": -550.0,
    "books": 1.0,
@@ -450,8 +450,8 @@
    "book_prices": [
     {
      "book": "DraftKings",
-     "a": 455.0,
-     "b": -625.0
+     "a": 550.0,
+     "b": -800.0
     }
    ],
    "line_history": [
@@ -519,9 +519,14 @@
      "t": "2027-01-02T03:27Z",
      "a": 455.0,
      "b": -625.0
+    },
+    {
+     "t": "2027-01-02T15:31Z",
+     "a": 550.0,
+     "b": -800.0
     }
    ],
-   "edge_a": -0.048,
+   "edge_a": -0.042,
    "pick": null,
    "our_pick": null,
    "bet_to": null,
@@ -537,14 +542,14 @@
    },
    "how": {
     "a": {
-     "DEC": 0.068,
-     "KO": 0.04,
-     "SUB": 0.017
+     "DEC": 0.058,
+     "KO": 0.033,
+     "SUB": 0.014
     },
     "b": {
-     "DEC": 0.473,
-     "KO": 0.281,
-     "SUB": 0.122
+     "DEC": 0.483,
+     "KO": 0.287,
+     "SUB": 0.125
     }
    }
   },
